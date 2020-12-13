@@ -1,10 +1,8 @@
-# MP Costs
-
 Setting MP Costs without any conditionals will crash the game during bootup. They are never overwritten by the game other than during the bootup.
 
 Numbers in brackets are the default MP costs.
 
-## Spells
+# Spells
 
 ```
 patch=1,EE,01CCBCE0,extended,000000XX //Fire     (0C)
@@ -27,7 +25,7 @@ patch=1,EE,01CCD300,extended,000000XX //Reflera  (0A)
 patch=1,EE,01CCD330,extended,000000XX //Reflega  (0A)
 ```
 
-## Limit Form Abilities
+# Limit Form Abilities
 
 ```
 patch=1,EE,01CD3150,extended,000000XX //Strike Raid (41)
@@ -36,7 +34,7 @@ patch=1,EE,01CD2F10,extended,000000XX //Ragnarok    (50)
 patch=1,EE,01CD30C0,extended,000000XX //Ars Arcanum (48)
 ```
 
-## Limits
+# Limits
 
 ```
 patch=1,EE,01CCC130,extended,000000XX //Twin Howl     (FF)

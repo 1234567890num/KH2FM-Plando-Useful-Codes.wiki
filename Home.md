@@ -6,12 +6,13 @@ This is made to streamline the #useful-code-stuff, #useful-links, and #useful-co
   - [Conditionals](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Conditionals)
 - ID
   - UCM Codes
-  - Item & Ability ID
+  - [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID)
   - World, Room & Event ID
 - Stats
   - [Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels)
   - [Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Stats)
   - [MP Costs](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/MP-Costs)
+  - [Inventory](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Inventory)
   - [Drive Forms & Summons](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Drive-Forms-&-Summons)
 - World Codes
   - [Battle Level](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Battle-Level)

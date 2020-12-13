@@ -69,6 +69,7 @@ Note: Make sure to have a maximum of 80 visible abilities per person (which incl
 
 ```
 patch=1,EE,2032DF70,extended,XXXXXXXX //Current Munny
+patch=1,EE,2032F210,extended,XXXXXXXX //Current EXP (for everyone)
 
 //Sora's Critical Starting Abilities
 patch=1,EE,11D18DDC,extended,0000XXXX //Finishing Plus

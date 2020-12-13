@@ -17,4 +17,4 @@ This is made to streamline the #useful-code-stuff, #useful-links, and #useful-co
 - Miscellaneous
   - Minigames
   - BGM Modification
-  - Item Texts Modification
+  - Item Text & Icon Modification

@@ -27,7 +27,9 @@ A1 = Space Paranoids
 A2 = The World That Never Was
 ```
 
-Note: Make sure to remove the codes that change the bitmask in GoA to ensure there's no conflict.
+Notes:
+- Make sure to remove the codes that change the bitmask in GoA to ensure there's no conflict.
+- With a different bitmask values, you can put in many possibilities for battle levels (explanation below). You can also just use conditionals to change the values themselves, so eh.
 
 # Default
 

@@ -2,14 +2,15 @@ Welcome to the KH2FM-Plando-Useful-Codes wiki!
 
 This is made to streamline the #useful-code-stuff, #useful-links, and #useful-code-testing in order to put them all in one place. It's still a WIP.
 
-- Pnach Basics
-  - Conditionals
+- [Pnach Basics](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Pnach-Basics)
+  - [Conditionals](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Conditionals)
 - ID
   - UCM Codes
   - Item & Ability ID
+  - World, Room & Event ID
 - Stats
-  - Levels
-  - Main Stats
+  - [Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels)
+  - [Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Stats)
   - [MP Costs](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/MP-Costs)
   - [Drive Forms & Summons](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Drive-Forms-&-Summons)
 - World Codes

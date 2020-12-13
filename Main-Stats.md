@@ -77,11 +77,11 @@ patch=1,EE,11D18DE4,extended,0000XXXX //Lucky Lucky
 patch=1,EE,11D18DE6,extended,0000XXXX //Lucky Lucky
 patch=1,EE,11D18DE8,extended,0000XXXX //Draw
 
-//Donald Starting Abilities
+//Donald's Starting Abilities
 patch=1,EE,11D16EE0,extended,0000XXXX //Donald Thunder
 patch=1,EE,11D16EE2,extended,0000XXXX //Donald Cure
 
-//Goofy Starting Abilities
+//Goofy's Starting Abilities
 patch=1,EE,11D16F62,extended,0000XXXX //Goofy Bash
 patch=1,EE,11D16F64,extended,0000XXXX //Item Boost
 ```

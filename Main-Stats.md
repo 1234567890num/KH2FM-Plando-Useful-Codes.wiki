@@ -65,12 +65,9 @@ patch=1,EE,1032ED64,extended,0000YXXX //Riku
 
 Note: Make sure to have a maximum of 80 visible abilities per person (which includes abilities from weapons but not armors or accessories). Depending on how it works, GoA might break this.
 
-# Others
+# Starting Abilities
 
 ```
-patch=1,EE,2032DF70,extended,XXXXXXXX //Current Munny
-patch=1,EE,2032F210,extended,XXXXXXXX //Current EXP (for everyone)
-
 //Sora's Critical Starting Abilities
 patch=1,EE,11D18DDC,extended,0000XXXX //Finishing Plus
 patch=1,EE,11D18DDE,extended,0000XXXX //Reaction Boost
@@ -87,4 +84,11 @@ patch=1,EE,11D16EE2,extended,0000XXXX //Donald Cure
 //Goofy Starting Abilities
 patch=1,EE,11D16F62,extended,0000XXXX //Goofy Bash
 patch=1,EE,11D16F64,extended,0000XXXX //Item Boost
+```
+
+# Others
+
+```
+patch=1,EE,2032DF70,extended,XXXXXXXX //Current Munny
+patch=1,EE,2032F210,extended,XXXXXXXX //Current EXP (for everyone)
 ```

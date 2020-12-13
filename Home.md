@@ -5,9 +5,9 @@ This is made to streamline the #useful-code-stuff, #useful-links, and #useful-co
 - [Pnach Basics](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Pnach-Basics)
   - [Conditionals](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Conditionals)
 - ID
-  - UCM Codes
+  - [UCM Digits](https://pastebin.com/0dBmBnTz)
   - [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID)
-  - World, Room & Event ID
+  - [World, Room & Event ID](https://pastebin.com/mhayb5Kv)
 - Stats
   - [Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels)
   - [Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Stats)
@@ -18,6 +18,7 @@ This is made to streamline the #useful-code-stuff, #useful-links, and #useful-co
   - [Battle Level](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Battle-Level)
   - [Party Composition](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party-Composition)
 - Miscellaneous
+  - [Forced Battle UCM Addresses](https://pastebin.com/55zjRcRs)
   - [Minigames](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Minigames)
   - [BGM Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/BGM-Modification)
   - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Text-&-Icon-Modification-(texts-only-for-now))

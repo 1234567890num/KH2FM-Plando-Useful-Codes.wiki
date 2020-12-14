@@ -1,3 +1,4 @@
+```
 //Seifer (Tutorial)
 patch=1,EE,11C36D8C,extended,0000????
 
@@ -1975,3 +1976,4 @@ patch=1,EE,11C4F13C,extended,0000????
 
 //Terra
 patch=1,EE,11C556E0,extended,0000????
+```

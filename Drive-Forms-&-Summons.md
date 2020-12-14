@@ -138,12 +138,12 @@ Notes:
 # Current Level's EXP
 
 ```
-patch=1,EE,0032EE28,extended,0000VVVV // Valor
-patch=1,EE,0032EE60,extended,0000WWWW // Wisdom
-patch=1,EE,0032EE98,extended,0000LLLL // Limit
-patch=1,EE,0032EEC0,extended,0000MMMM // Master
-patch=1,EE,0032EF08,extended,0000FFFF // Final
-patch=1,EE,0032F214,extended,0000SSSS // Summon
+patch=1,EE,1032EE28,extended,0000VVVV // Valor
+patch=1,EE,1032EE60,extended,0000WWWW // Wisdom
+patch=1,EE,1032EE98,extended,0000LLLL // Limit
+patch=1,EE,1032EEC0,extended,0000MMMM // Master
+patch=1,EE,1032EF08,extended,0000FFFF // Final
+patch=1,EE,1032F214,extended,0000SSSS // Summon
 ```
 
 Notes:

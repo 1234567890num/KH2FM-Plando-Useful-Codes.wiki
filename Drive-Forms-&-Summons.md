@@ -336,12 +336,12 @@ patch=1,EE,1032F030,extended,0000XXXX //Skill 7 (Damage Control)
 
 ```
 // Current Anti Points
-patch=1,EE,1032EF40,extended,0000AAAA
+patch=1,EE,2032EF40,extended,AAAAAAAA
 
 // Anti Points' Effect
 patch=1,EE,01D1A33D,extended,000000BB // Rank 1 Anti Form Chance (%) (Default 25%)
-patch=1,EE,11D1A340,extended,0000CCCC // Rank 1 Points Threshold (Default 10)
+patch=1,EE,21D1A340,extended,CCCCCCCC // Rank 1 Points Threshold (Default 10)
 patch=1,EE,01D1A345,extended,000000DD // Rank 2 Anti Form Chance (%) (Default 10%)
-patch=1,EE,11D1A348,extended,0000EEEE // Rank 2 Points Threshold (Default 5)
+patch=1,EE,21D1A348,extended,EEEEEEEE // Rank 2 Points Threshold (Default 5)
 patch=1,EE,01D1A34D,extended,000000FF // Rank 3 Anti Form Chance (%) (Default 0%)
 ```

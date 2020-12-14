@@ -598,7 +598,7 @@
 0249 [Synthesis] Manifest Illusion
 ```
 
-# Guest Party Members' Weapons
+# Other Weapons
 
 ```
 0036 [Weapon] Battlefields of War

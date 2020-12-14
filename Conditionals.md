@@ -53,18 +53,18 @@ B : D-pad
 C : Shoulder Buttons
 D : Face Buttons
 _____________________________________________________________________________________________
-FFF0 - Start Select R3 L3 | FF0F - Up Down Left Right | F0FF - R1 R2 L1 L2 | 0FFF - ◯ ▢ X △
-FFF1 - Start        R3 L3 | FF1F -    Down Left Right | F1FF - R1 R2 L1    | 1FFF - ◯ ▢ X
-FFF2 - Start Select    L3 | FF2F - Up Down Left       | F2FF - R1    L1 L2 | 2FFF -    ▢ X △
-FFF3 - Start        R3    | FF3F -    Down Left       | F3FF - R1    L1    | 3FFF -    ▢ X
+FFF0 - Start Select R3 L3 | FF0F - Up Down Left Right | F0FF - R1 R2 L1 L2 | 0FFF - ◯ ▢ ✕ △
+FFF1 - Start        R3 L3 | FF1F -    Down Left Right | F1FF - R1 R2 L1    | 1FFF - ◯ ▢ ✕
+FFF2 - Start Select    L3 | FF2F - Up Down Left       | F2FF - R1    L1 L2 | 2FFF -    ▢ ✕ △
+FFF3 - Start        R3    | FF3F -    Down Left       | F3FF - R1    L1    | 3FFF -    ▢ ✕
 FFF4 - Start Select    L3 | FF4F - Up      Left Right | F4FF - R1 R2    L2 | 4FFF - ◯ ▢   △
 FFF5 - Start           L3 | FF5F -         Left Right | F5FF - R1 R2       | 5FFF - ◯ ▢
 FFF6 - Start Select       | FF6F - Up      Left       | F6FF - R1       L2 | 6FFF -    ▢   △
 FFF7 - Start              | FF7F -         Left       | F7FF - R1          | 7FFF -    ▢
-FFF8 -       Select R3 L3 | FF8F - Up Down      Right | F8FF -    R2 L1 L2 | 8FFF - ◯   X △
-FFF9 -              R3 L3 | FF9F -    Down      Right | F9FF -    R2 L1    | 9FFF - ◯   X
-FFFA -       Select R3    | FFAF - Up Down            | FAFF -       L1 L2 | AFFF -      X △
-FFFB -              R3    | FFBF -    Down            | FBFF -       L1    | BFFF -      X
+FFF8 -       Select R3 L3 | FF8F - Up Down      Right | F8FF -    R2 L1 L2 | 8FFF - ◯   ✕ △
+FFF9 -              R3 L3 | FF9F -    Down      Right | F9FF -    R2 L1    | 9FFF - ◯   ✕
+FFFA -       Select R3    | FFAF - Up Down            | FAFF -       L1 L2 | AFFF -      ✕ △
+FFFB -              R3    | FFBF -    Down            | FBFF -       L1    | BFFF -      ✕
 FFFC -       Select    L3 | FFCF - Up           Right | FCFF -    R2    L2 | CFFF - ◯     △
 FFFD -                 L3 | FFDF -              Right | FDFF -    R2       | DFFF - ◯
 FFFE -       Select       | FFEF - Up                 | FEFF -          L2 | EFFF -        △

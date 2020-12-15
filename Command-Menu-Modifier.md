@@ -6,10 +6,10 @@ patch=1,EE,21C5FF48,extended,0000000X
 patch=1,EE,21C5FF4C,extended,????0000
 patch=1,EE,21C5FF50,extended,00010Y01
 
-//X = 1 if currently detecting any available RC. If it's 0, you can't do any RC that isn't detected whenever you turn it off.
-//Y = 0 if an RC is available, 5 if it's unavailable (or grayed out if one is detected), and 8 if it's currently in process.
-//This value is overwritten every frame while X = 1.
-//The values at 21C5FF50 and 21C5FF52 are both still unknown.
+//X = 1 if RC detection is currently on. It'll overwrite the other 2 addresses every frame if on.
+//If X = 0, you can't do any RC that isn't detected whenever you turn it off.
+//Y = 0 if an RC is available, 5 if unavailable (i.e. grayed out), and 8 if currently in progress.
+//The meaning of values at 21C5FF50 and 21C5FF52 are both still unknown.
 
 //◯ Shortcut Modifier
 patch=1,EE,1032F228,extended,0000????
@@ -571,8 +571,6 @@ Note: Addresses for Item, Limit, and Main Command Menu slots are all still unkno
 0243 Giant Tornado
 0244 Sonic Dive
 0245 Twin Counter
-0246 FAKE
-0247 FAKE
 0248 -
 0249 Stop
 024A Magna Storm
@@ -770,4 +768,5 @@ Note: Addresses for Item, Limit, and Main Command Menu slots are all still unkno
 
 Notes:
 - Values above 0x333 are not tested.
+- Other values not shown here are all FAKE.
 - Most RC only work with the corresponding units around.

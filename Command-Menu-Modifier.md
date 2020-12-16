@@ -11,38 +11,25 @@ patch=1,EE,21C5FF50,extended,00010Y01
 //Y = 0 if an RC is available, 5 if unavailable (i.e. grayed out), and 8 if currently in progress.
 //The meaning of values at 21C5FF50 and 21C5FF52 are both still unknown.
 
-//◯ Shortcut Modifier
-patch=1,EE,1032F228,extended,0000????
- 
-//△ Shortcut Modifier
-patch=1,EE,1032F22A,extended,0000????
- 
-//▢ Shortcut Modifier
-patch=1,EE,1032F22C,extended,0000????
- 
-//X Shortcut Modifier
-patch=1,EE,1032F22E,extended,0000???? 
+//Shortcut Slot Modifier
+patch=1,EE,1032F228,extended,0000???? //◯
+patch=1,EE,1032F22A,extended,0000???? //△
+patch=1,EE,1032F22C,extended,0000???? //▢
+patch=1,EE,1032F22E,extended,0000???? //✕
 
 //Magic Slot Modifier
-patch=1,EE,21C5FF74,extended,AAAABBBB
-patch=1,EE,21C5FF7C,extended,CCCCDDDD
-patch=1,EE,21C5FF78,extended,EEEEFFFF
-
-//A = Blizzard Magic Slot
-//B = Fire Magic Slot
-//C = Cure Magic Slot
-//D = Thunder Magic Slot
-//E = Reflect Magic Slot
-//F = Magnet Magic Slot
+patch=1,EE,11C5FF74,extended,0000???? //Fire
+patch=1,EE,11C5FF76,extended,0000???? //Blizzard
+patch=1,EE,11C5FF78,extended,0000???? //Thunder
+patch=1,EE,11C5FF7A,extended,0000???? //Cure
+patch=1,EE,11C5FF7C,extended,0000???? //Magnet
+patch=1,EE,11C5FF7E,extended,0000???? //Reflect
 
 //Summon Slot Modifier
-patch=1,EE,21C5FF82,extended,HHHHGGGG
-patch=1,EE,21C5FF86,extended,JJJJIIII
-
-//G = Chicken Little's slot
-//H = Genie's Slot
-//I = Stitch's Slot
-//J = Peter Pan's Slot
+patch=1,EE,11C5FF82,extended,0000???? //Chicken Little
+patch=1,EE,11C5FF84,extended,0000???? //Genie
+patch=1,EE,11C5FF86,extended,0000???? //Stitch
+patch=1,EE,11C5FF88,extended,0000???? //Peter Pan
 ```
 
 Note: Addresses for Item, Limit, and Main Command Menu slots are all still unknown.

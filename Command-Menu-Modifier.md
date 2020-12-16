@@ -11,7 +11,7 @@ patch=1,EE,21C5FF50,extended,00010Y01
 //Y = 0 if an RC is available, 5 if unavailable (i.e. grayed out), and 8 if currently in progress.
 //The meaning of values at 21C5FF50 and 21C5FF52 are both still unknown.
 
-//Shortcut Slot Modifier
+//Shortcut Modifier
 patch=1,EE,1032F228,extended,0000???? //◯
 patch=1,EE,1032F22A,extended,0000???? //△
 patch=1,EE,1032F22C,extended,0000???? //▢
@@ -30,9 +30,21 @@ patch=1,EE,11C5FF82,extended,0000???? //Chicken Little
 patch=1,EE,11C5FF84,extended,0000???? //Genie
 patch=1,EE,11C5FF86,extended,0000???? //Stitch
 patch=1,EE,11C5FF88,extended,0000???? //Peter Pan
+
+//Limit Form's Limit Slot Modifier
+patch=1,EE,10351248,extended,0000???? //Sonic Blade
+patch=1,EE,1035124A,extended,0000???? //Ars Arcanum
+patch=1,EE,1035124C,extended,0000???? //Strike Raid
+patch=1,EE,1035124E,extended,0000???? //Ragnarok
+
+//Limit Form's Shortcut Modifier
+patch=1,EE,1036DC88,extended,0000???? //Sonic Blade
+patch=1,EE,1036DC8A,extended,0000???? //Ars Arcanum
+patch=1,EE,1036DC8C,extended,0000???? //Strike Raid
+patch=1,EE,1036DC8E,extended,0000???? //Ragnarok
 ```
 
-Note: Addresses for Item, Limit, and Main Command Menu slots are all still unknown.
+Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all still unknown.
 
 # Effects
 

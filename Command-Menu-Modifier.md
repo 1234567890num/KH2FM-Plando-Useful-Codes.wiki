@@ -218,7 +218,7 @@ Note: Addresses for Item, Limit, and Main Command Menu slots are all still unkno
 00D2 Shop
 00D3 Shop
 00D4 Shop
-00D5 Synthasise (Crashes the game)
+00D5 Synthesize (Crashes the game)
 00D6 Ask about Missions
 00D7 Report
 00D8 Hang on

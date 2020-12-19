@@ -49,7 +49,7 @@ Notes:
 Exceptions:
 - Bailey Nobodies
 - Ravine Trail Heartless
-- Summit Heartless
+- Minnie Escort
 - Riku
 - Armored Xemnas II
 - Xemnas II (can only fit 1 party member)

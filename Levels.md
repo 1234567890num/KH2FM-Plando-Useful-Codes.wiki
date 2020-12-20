@@ -46,7 +46,7 @@ Note: EXP required is cumulative. If it is less than the EXP required for previo
 
 # A Python Script
 
-This script creates a .pnach file with codes that set everyone's EXP requirements into the formula inputted. Default Sora's EXP requirements are included. Honestly it's here because why not.
+This script creates a .pnach file with codes that set everyone's EXP requirements (not just Sora's) into the formula inputted. Default Sora's EXP requirements are included.
 
 ```
 import struct

@@ -28,6 +28,8 @@ AA/BB/CC/DD: Party Members
 01 = Donald
 02 = Goofy
 03 = Guest
+81 = Forced Donald
+82 = Forced Goofy
 83 = Forced Guest
 04 = Valor Form
 05 = Wisdom Form
@@ -35,6 +37,7 @@ AA/BB/CC/DD: Party Members
 07 = Master Form
 08 = Final Form
 09 = Anti Form
+0A = Mickey (can't use Pearl)
 12 = None
 ```
 
@@ -50,9 +53,8 @@ patch=1,EE,DDCCBBAA,extended,00000000
 Notes:
 - If you put no playable characters, you'll be able to play as a party member.
 - If you put absolutely nobody, it will softlock.
-- It has not been tested if you can force Donald, Goofy or Sora.
 - If you put a form as a party member, you'll stay there while the code is active.
-- Values 0A to 0F contains T-posing Sora in various forms.
+- Values 0B to 11 contains T-posing Sora in various forms.
 - Other values seem to be empty too, but the game always uses 12 for that purpose.
 
 Exceptions:

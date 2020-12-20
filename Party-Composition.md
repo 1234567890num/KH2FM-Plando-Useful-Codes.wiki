@@ -38,6 +38,15 @@ AA/BB/CC/DD: Party Members
 12 = None
 ```
 
+# Universal Party Modifier
+
+This affects in all worlds. Going into a cutscene will revert that world's party back to what it's supposed to be.
+
+```
+patch=1,EE,4032F068,extended,00120001
+patch=1,EE,DDCCBBAA,extended,00000000
+```
+
 Notes:
 - If you put no playable characters, you'll be able to play as a party member.
 - If you put absolutely nobody, it will softlock.

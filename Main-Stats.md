@@ -68,19 +68,19 @@ Note: Make sure to have a maximum of 80 visible abilities per person (which incl
 # AI
 
 ```
-patch=1,EE,1032E114,extended,000000XX //Sora
-patch=1,EE,1032E228,extended,000000XX //Donald
-patch=1,EE,1032E33C,extended,000000XX //Goofy
-patch=1,EE,1032E450,extended,000000XX //Mickey
-patch=1,EE,1032E564,extended,000000XX //Auron
-patch=1,EE,1032E678,extended,000000XX //Mulan
-patch=1,EE,1032E78C,extended,000000XX //Aladdin
-patch=1,EE,1032E8A0,extended,000000XX //Jack Sparrow
-patch=1,EE,1032E9B4,extended,000000XX //Beast
-patch=1,EE,1032EAC8,extended,000000XX //Jack Skellington
-patch=1,EE,1032EBDC,extended,000000XX //Simba
-patch=1,EE,1032ECF0,extended,000000XX //Tron
-patch=1,EE,1032ED64,extended,000000XX //Riku
+patch=1,EE,0032E114,extended,000000XX //Sora
+patch=1,EE,0032E228,extended,000000XX //Donald
+patch=1,EE,0032E33C,extended,000000XX //Goofy
+patch=1,EE,0032E450,extended,000000XX //Mickey
+patch=1,EE,0032E564,extended,000000XX //Auron
+patch=1,EE,0032E678,extended,000000XX //Mulan
+patch=1,EE,0032E78C,extended,000000XX //Aladdin
+patch=1,EE,0032E8A0,extended,000000XX //Jack Sparrow
+patch=1,EE,0032E9B4,extended,000000XX //Beast
+patch=1,EE,0032EAC8,extended,000000XX //Jack Skellington
+patch=1,EE,0032EBDC,extended,000000XX //Simba
+patch=1,EE,0032ECF0,extended,000000XX //Tron
+patch=1,EE,0032ED64,extended,000000XX //Riku
 
 XX: Party AI
 00: Technic Attack

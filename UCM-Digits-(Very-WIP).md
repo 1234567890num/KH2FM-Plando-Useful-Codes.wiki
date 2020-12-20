@@ -2583,4 +2583,4 @@
 | 09FE | Mushroom No. 2 (T-Stance) (Freeze) | ("M_EX350_02_GM") |
 | 09FF | Mushroom No. 11 (T-Stance) (Freeze) | ("M_EX350_11_GM") |
 | 0A00 | "CD" (Object) (Dummy) | ("F_HB601") |
-| 0A01 | Zexion (T-Stance) | ("H_CM030" |
+| 0A01 | Zexion (T-Stance) | ("H_CM030") |

@@ -20,7 +20,7 @@ patch=1,EE,E001FFFF,extended,0032BAE0 //Location at Bootup (Main Menu)
 # Dream Weapon
 
 ```
-patch=1,EE,E0010X00,extended,0032E02D //X = 0 for Dream Sword, 1 for Dream Shield, 2 for Dream Staff
+patch=1,EE,E101000X,extended,0032E02C //X = 0 for Dream Sword, 1 for Dream Shield, 2 for Dream Staff
 ```
 
 # General World Conditional

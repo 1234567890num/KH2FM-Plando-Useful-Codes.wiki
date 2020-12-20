@@ -1,4 +1,4 @@
-# Addresses
+# Slots & Shortcuts
 
 ```
 //Reaction Command Modifier
@@ -46,7 +46,7 @@ patch=1,EE,1036DC8E,extended,0000???? //Ragnarok
 
 Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all still unknown.
 
-# Effects
+# Action ID
 
 ```
 0001 Attack
@@ -107,9 +107,9 @@ Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all stil
 0045 Reversal
 0046 Bump
 0047 Meteor Spike
-0048 Summon (Makes Sora summon nothing)
+0048 Summon
 0049 Party (Crashes the game)
-004A Twin howl
+004A Twin Howl
 004B Stalwart Fang
 004C Outcry
 004D Slide
@@ -244,7 +244,7 @@ Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all stil
 00EF Cheer Up
 00F0 Approach
 00F1 Go to the Tournament
-00F2 Mega Potion
+00F2 Mega-Potion
 00F3 Mega-Ether
 00F4 Megalixir
 00F5 Charge 
@@ -284,8 +284,8 @@ Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all stil
 0117 -
 0118 Comet
 0119 Comet Rain
-011A Comet (Begin Limit)
-011B Whirli-Goof (Begin Limit)
+011A Comet
+011B Whirli-Goof
 011C Access Computer
 011D Aero Blade
 011E Warp Snipe
@@ -338,7 +338,7 @@ Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all stil
 014F Pegasus Run
 0150 Juggle Parry
 0151 Overhand
-0152 Knocksmash (Begin Limit)
+0152 Knocksmash
 0153 Knocksmash
 0154 Duo Raid
 0155 Cosmo Boost
@@ -769,3 +769,198 @@ Notes:
 - Values above 0x333 are not tested.
 - Other values not shown here are all FAKE.
 - Most RC only work with the corresponding units around.
+
+# Command Menu Page Modifier
+
+```
+patch=1,EE,21C5FF18,extended,0XXXXXXX //Menu (Can't be edited since it's overwritten every frame)
+patch=1,EE,21C5FF1C,extended,0XXXXXXX //Submenu 1
+patch=1,EE,21C5FF20,extended,0XXXXXXX //Submenu 2 (Only seen when using items/Cure)
+patch=1,EE,21C5FF24,extended,0XXXXXXX //Submenu 3 (Unused probably)
+
+
+X: Menu Pointer
+1C5F554 Main I (Attack, Magic, Item, Drive)
+1C5F5C8 Magic
+1C5F63C Item
+1C5F6B0 Transform (Drive)
+1C5F724 Party (Item/Cure Recipient)
+1C5F798 Shortcut
+1C5F80C Main II (Attack, Summon, Party, Limit)
+1C5F880 Summon
+1C5F8F4 Friend (Party)
+1C5F968 Combination (Limit)
+```
+
+Notes:
+- No conditionals are needed for this to work properly.
+- Don't change any submenu into Shortcut. The display will bug out and you'll be unable to go back until a room transition. If you can't reach a room transition without jumping, it's a softlock.
+- If you change a submenu into a main menu, it'll has a bit of a display glitch. Otherwise the menuception will work fine as long as you don't go past submenu 3.
+- If you check the address pointed, you'll see the block determining that menu's properties. It has information about how many slots are shown, what are in those slots, etc. However, most of them are overwritten every frame. There's something not overwritten every frame which is very useful for the next section.
+- There are more menus than the ones listed here (like Mickey's or Limit Form's), but you'll need the corresponding unit to use them.
+- You can technically modify the menu by editing the values at 21C5FFD4, but it's too buggy.
+
+# Force Cursor in a Slot
+
+Action ID used are also shown above, but the default values are repeated here for easy reference.
+
+Note: If the value you entered isn't in the menu's slots, the code will do nothing.
+
+## Main I
+
+```
+patch=1,EE,11C5F5C4,extended,0000????
+
+0001 Attack
+0002 Magic
+0003 Item
+0004 Drive
+0005 Revert
+02C3 Limit
+```
+
+## Magic
+
+```
+patch=1,EE,11C5F638,extended,0000????
+
+0078 Firaga
+007A Blizzaga
+007C Thundaga
+007E Curaga
+00B0 Magnega
+00B3 Reflega
+```
+
+## Items
+
+```
+patch=1,EE,11C5F6AC,extended,0000????
+
+0017 Potion
+0014 Hi-Potion
+0015 Ether
+0016 Elixir
+00F2 Mega-Potion
+00F3 Mega-Ether
+00F4 Megalixir
+```
+
+## Party (Item/Cure Recipient)
+
+```
+patch=1,EE,11C5F794,extended,0000????
+
+002A Sora
+002B Donald
+002C Goofy
+003A Auron
+003B Ping
+003C Mulan
+0073 Aladdin
+003E Jack (Sparrow)
+003F Beast
+0040 Jack (Skellington)
+0041 Simba
+0042 Tron
+00B5 Riku
+```
+
+## Drive
+
+```
+patch=1,EE,11C5F720,extended,0000????
+
+0006 Valor Form
+0007 Wisdom Form
+02A1 Limit Form
+000B Master Form
+000C Wisdom Form
+0217 "Valor" Genie
+0218 "Wisdom" Genie
+0219 "Master" Genie
+021A "Final" Genie
+```
+
+## Main II
+
+```
+patch=1,EE,11C5F87C,extended,0000????
+
+0001 Attack
+0048 Summon
+0049 Party
+0051 Limit
+013C Dismiss
+025D Drive?
+0211 FPS Mode
+021E Sonic
+0220 Strike
+0222 Arcana
+0224 Ragnarok
+0207 Ohana!
+01D4 Never Land
+```
+
+## Summon
+
+```
+patch=1,EE,11C5F8F0,extended,0000????
+
+01BF Chicken Little
+0059 Genie
+0058 Stitch
+0132 Peter Pan
+```
+
+## Friend (Party)
+
+```
+patch=1,EE,11C5F964,extended,0000????
+
+005C Donald
+005D Goofy
+005E Auron
+005F Ping
+0060 Mulan
+0072 Aladdin
+0062 Jack (Sparrow)
+0063 Beast
+0064 Jack (Skellington)
+0065 Simba
+0066 Tron
+00B4 Riku
+```
+
+## Combination (Limit)
+
+```
+patch=1,EE,11C5F9D8,extended,0000????
+
+00FF Whirli-Goof
+0152 Knocksmash
+011A Comet
+0158 Duck Flare
+01E4 Trinity
+026C Trinity (Solo)
+0052 Bushido
+008B Red Rocket
+015F Speedster
+0165 Bluff
+004A Twin Howl
+0195 Dance Call
+0178 Wildcat
+019F Setup
+0239 Session
+```
+
+## Limit (Limit Form)
+
+```
+patch=1,EE,11C5FB34,extended,0000????
+
+02BA Sonic Blade
+02BD Ars Arcanum
+02C0 Strike Raid
+02AB Ragnarok
+```

@@ -77,7 +77,7 @@ Then set the byte at 21C6C750 to 01.
 
 If at any point one of those conditions is not true the last 2 lines do nothing.
 
-# Unsupported by PCSX2
+# PCSX2-EX Only
 
 These codes are not supported by PCSX2 1.6.0 (as far as people tested)
 

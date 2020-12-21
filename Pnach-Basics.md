@@ -6,7 +6,7 @@ This means 2 things:
 
 2. Codes follow a set number of defined formats.
 
-To get into the technical stuff, Gameshark codes (and thus pnach codes) only address a portion of the game’s memory. If you're looking into memory from Cheat Engine you should be able to limit your search to the 20000000 - 2FFFFFFF range to find whatever you're looking for.
+To get into the technical stuff, Gameshark codes (and thus pnach codes) only address a portion of the game’s memory. If you're looking into memory from Cheat Engine you should be able to limit your search to the 20000000 - 21FFFFFF range to find whatever you're looking for.
 
 The formatting for codes works as follows:
 

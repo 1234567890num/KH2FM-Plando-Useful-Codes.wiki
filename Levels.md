@@ -1,6 +1,20 @@
-Each character's level has 16 (0x10) bytes. Bytes 00-03 are the EXP required to level up (cumulative). Bytes 04-07 are stats at that particular level. Bytes 08-09, 0A-0B, and 0C-0D are rewards for sword, shield, and staff respectively.
+# Normal Level
 
-# Explanation for Level's Stats
+## Structure
+
+| Offset | Type  | Content          |
+|--------|-------|------------------|
+| 0      | Int   | EXP to Level Up  |
+| 4      | Byte  | Strength         |
+| 5      | Byte  | Magic            |
+| 6      | Byte  | Defense          |
+| 7      | Byte  | AP               |
+| 8      | Short | Sword Reward ID  |
+| A      | Short | Shield Reward ID |
+| C      | Short | Staff Reward ID  |
+| E      | Short | Padding          |
+
+## Explanation for Level's Stats
 
 ```
 //AA: AP, BB: Defense, CC: Magic, DD: Strength
@@ -22,7 +36,7 @@ patch=1,EE,21D0B6CC,extended,01869284
 
 These codes will give Sora base 97 Str, 40 Mag, 22 Def, 8 AP for Level 2 before changing them to 132 Str, 146 Mag, 134 Def, 1 AP for Level 3. The stats CAN decrease, so make sure to fill up every single level's stats.
 
-# Addresses
+## Addresses
 
 Addresses shown below are for the start of the blocks for lv 1 (aka required EXP for lv2). Next level's blocks come immediately after.
 
@@ -44,6 +58,52 @@ patch=1,EE,21D10118,extended,XXXXXXXX //Riku
 
 Note: EXP required is cumulative. If it is less than the EXP required for previous level, you level up instantly. It is impossible to level down without codes.
 
-# Addendum
+## Addendum
 
 A Python script to edit everyone's EXP requirements (not just Sora's) is included in the repository. Feel free to use it.
+
+# Bonus Levels
+
+## Structure
+
+| Offset | Type  | Content        |
+|--------|-------|----------------|
+| 0      | Byte  | Fight ID       |
+| 1      | Byte  | Character ID   |
+| 2      | Byte  | HP             |
+| 3      | Byte  | MP             |
+| 4      | Byte  | Drive Gauge    |
+| 5      | Byte  | Item Slot      |
+| 6      | Byte  | Accessory Slot |
+| 7      | Byte  | Armor Slot     |
+| 8      | Short | Reward I ID    |
+| A      | Short | Reward II ID   |
+| C      | Int   | Padding        |
+
+Notes:
+- Don't input more than 2 bonuses from each block.
+- Fight ID is different to Event ID.
+
+## Character ID
+
+| ID | Character        |
+|----|------------------|
+| 1  | Sora/Roxas       |
+| 2  | Donald           |
+| 3  | Goofy            |
+| 4  | Mickey           |
+| 5  | Auron            |
+| 6  | Ping/Mulan       |
+| 7  | Aladdin          |
+| 8  | Jack Sparrow     |
+| 9  | Beast            |
+| A  | Jack Skellington |
+| B  | Simba            |
+| C  | Tron             |
+| D  | Riku             |
+
+## Fight ID
+
+THIS IS DIFFERENT FROM EVENT ID!!!
+
+TBA

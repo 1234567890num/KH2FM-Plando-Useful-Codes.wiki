@@ -1,5 +1,5 @@
-|  ID  | Type | Name |
-| ---- | ---- | ---- |
+| ID | Type | Name |
+|----| ---- | ---- |
 | 0052 | Ability | Guard |
 | 005E | Ability | High Jump LV1 |
 | 005F | Ability | High Jump LV2 |

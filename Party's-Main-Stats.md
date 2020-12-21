@@ -81,15 +81,16 @@ patch=1,EE,0032EAC8,extended,000000XX //Jack Skellington
 patch=1,EE,0032EBDC,extended,000000XX //Simba
 patch=1,EE,0032ECF0,extended,000000XX //Tron
 patch=1,EE,0032ED64,extended,000000XX //Riku
-
-XX: Party AI
-00: Technic Attack
-01: Target Attack
-02: Huddle Attack
-03: Party Attack
-04: Sora Attack
-05: Relentless Attack
 ```
+
+| XX | Party Member's AI |
+|----|-------------------|
+| 00 | Technic Attack    |
+| 01 | Target Attack     |
+| 02 | Huddle Attack     |
+| 03 | Party Attack      |
+| 04 | Sora Attack       |
+| 05 | Relentless Attack |
 
 Note: Sora and Mickey's AI shouldn't affect anything. Ally Mickey AI should be completely separate.
 

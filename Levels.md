@@ -104,6 +104,83 @@ Notes:
 
 ## Fight ID
 
-THIS IS DIFFERENT FROM EVENT ID!!!
+| ID | Fight |
+|----| ----- |
+| 00 | ??? |
+| 01 | ??? |
+| 02 | Possessor |
+| 03 | Dark Thorn |
+| 04 | Xaldin |
+| 05 | Cerberus |
+| 06 | Pete I |
+| 07 | Hydra |
+| 08 | Hades |
+| 09 | Shan-Yu |
+| 0A | Storm Rider |
+| 0B | Atlantica |
+| 0C | Beast |
+| 0D | ??? |
+| 0E | ??? |
+| 0F | Bailey Nobodies |
+| 10 | Boat Pete |
+| 11 | Pete II |
+| 12 | Prison Keeper |
+| 13 | Oogie Boogie |
+| 14 | The Experiment |
+| 15 | Captain Barbossa |
+| 16 | Grim Reaper II |
+| 17 | Xigbar |
+| 18 | Luxord |
+| 19 | Saïx |
+| 1A | Xemnas I |
+| 1B | ??? |
+| 1C | Demyx II |
+| 1D | Scar |
+| 1E | Groundshaker |
+| 1F | Hostile Program |
+| 20 | MCP |
+| 21 | Twilight Thorn |
+| 22 | Axel II |
+| 23 | Sephiroth |
+| 24 | ??? |
+| 25 | Blizzard Lord & Volcanic Lord |
+| 26 | Queen Minnie Escort |
+| 27 | The Interceptor Barrels |
+| 28 | Lock, Shock & Barrel |
+| 29 | ??? |
+| 2A | Abu Escort |
+| 2B | Village Cave Heartless |
+| 2C | ??? |
+| 2D | Dataspace Monitors |
+| 2E | Treasure Room Heartless |
+| 2F | Genie Jafar |
+| 30 | ??? |
+| 31 | Hyenas I |
+| 32 | Hyenas II |
+| 33 | ??? |
+| 34 | ??? |
+| 35 | ??? |
+| 36 | Station of Awakening Nobodies |
+| 37 | ??? |
+| 38 | Old Mansion Nobodies |
+| 39 | Phil's Training |
+| 3A | Demyx I |
+| 3B | Grim Reaper I |
+| 3C | 1000 Heartless |
+| 3D | Solar Sailor Heartless |
+| 3E | The Interceptor Pirates |
+| 3F | Betwixt and Between Nobodies |
+| 40 | Vexen AS |
+| 41 | Lexaeus AS |
+| 42 | Zexion AS |
+| 43 | Marluxia AS |
+| 44 | Larxene AS |
+| 45 | Roxas |
+| 46 | Lingering Will |
+| 47 | Xemnas II |
+| 48 | Transport to Remembrance Nobodies III |
+| 49 | Axel I |
 
-TBA
+Notes:
+- This is NOT the same as Event ID.
+- Values above 0x49 and those with ??? in the table are all untested.

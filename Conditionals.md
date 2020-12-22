@@ -47,7 +47,7 @@ Note: Generally AA=BB=CC, thus you can use just one of the three lines.
 # Controller Buttons
 
 ```
-patch=1,EE,1034D45C,extended,0000ABCD
+patch=1,EE,E001ABCD,extended,0034D45C
 A : Other Buttons
 B : D-pad
 C : Shoulder Buttons

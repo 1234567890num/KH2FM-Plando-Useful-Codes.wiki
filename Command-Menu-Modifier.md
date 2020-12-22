@@ -798,7 +798,13 @@ Notes:
 - If you change a submenu into a main menu, it'll has a bit of a display glitch. Otherwise the menuception will work fine as long as you don't go past submenu 3.
 - The value of X is a pointer. If you check the address pointed, you'll see the block determining that menu's properties. It has information about how many slots are shown, what are in those slots, etc. However, most of them are overwritten every frame. There's something not overwritten every frame which is very useful for the next section.
 - There are more menus than the ones listed here (like Mickey's or Limit Form's), but you'll need the corresponding unit to use them.
-- You can technically modify the menu by editing the values at 21C5FFD4, but it's too buggy.
+
+```
+//Fix Main Menu Page
+patch=1,EE,01C5FFD4,extended,0000000Y //0 for Page 1, 6 for Page 2
+```
+
+Note: Technically it is possible to fix other menus into the main menu this way, but it's too buggy.
 
 # Force Cursor in a Slot
 

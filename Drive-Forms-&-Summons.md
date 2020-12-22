@@ -236,7 +236,9 @@ Notes:
 
 Skills in brackets are the default abilities. There are no way to change them, so make sure to equip those abilities (see "Party Members' Stats.md" for details). Only those with default abilities are shown, but you can add more.
 
-Maximum of 24 abilities for each drive form (not including Keyblade's ability), but you can't have more than 80 visible after you add the passive abilities from base Sora.
+Notes:
+- Maximum of 24 abilities for each drive form (not including Keyblade's ability), but you can't have more than 80 visible after you add the passive abilities from base Sora.
+- Apparently there's some things going on behind the scenes which causes adding abilities to not always work. It's probably safest to add abilities starting from slot 24 and work backward from there.
 
 ```
 //Valor Form

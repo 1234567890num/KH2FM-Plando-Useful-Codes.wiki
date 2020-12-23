@@ -17,9 +17,9 @@ The formatting for codes works as follows:
 
 0AAAAAAA 000000VV -> Writes value V into address A (8-bit Write)
 
-1AAAAAAA 000000VV -> Writes value V into address A (16-bit Write)
+1AAAAAAA 0000VVVV -> Writes value V into address A (16-bit Write)
 
-2AAAAAAA 000000VV -> Writes value V into address A (32-bit Write)
+2AAAAAAA VVVVVVVV -> Writes value V into address A (32-bit Write)
 
 300000VV 0AAAAAAA -> Increases the value of address A by the value V (8-bit)
 

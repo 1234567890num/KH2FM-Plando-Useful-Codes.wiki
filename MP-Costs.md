@@ -40,7 +40,9 @@ patch=1,EE,0032F274,extended,000000YY //Bitmask
 |            10 | Magnet   |
 |            20 | Reflect  |
 
-Note: All bitmask values shown are hexadecimal.
+Notes:
+- All bitmask values shown are hexadecimal.
+- Does not work when the magic costs more than your max MP.
 
 # Limit Form Abilities
 

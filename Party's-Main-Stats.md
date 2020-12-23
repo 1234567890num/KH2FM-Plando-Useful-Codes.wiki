@@ -115,6 +115,23 @@ patch=1,EE,11D16F62,extended,0000XXXX //Goofy Bash
 patch=1,EE,11D16F64,extended,0000XXXX //Item Boost
 ```
 
+# Settings
+
+```
+patch=1,EE,01F31D30,extended,000000XX //Field Camera (00 = Auto, 01 = Manual)
+patch=1,EE,01F31D31,extended,000000XX //Right Stick (00 = Camera, 01 = Command Menu)
+patch=1,EE,01F31D32,extended,000000XX //Camera Up/Down (00 = Original, 01 = Reverse)
+patch=1,EE,01F31D33,extended,000000XX //Camera Left/Right (00 = Original, 01 = Reverse)
+patch=1,EE,01F31D34,extended,000000XX //Summon Effects (00 = Auto, 01 = Full, 02 = None)
+patch=1,EE,01F31D35,extended,000000XX //Navigational Effects (00 = ON, 01 = OFF)
+patch=1,EE,01F31D36,extended,000000XX //Vibration (00 = ON, 01 = OFF)
+patch=1,EE,01F31D37,extended,000000XX //Sound (00 = Stereo, 01 = Pro Logic II, 02 = Mono)
+patch=1,EE,01F31D38,extended,000000XX //Command Menu (00 = KH II, 01 = KH)
+patch=1,EE,0032DFC8,extended,000000XX //Current Difficulty (00 = Beginner, 01 = Standard, 02 = Proud, 03 = Critical)
+```
+
+Note: Can't set Manual Field Camera and Command Menu Right Stick simultaneously.
+
 # Others
 
 ```

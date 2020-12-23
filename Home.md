@@ -15,6 +15,7 @@ This is made to streamline the #useful-code-stuff, #useful-links, and #useful-co
   - [MP Costs](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/MP-Costs)
   - [Inventory](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Inventory)
   - [Drive Forms & Summons](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Drive-Forms-&-Summons)
+  - [Unit Stat Slots](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Unit-Stat-Slots)
 - World Codes
   - [Battle Level](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Battle-Level)
   - [Party Composition](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party-Composition)

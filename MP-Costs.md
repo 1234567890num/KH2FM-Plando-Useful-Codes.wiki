@@ -25,6 +25,21 @@ patch=1,EE,01CCD300,extended,000000XX //Reflera  (0A)
 patch=1,EE,01CCD330,extended,000000XX //Reflega  (0A)
 ```
 
+## Prevent Casting Spells when not Enough MP
+
+```
+patch=1,EE,0032F274,extended,000000YY //Bitmask
+```
+
+| Bitmask Value | Magic    |
+|--------------:|----------|
+|             1 | Fire     |
+|             2 | Blizzard |
+|             4 | Thunder  |
+|             8 | Cure     |
+|            10 | Magnet   |
+|            20 | Reflect  |
+
 # Limit Form Abilities
 
 ```

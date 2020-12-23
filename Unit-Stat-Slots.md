@@ -10,13 +10,13 @@
 |    18A | Short | Magic                  |
 |    18C | Short | Defense                |
 |    18E | Short | AP                     |
-|    1A8 | Byte  | Physical Damage        |
-|    1A9 | Byte  | Fire Damage            |
-|    1AA | Byte  | Blizzard Damage        |
-|    1AB | Byte  | Thunder Damage         |
-|    1AC | Byte  | Darkness Damage        |
-|    1AD | Byte  | Light Damage           |
-|    1AE | Byte  | Universal Damage       |
+|    1A8 | Byte  | Physical Damage %      |
+|    1A9 | Byte  | Fire Damage %          |
+|    1AA | Byte  | Blizzard Damage %      |
+|    1AB | Byte  | Thunder Damage %       |
+|    1AC | Byte  | Darkness Damage %      |
+|    1AD | Byte  | Light Damage %         |
+|    1AE | Byte  | Universal Damage %     |
 |    1BC | Float | Current MP Charge Time |
 |    1C0 | Float | Max MP Charge Time     |
 

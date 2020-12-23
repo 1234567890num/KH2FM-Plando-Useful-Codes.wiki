@@ -127,7 +127,7 @@ patch=1,EE,01F31D35,extended,000000XX //Navigational Effects (00 = ON, 01 = OFF)
 patch=1,EE,01F31D36,extended,000000XX //Vibration (00 = ON, 01 = OFF)
 patch=1,EE,01F31D37,extended,000000XX //Sound (00 = Stereo, 01 = Pro Logic II, 02 = Mono)
 patch=1,EE,01F31D38,extended,000000XX //Command Menu (00 = KH II, 01 = KH)
-patch=1,EE,0032DFC8,extended,000000XX //Current Difficulty (00 = Beginner, 01 = Standard, 02 = Proud, 03 = Critical)
+patch=1,EE,0032DFC8,extended,000000XX //Difficulty (00 = Beginner, 01 = Standard, 02 = Proud, 03 = Critical)
 ```
 
 Note: Can't set Manual Field Camera and Command Menu Right Stick simultaneously.

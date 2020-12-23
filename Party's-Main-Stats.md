@@ -120,7 +120,6 @@ patch=1,EE,11D16F64,extended,0000XXXX //Item Boost
 ```
 patch=1,EE,2032DF70,extended,XXXXXXXX //Current Munny
 patch=1,EE,2032F210,extended,XXXXXXXX //Current EXP (for everyone)
-patch=1,EE,0032DFC8,extended,000000XX //Current Difficulty (0 = Beginner, 1 = Standard, 2 = Proud, 3 = Critical)
 patch=1,EE,2032DF74,extended,XXXXXXXX //Current Playtime in frames (60 frames per second)
 
 //# of Times Saved by Mickey

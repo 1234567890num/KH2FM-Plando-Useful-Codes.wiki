@@ -22,19 +22,19 @@
 
 # Addresses
 
-```
-patch=1,EE,21C6C750,extended,XXXXXXXX //Slot 1
-patch=1,EE,21C6C4E8,extended,XXXXXXXX //Slot 2
-patch=1,EE,21C6C280,extended,XXXXXXXX //Slot 3
-patch=1,EE,21C6C018,extended,XXXXXXXX //Slot 4
-patch=1,EE,21C6BDB0,extended,XXXXXXXX //Slot 5
-patch=1,EE,21C6BB48,extended,XXXXXXXX //Slot 6
-patch=1,EE,21C6B8E0,extended,XXXXXXXX //Slot 7
-patch=1,EE,21C6B678,extended,XXXXXXXX //Slot 8
-patch=1,EE,21C6B410,extended,XXXXXXXX //Slot 9
-patch=1,EE,21C6B1A8,extended,XXXXXXXX //Slot 10
-patch=1,EE,21C6AF40,extended,XXXXXXXX //Slot 11
-```
+| Address  | Content |
+|----------|---------|
+| 21C6C750 | Slot 1  |
+| 21C6C4E8 | Slot 2  |
+| 21C6C280 | Slot 3  |
+| 21C6C018 | Slot 4  |
+| 21C6BDB0 | Slot 5  |
+| 21C6BB48 | Slot 6  |
+| 21C6B8E0 | Slot 7  |
+| 21C6B678 | Slot 8  |
+| 21C6B410 | Slot 9  |
+| 21C6B1A8 | Slot 10 |
+| 21C6AF40 | Slot 11 |
 
 Notes:
 - The game loads the characters in order of Sora -> party -> ally -> enemies.

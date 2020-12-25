@@ -234,7 +234,7 @@ Notes:
 
 # Form Abilities Codes
 
-Skills in brackets are the default abilities. There are no way to change them, so make sure to equip those abilities (see "Party Members' Stats.md" for details). Only those with default abilities are shown, but you can add more.
+Skills in brackets are the default abilities. There are no way to change them, so make sure to equip those abilities (see [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats) for details). Only those with default abilities are shown, but you can add more.
 
 Notes:
 - Maximum of 24 abilities for each drive form (not including Keyblade's ability), but you can't have more than 80 visible after you add the passive abilities from base Sora.

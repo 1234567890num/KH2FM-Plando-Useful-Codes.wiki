@@ -21,6 +21,7 @@
 Notes:
 - See "Item and Abilities ID" for the addresses of each item's block.
 - Only Main Game Texts ID work for the name and description texts.
+- You can add 0x8000 to the text ID and it still seem to work fine.
 
 # Icon ID
 

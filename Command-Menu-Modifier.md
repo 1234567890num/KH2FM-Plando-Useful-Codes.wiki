@@ -44,7 +44,7 @@ patch=1,EE,1036DC8C,extended,0000???? //Strike Raid
 patch=1,EE,1036DC8E,extended,0000???? //Ragnarok
 ```
 
-Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all still unknown.
+Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all still unknown. However, for the former two you can edit their item's action ID. See Item Modification for details.
 
 # Command Menu Page Modifier
 

@@ -4,7 +4,7 @@
 |-------:|-------|---------------------|
 |      0 | Short | Item ID             |
 |      2 | Byte  | Item Category       |
-|      3 | Byte  | ???                 |
+|      3 | Byte  | Special Property    |
 |      4 | Byte  | Type-Specific       |
 |      5 | Byte  | Material Rank       |
 |      6 | Short | Status ID           |
@@ -22,6 +22,17 @@ Notes:
 - See "Item and Abilities ID" for the addresses of each item's block.
 - Only Main Game Texts ID work for the name and description texts.
 - You can add 0x8000 to the text ID and it still seem to work fine.
+- Action ID are used by battle items and forms. These can be used to change what's displayed in the command menu (see Command Menu Modification for details).
+
+# Special Property (WIP)
+
+| Value | Property         |
+|:-----:|------------------|
+|   00  | Normal           |
+|   01  | Max amount of 1  |
+|   02  | Affect everyone? |
+
+Note: Value above 2 are untested but doesn't appear in the game.
 
 # Type-Specific (WIP)
 

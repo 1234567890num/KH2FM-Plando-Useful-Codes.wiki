@@ -84,7 +84,7 @@ Note: Technically it is possible to fix other menus into the main menu this way,
 
 # Force Cursor in a Slot
 
-Action ID used are also shown above, but the default values are repeated here for easy reference.
+All possible default Action ID are repeated here for easy reference.
 
 Note: If the value you entered isn't in the menu's slots, the code will do nothing.
 

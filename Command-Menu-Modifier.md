@@ -25,6 +25,22 @@ patch=1,EE,11C5FF7A,extended,0000???? //Cure
 patch=1,EE,11C5FF7C,extended,0000???? //Magnet
 patch=1,EE,11C5FF7E,extended,0000???? //Reflect
 
+//Item Slot Modifier
+patch=1,EE,21CDBB94,extended,0000???? //Potion
+patch=1,EE,21CDBBAC,extended,0000???? //Hi-Potion
+patch=1,EE,21CDBBC4,extended,0000???? //Ether
+patch=1,EE,21CDBBDC,extended,0000???? //Elixir
+patch=1,EE,21CDBBF4,extended,0000???? //Mega-Potion
+patch=1,EE,21CDBC0C,extended,0000???? //Mega-Ether
+patch=1,EE,21CDBC24,extended,0000???? //Megalixir
+
+//Drive Slot Modifier
+patch=1,EE,21CDC9D4,extended,0000???? //Valor Form
+patch=1,EE,21CDC9EC,extended,0000???? //Wisdom Form
+patch=1,EE,21CDCA04,extended,0000???? //Limit Form
+patch=1,EE,21CDCA1C,extended,0000???? //Master Form
+patch=1,EE,21CDCA34,extended,0000???? //Final Form
+
 //Summon Slot Modifier
 patch=1,EE,11C5FF82,extended,0000???? //Chicken Little
 patch=1,EE,11C5FF84,extended,0000???? //Genie
@@ -44,7 +60,7 @@ patch=1,EE,1036DC8C,extended,0000???? //Strike Raid
 patch=1,EE,1036DC8E,extended,0000???? //Ragnarok
 ```
 
-Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all still unknown. However, for the former two you can edit their item's action ID. See Item Modification for details.
+Note: Addresses for Limit, and Main Command Menu slots are all still unknown.
 
 # Command Menu Page Modifier
 

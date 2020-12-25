@@ -310,8 +310,8 @@ patch=1,EE,20349DF4,extended,XXXXXXXX //Base time
 //On stopwatch: (counting up)
 patch=1,EE,20349DE8,extended,XXXXXXXX //Time elapsed
 patch=1,EE,20349DF0,extended,XXXXXXXX //Time subtracted from above (yeah... I don't know why this exists either)
-//Changing shown time directly works for mushroom V,VII,XI
-//But they're changed to the code used for VI,X for consistency
-//Shown Time resets at the start of each minigame, not at the end
-//Grandstander & SB Freestyle uses combo counter instead of normal points
 ```
+
+- Changing shown time directly works for mushroom V,VII,XI but not the rest of the minigames.
+- Shown time resets at the start of each minigame, not at the end.
+- Grandstander & SB Freestyle uses combo counter instead of normal points.

@@ -208,8 +208,8 @@
 | 21CDCEBC | 0102 | Disaster | Ability |
 | 21CDCED4 | 0105 | Master Magic | Ability |
 | 21CDCEEC | 0103 | Endless Magic | Ability |
-| 21CDCF04 | 00F8 | Reflect Dummy | Ability |
-| 21CDCF1C | 00F9 | Upper Dummy | Ability |
+| 21CDCF04 | 00F8 | Anti Glide Dummy | Ability |
+| 21CDCF1C | 00F9 | Side Spin Dummy | Ability |
 | 21CDCF34 | 0209 | Combo Upper | Ability |
 | 21CDCF4C | 020A | Aerial Impulse | Ability |
 | 21CDCF64 | 0208 | Finishing Blast | Ability |

@@ -9,6 +9,13 @@ This is made to streamline the #useful-code-stuff, #useful-links, and #useful-co
   - [UCM Digits](https://pastebin.com/0dBmBnTz)
   - [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID)
   - [World, Room, and Event ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World,-Room,-and-Event-ID)
+- Item Modification
+  - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Text-&-Icon-Modification-(texts-only-for-now))
+  - Text IDs
+    - [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID)
+    - [Jiminy's Journal Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Jiminy's-Journal-Texts-ID)
+    - [Gummi Ship Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Gummi-Ship-Texts-ID)
+    - [Theater Mode Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Theater-Mode-Texts-ID)
 - Stats
   - [Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels)
   - [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats)
@@ -24,6 +31,5 @@ This is made to streamline the #useful-code-stuff, #useful-links, and #useful-co
   - [Forced Battles' UCM Addresses](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Forced-Battles'-UCM-Addresses)
   - [Minigames](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Minigames)
   - [BGM Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/BGM-Modification)
-  - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Text-&-Icon-Modification-(texts-only-for-now))
   - [Command Menu Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Command-Menu-Modifier)
   - [Shop Offers & Prices](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Shop-Offers-&-Prices)

@@ -14,6 +14,7 @@ This is made to streamline the #useful-code-stuff, #useful-links, and #useful-co
     - [Jiminy's Journal Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Jiminy's-Journal-Texts-ID)
     - [Gummi Ship Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Gummi-Ship-Texts-ID)
     - [Theater Mode Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Theater-Mode-Texts-ID)
+  - [Action ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Action-ID)
 - Item Modification
   - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Text-&-Icon-Modification-(texts-only-for-now))
 - Stats

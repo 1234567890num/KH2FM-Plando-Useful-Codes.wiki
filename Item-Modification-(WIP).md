@@ -22,7 +22,7 @@ Notes:
 - See "Item and Abilities ID" for the addresses of each item's block.
 - Only Main Game Texts ID work for the name and description texts.
 - You can add 0x8000 to the text ID and it still seem to work fine.
-- Action ID are used by battle items and forms. These can be used to change what's displayed in the command menu (see Command Menu Modification for details).
+- Action ID are used by battle items and forms. These can be used to change what's displayed in the command menu (see [Command Menu Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Command-Menu-Modification) for details).
 
 # Special Property (WIP)
 

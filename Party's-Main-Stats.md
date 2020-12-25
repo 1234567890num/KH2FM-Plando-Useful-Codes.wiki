@@ -17,7 +17,9 @@ patch=1,EE,2032EC04,extended,AABBCCDD //Tron
 patch=1,EE,2032ED18,extended,AABBCCDD //Riku
 ```
 
-Note: Sora has a default AP Boost of 50 at Critical and 2 at other difficulties. The rest all are 0 by default.
+Notes:
+- Sora has a default AP Boost of 50 at Critical and 2 at other difficulties. The rest all are 0 by default.
+- In normal play you can apply a max of 100 boosts of each stat.
 
 # Slots & Current Level
 

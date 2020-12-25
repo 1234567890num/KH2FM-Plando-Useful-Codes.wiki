@@ -5,7 +5,7 @@
 |      0 | Short | Item ID             |
 |      2 | Byte  | Item Category       |
 |      3 | Byte  | ???                 |
-|      4 | Byte  | ???                 |
+|      4 | Byte  | Type-Specific       |
 |      5 | Byte  | Material Rank       |
 |      6 | Short | Status ID           |
 |      8 | Short | Name Text ID        |
@@ -22,6 +22,18 @@ Notes:
 - See "Item and Abilities ID" for the addresses of each item's block.
 - Only Main Game Texts ID work for the name and description texts.
 - You can add 0x8000 to the text ID and it still seem to work fine.
+
+# Type-Specific (WIP)
+
+- Consumable: Percentage of HP/MP restored.
+- Boost: Amount of stat boosted.
+- Key Item: Always 0.
+- Report: Report number?
+- Material: Order of appearance in synth menu?
+- Magic: Type of magic in customization menu.
+- Weapons, Armor and Accessory: Another ID?
+- Map: World ID?
+- Ability: Order of appearance in ability menu?
 
 # Icon ID
 

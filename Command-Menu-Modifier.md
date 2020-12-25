@@ -124,14 +124,12 @@ Note: Addresses for Item, Drive, Limit, and Main Command Menu slots are all stil
 | 0055 | Spiral |
 | 0058 | Stich |
 | 0059 | Genie |
-| 005A | *crash* |
 | 005B | Connect |
 | 005C | Donald |
 | 005D | Goofy |
 | 005E | Auron |
 | 005F | Ping |
 | 0060 | Mulan |
-| 0061 | *crash* |
 | 0062 | Jack |
 | 0063 | Beast |
 | 0064 | Jack |

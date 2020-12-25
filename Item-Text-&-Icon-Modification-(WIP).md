@@ -6,7 +6,7 @@
 |      2 | Byte  | Item Category       |
 |      3 | Byte  | ???                 |
 |      4 | Byte  | ???                 |
-|      5 | Byte  | Synthesis Rank      |
+|      5 | Byte  | Material Rank       |
 |      6 | Short | Status ID           |
 |      8 | Short | Name Text ID        |
 |      A | Short | Description Text ID |

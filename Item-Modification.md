@@ -376,3 +376,5 @@ Note: Values not listed are either unused duplicate addresses or glitchy images.
 | 3B | Gear (Gummi Cost Limit Upgrade) |
 
 Note: The rest are either glitchy or has no icon.
+
+![](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/blob/main/KH2FM%20Icons.png)

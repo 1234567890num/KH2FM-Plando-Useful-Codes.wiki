@@ -979,7 +979,7 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 - **33.** Shenzi, Banzai, and Ed Battle (Protect Timon and Pumbaa)
 - **53.** To the Battlefield
 
-## 0A.03. Wildebeest Val
+## 0A.03. Wildebeest Valley (Present)
 - **02.** To the Other Side
 - **04.** Rafiki Shows the Way
 
@@ -1028,7 +1028,7 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 - **3B.** Groundshaker Battle
 - **63.** The Giant's Fall
 
-## 0A.10. Wildebeest 
+## 0A.10. Wildebeest Valley (Past)
 - **01.** The Tragedy
 
 # 0B. Atlantica

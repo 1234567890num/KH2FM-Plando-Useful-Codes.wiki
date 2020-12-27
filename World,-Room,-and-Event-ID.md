@@ -2,7 +2,7 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. 2032BAE2's
 
 Three event ID are used at 2032BAE4, 2032BAE6, and 2032BAE8. They are taken from the map, btl, and evt subfile of the .ard files. They determine the spawning of party/NPC, enemies/bosses, and cutscenes/pop-up rewards respectively.
 
-All you need to know is in most cases all 3 have the same value, which is what's listed here.
+All you need to know is in most cases all 3 event IDs have the same value, which is what's listed here.
 
 # 01. World of Darkness
 ## 01.00. The Dark Margin

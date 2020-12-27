@@ -85,7 +85,8 @@ patch=1,EE,01C584F4,extended,000000XX //Transport to Remembrance (Spawn 0x04)
 ```
 
 Notes:
-- The codes in the first section (the one with the bitmask) isn't necessary unless you set the values here to 0, in which case the event will follow its world's battle level.
+- A value of 0 will make the fight follow the world's battle level.
+- The code in the first section (the one with the bitmask) is completely separate from this.
 - Make sure to use conditionals for the corresponding world and room (event ID is optional).
 - The spawn codes here refer to the 2nd Event ID (the one from btl). It is unknown when each are used, so just apply all the codes from each area together.
 - However, we do know when each spawn ID is used in the mineshaft and transport to remembrance. Just check the event ID used in those particular fights.

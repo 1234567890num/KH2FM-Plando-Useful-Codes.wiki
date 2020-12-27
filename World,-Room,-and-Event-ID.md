@@ -488,6 +488,8 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 ## 04.16. Cavern of Remembrance: Mining Area
 - **01.** Activate the Engines
 
+## 04.17. Cavern of Remembrance: Engine Chamber
+
 ## 04.18. Cavern of Remembrance: Mineshaft
 - **01.** Heartless Waves Battle 1
 - **02.** Heartless Waves Battle 2

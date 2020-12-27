@@ -5,11 +5,7 @@
   - [UCM Digits](https://pastebin.com/0dBmBnTz)
   - [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID)
   - [World, Room, and Event ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World,-Room,-and-Event-ID)
-  - Text ID
-    - [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID)
-    - [Jiminy's Journal Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Jiminy's-Journal-Texts-ID)
-    - [Gummi Ship Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Gummi-Ship-Texts-ID)
-    - [Theater Mode Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Theater-Mode-Texts-ID)
+  - [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID)
   - [Action ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Action-ID)
 - Item Modification
   - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Modification)

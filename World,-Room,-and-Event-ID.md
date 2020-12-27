@@ -1448,7 +1448,7 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 - **B2.** The World That Never Was (Theater Mode - English)
 - **DB.** The World That Never Was (Theater Mode - Japanese)
 
-## 12.03. Memory
+## 12.03. Memory's Skyscraper
 - **01.** His Awakening
 - **02.** There Was No One There
 - **36.** Keyblade vs. Keyblade
@@ -1483,7 +1483,7 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 - **B8.** Kairi and Naminé (Theater Mode - English)
 - **E1.** Kairi and Naminé (Theater Mode - Japanese)
 
-## 12.06. N
+## 12.06. Nothing's Call
 - **01.** The Castle That Never Was
 - **BA.** The Castle That Never Was (Theater Mode - English)
 - **E3.** The Castle That Never Was (Theater Mode - Japanese)
@@ -1570,7 +1570,7 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 - **CE.** Maleficent and Pete (Theater Mode - English)
 - **F7.** Maleficent and Pete (Theater Mode - Japanese)
 
-## 12.12. The Al
+## 12.12. The Altar of Naught
 - **01.** Kingdom Hearts Will Soon Be Ready
 - **02.** Why Do You Hate the Darkness?
 - **03.** The Door to Kingdom Hearts
@@ -1606,7 +1606,7 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 - **102.** The Final Battle (Theater Mode - Japanese)
 - **103.** The Edge of Oblivion (Theater Mode - Japanese)
 
-## 12.15. Station
+## 12.15. Station of Awakening (Roxas' Battle Area)
 - **01.** Why Sora Was Chosen
 - **41.** Roxas Battle (Normal)
 - **63.** Roxas Battle (Data)

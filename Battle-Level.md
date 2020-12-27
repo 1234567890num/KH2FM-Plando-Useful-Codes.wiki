@@ -4,32 +4,91 @@ The game originally have static values pointed by the bitmask. The bitmask is th
 
 ```
 patch=1,EE,2032F254,extended,00000001 //This is the bitmask that's changed by the game as you progress
-patch=1,EE,01D112XX,extended,000000YY
-YY: The new battle level
-XX: Depends on the world
-91 = World of Darkness
-92 = Twilight Town
-93 = Destiny Islands
-94 = Hollow Bastion/Radiant Garden
-95 = Beast's Castle
-96 = Olympus Coliseum
-97 = Agrabah
-98 = The Land of Dragons
-99 = 100 Acre Wood
-9A = Pride Lands
-9B = Atlantica
-9C = Disney Castle
-9D = Timeless River
-9E = Halloween Town
-9F = World Map (With Gummi Ship, not GoA)
-A0 = Port Royal
-A1 = Space Paranoids
-A2 = The World That Never Was
+patch=1,EE,01D11291,extended,000000XX //World of Darkness
+patch=1,EE,01D11292,extended,000000XX //Twilight Town
+patch=1,EE,01D11293,extended,000000XX //Destiny Islands
+patch=1,EE,01D11294,extended,000000XX //Hollow Bastion/Radiant Garden
+patch=1,EE,01D11295,extended,000000XX //Beast's Castle
+patch=1,EE,01D11296,extended,000000XX //Olympus Coliseum
+patch=1,EE,01D11297,extended,000000XX //Agrabah
+patch=1,EE,01D11298,extended,000000XX //The Land of Dragons
+patch=1,EE,01D11299,extended,000000XX //100 Acre Wood
+patch=1,EE,01D1129A,extended,000000XX //Pride Lands
+patch=1,EE,01D1129B,extended,000000XX //Atlantica
+patch=1,EE,01D1129C,extended,000000XX //Disney Castle
+patch=1,EE,01D1129D,extended,000000XX //Timeless River
+patch=1,EE,01D1129E,extended,000000XX //Halloween Town
+patch=1,EE,01D1129F,extended,000000XX //World Map
+patch=1,EE,01D112A0,extended,000000XX //Port Royal
+patch=1,EE,01D112A1,extended,000000XX //Space Paranoids
+patch=1,EE,01D112A2,extended,000000XX //The World that Never Was
 ```
 
 Notes:
 - Make sure to remove the codes that change the bitmask in GoA to ensure there's no conflict.
+- A battle level outside [1,99] range will cause glitches.
 - With a different bitmask values, you can put in many possibilities for battle levels (explanation below). You can also just use conditionals to change the values themselves, so eh.
+
+# Exceptions
+
+These events have fixed battle levels, so we need additional codes to change them.
+
+```
+patch=1,EE,01C59658,extended,000000XX //Vexen AS
+patch=1,EE,01C55FB8,extended,000000XX //Lexaeus AS
+patch=1,EE,01C59684,extended,000000XX //Zexion AS
+patch=1,EE,01C58EDC,extended,000000XX //Marluxia AS
+patch=1,EE,01C56004,extended,000000XX //Larxene AS
+patch=1,EE,01C24188,extended,000000XX //Sephiroth
+patch=1,EE,01C55694,extended,000000XX //Terra
+
+patch=1,EE,01C597BC,extended,000000XX //Data Xemnas I
+patch=1,EE,01C55800,extended,000000XX //Data Xemnas II
+patch=1,EE,01C4A5B4,extended,000000XX //Data Xigbar
+patch=1,EE,01C59F5C,extended,000000XX //Data Xaldin
+patch=1,EE,01C5969C,extended,000000XX //Data Vexen
+patch=1,EE,01C560A0,extended,000000XX //Data Lexaeus
+patch=1,EE,01C596DC,extended,000000XX //Data Zexion
+patch=1,EE,01C51AE8,extended,000000XX //Data Saix
+patch=1,EE,01C5AE38,extended,000000XX //Data Axel
+patch=1,EE,01C4CA78,extended,000000XX //Data Demyx
+patch=1,EE,01C5320C,extended,000000XX //Data Luxord
+patch=1,EE,01C58E84,extended,000000XX //Data Marluxia
+patch=1,EE,01C55F60,extended,000000XX //Data Larxene
+patch=1,EE,01C4EEB8,extended,000000XX //Data Roxas
+patch=1,EE,01C55648,extended,000000XX //Terra Rematch
+
+patch=1,EE,01C4B5D0,extended,000000XX //Pain & Panic Cup
+patch=1,EE,01C4B948,extended,000000XX //Cerberus Cup
+patch=1,EE,01C49340,extended,000000XX //Titan Cup
+patch=1,EE,01C496B0,extended,000000XX //Goddess of Fate Cup
+patch=1,EE,01C499EC,extended,000000XX //Pain & Panic Paradox Cup
+patch=1,EE,01C49D04,extended,000000XX //Cerberus Paradox Cup
+patch=1,EE,01C4A00C,extended,000000XX //Titan Paradox Cup
+patch=1,EE,01C4A5D4,extended,000000XX //Hades Paradox Cup
+
+patch=1,EE,01C58078,extended,000000XX //Depths (Spawn 0x01)
+patch=1,EE,01C58098,extended,000000XX //Depths (Spawn 0x19)
+patch=1,EE,01C580B4,extended,000000XX //Depths (Spawn 0x1A)
+
+patch=1,EE,01C5B210,extended,000000XX //Mineshaft (Spawn 0x01)
+patch=1,EE,01C5B254,extended,000000XX //Mineshaft (Spawn 0x02)
+
+patch=1,EE,01C5960C,extended,000000XX //Engine Chamber (Spawn 0x01)
+patch=1,EE,01C59634,extended,000000XX //Engine Chamber (Spawn 0x19)
+patch=1,EE,01C59658,extended,000000XX //Engine Chamber (Spawn 0x1A)
+
+patch=1,EE,01C58448,extended,000000XX //Transport to Remembrance (Spawn 0x01)
+patch=1,EE,01C5848C,extended,000000XX //Transport to Remembrance (Spawn 0x02)
+patch=1,EE,01C584D0,extended,000000XX //Transport to Remembrance (Spawn 0x03)
+patch=1,EE,01C584F4,extended,000000XX //Transport to Remembrance (Spawn 0x04)
+```
+
+Notes:
+- A value of 0 makes the event use the world's original battle level. Otherwise you don't need to mess around with the world's original battle level too much.
+- Make sure to use conditionals for the corresponding world and room (event ID is optional).
+- The spawn codes here refer to the 2nd Event ID (the one from btl). It is unknown when each are used, so just apply all the codes from each area together.
+- However, we do know when each spawn ID is used in the mineshaft and transport to remembrance. Just check the event ID used in those particular fights.
 
 # Default
 
@@ -64,9 +123,7 @@ Notes:
 - This does not apply for events with fixed Battle Lv.
 - Current Battle Lv is shown at address 21D4937C.
 
-# Exceptions
-
-It doesn't work on fights where Battle Levels are fixed. These are:
+Exceptions:
 - Zexion AS (25)
 - Pain and Panic Cup (25)
 - Cerberus Cup (30)
@@ -79,7 +136,7 @@ It doesn't work on fights where Battle Levels are fixed. These are:
 - Cavern of Remembrance (Mineshaft B, Engine Chamber) (55)
 - Pain and Panic Paradox Cup (60)
 - Cerberus Paradox Cup (70)
-- Cave of Remembrance (Transport to Remembrance (75)
+- Cave of Remembrance (Transport to Remembrance) (75)
 - Titan Paradox Cup (80)
 - Sephiroth (80)
 - Marluxia AS (80)

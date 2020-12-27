@@ -299,7 +299,7 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 - **99.** Heartless Waves Battle
 - **155.** The Worlds Remain Unchanged
 
-## 02.20. Statio
+## 02.20. Station Plaza
 - **01.** Select Your Level Up Setup
 - **9A.** Triple Dusks Battle
 - **9B.** The Keyblade
@@ -310,13 +310,13 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 - **9D.** Twilight Thorn Battle
 - **10C.** Roxas's Victory
 
-## 02.23. The Mysterial Train
+## 02.23. The Mysterious Train
 - **9E.** Far-Off World
 
 ## 02.24. Tunnelway
 - **9F.** Vivi Clones Battle
 
-## 02.28. Between and Betwix
+## 02.28. Betwixt and Between
 - **01.** Ambushed
 - **02.** The Final Destination
 - **A0.** Nobody Wave (Without Axel as Partner)
@@ -344,9 +344,9 @@ The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. The event 
 - **02.** Maleficent's Return
 
 ## 04.01. The Dark Depths
-- **00, 00, 14.** The Battle
-- **00, 00, 15.** A Message From Sephiroth
-- **00, 00, 16.** The One-Winged Angel
+- **01, 00, 14.** The Battle
+- **01, 00, 15.** A Message From Sephiroth
+- **01, 00, 16.** The One-Winged Angel
 - **01.** Xemnas's Agenda
 - **02.** Restoring the Town
 - **4B.** Sephiroth Battle

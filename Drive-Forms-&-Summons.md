@@ -18,117 +18,137 @@ patch=1,EE,201D6388,extended,0000102D
 
 ```
 //Summons (Not shown but still granted)
-patch=1,EE,11D1A1EE,extended,0000XXXX// Summon LV2
-patch=1,EE,11D1A1F6,extended,0000XXXX// Summon LV3
-patch=1,EE,11D1A1FE,extended,0000XXXX// Summon LV4
-patch=1,EE,11D1A206,extended,0000XXXX// Summon LV5
-patch=1,EE,11D1A20E,extended,0000XXXX// Summon LV6
-patch=1,EE,11D1A216,extended,0000XXXX// Summon LV7
+patch=1,EE,11D1A1EE,extended,0000XXXX //Summon LV2
+patch=1,EE,11D1A1F6,extended,0000XXXX //Summon LV3
+patch=1,EE,11D1A1FE,extended,0000XXXX //Summon LV4
+patch=1,EE,11D1A206,extended,0000XXXX //Summon LV5
+patch=1,EE,11D1A20E,extended,0000XXXX //Summon LV6
+patch=1,EE,11D1A216,extended,0000XXXX //Summon LV7
 
 //Valor Form
-patch=1,EE,11D1A22E,extended,0000XXXX// Valor LV2
-patch=1,EE,11D1A236,extended,0000XXXX// Valor LV3
-patch=1,EE,11D1A23E,extended,0000XXXX// Valor LV4
-patch=1,EE,11D1A246,extended,0000XXXX// Valor LV5
-patch=1,EE,11D1A24E,extended,0000XXXX// Valor LV6
-patch=1,EE,11D1A256,extended,0000XXXX// Valor LV7
+patch=1,EE,11D1A22E,extended,0000XXXX //Valor LV2
+patch=1,EE,11D1A236,extended,0000XXXX //Valor LV3
+patch=1,EE,11D1A23E,extended,0000XXXX //Valor LV4
+patch=1,EE,11D1A246,extended,0000XXXX //Valor LV5
+patch=1,EE,11D1A24E,extended,0000XXXX //Valor LV6
+patch=1,EE,11D1A256,extended,0000XXXX //Valor LV7
 
 //Wisdom Form
-patch=1,EE,11D1A266,extended,0000XXXX// Wisdom LV2
-patch=1,EE,11D1A26E,extended,0000XXXX// Wisdom LV3
-patch=1,EE,11D1A276,extended,0000XXXX// Wisdom LV4
-patch=1,EE,11D1A27E,extended,0000XXXX// Wisdom LV5
-patch=1,EE,11D1A286,extended,0000XXXX// Wisdom LV6
-patch=1,EE,11D1A28E,extended,0000XXXX// Wisdom LV7
+patch=1,EE,11D1A266,extended,0000XXXX //Wisdom LV2
+patch=1,EE,11D1A26E,extended,0000XXXX //Wisdom LV3
+patch=1,EE,11D1A276,extended,0000XXXX //Wisdom LV4
+patch=1,EE,11D1A27E,extended,0000XXXX //Wisdom LV5
+patch=1,EE,11D1A286,extended,0000XXXX //Wisdom LV6
+patch=1,EE,11D1A28E,extended,0000XXXX //Wisdom LV7
 
 //Limit Form
-patch=1,EE,11D1A29E,extended,0000XXXX// Limit LV2
-patch=1,EE,11D1A2A6,extended,0000XXXX// Limit LV3
-patch=1,EE,11D1A2AE,extended,0000XXXX// Limit LV4
-patch=1,EE,11D1A2B6,extended,0000XXXX// Limit LV5
-patch=1,EE,11D1A2BE,extended,0000XXXX// Limit LV6
-patch=1,EE,11D1A2C6,extended,0000XXXX// Limit LV7
+patch=1,EE,11D1A29E,extended,0000XXXX //Limit LV2
+patch=1,EE,11D1A2A6,extended,0000XXXX //Limit LV3
+patch=1,EE,11D1A2AE,extended,0000XXXX //Limit LV4
+patch=1,EE,11D1A2B6,extended,0000XXXX //Limit LV5
+patch=1,EE,11D1A2BE,extended,0000XXXX //Limit LV6
+patch=1,EE,11D1A2C6,extended,0000XXXX //Limit LV7
 
 //Master Form
-patch=1,EE,11D1A2D6,extended,0000XXXX// Master LV2
-patch=1,EE,11D1A2DE,extended,0000XXXX// Master LV3
-patch=1,EE,11D1A2E6,extended,0000XXXX// Master LV4
-patch=1,EE,11D1A2EE,extended,0000XXXX// Master LV5
-patch=1,EE,11D1A2F6,extended,0000XXXX// Master LV6
-patch=1,EE,11D1A2FE,extended,0000XXXX// Master LV7
+patch=1,EE,11D1A2D6,extended,0000XXXX //Master LV2
+patch=1,EE,11D1A2DE,extended,0000XXXX //Master LV3
+patch=1,EE,11D1A2E6,extended,0000XXXX //Master LV4
+patch=1,EE,11D1A2EE,extended,0000XXXX //Master LV5
+patch=1,EE,11D1A2F6,extended,0000XXXX //Master LV6
+patch=1,EE,11D1A2FE,extended,0000XXXX //Master LV7
 
 //Final Form
-patch=1,EE,11D1A30E,extended,0000XXXX// Final LV2
-patch=1,EE,11D1A316,extended,0000XXXX// Final LV3
-patch=1,EE,11D1A31E,extended,0000XXXX// Final LV4
-patch=1,EE,11D1A326,extended,0000XXXX// Final LV5
-patch=1,EE,11D1A32E,extended,0000XXXX// Final LV6
-patch=1,EE,11D1A336,extended,0000XXXX// Final LV7
+patch=1,EE,11D1A30E,extended,0000XXXX //Final LV2
+patch=1,EE,11D1A316,extended,0000XXXX //Final LV3
+patch=1,EE,11D1A31E,extended,0000XXXX //Final LV4
+patch=1,EE,11D1A326,extended,0000XXXX //Final LV5
+patch=1,EE,11D1A32E,extended,0000XXXX //Final LV6
+patch=1,EE,11D1A336,extended,0000XXXX //Final LV7
 ```
 
 # EXP To Next Level
 
 ```
 //Summons EXP
-patch=1,EE,11D1A1F0,extended,0000XXXX// Exp to lvl 2
-patch=1,EE,11D1A1F8,extended,0000XXXX// Exp to lvl 3
-patch=1,EE,11D1A200,extended,0000XXXX// Exp to lvl 4
-patch=1,EE,11D1A208,extended,0000XXXX// Exp to lvl 5
-patch=1,EE,11D1A210,extended,0000XXXX// Exp to lvl 6
-patch=1,EE,11D1A218,extended,0000XXXX// Exp to lvl 7
+patch=1,EE,11D1A1F0,extended,0000XXXX //Exp to lvl 2
+patch=1,EE,11D1A1F8,extended,0000XXXX //Exp to lvl 3
+patch=1,EE,11D1A200,extended,0000XXXX //Exp to lvl 4
+patch=1,EE,11D1A208,extended,0000XXXX //Exp to lvl 5
+patch=1,EE,11D1A210,extended,0000XXXX //Exp to lvl 6
+patch=1,EE,11D1A218,extended,0000XXXX //Exp to lvl 7
 
 //Valor Form EXP
-patch=1,EE,11D1A228,extended,0000XXXX// Exp to lvl 2
-patch=1,EE,11D1A230,extended,0000XXXX// Exp to lvl 3
-patch=1,EE,11D1A238,extended,0000XXXX// Exp to lvl 4
-patch=1,EE,11D1A240,extended,0000XXXX// Exp to lvl 5
-patch=1,EE,11D1A248,extended,0000XXXX// Exp to lvl 6
-patch=1,EE,11D1A250,extended,0000XXXX// Exp to lvl 7
+patch=1,EE,11D1A228,extended,0000XXXX //Exp to lvl 2
+patch=1,EE,11D1A230,extended,0000XXXX //Exp to lvl 3
+patch=1,EE,11D1A238,extended,0000XXXX //Exp to lvl 4
+patch=1,EE,11D1A240,extended,0000XXXX //Exp to lvl 5
+patch=1,EE,11D1A248,extended,0000XXXX //Exp to lvl 6
+patch=1,EE,11D1A250,extended,0000XXXX //Exp to lvl 7
 
 //Wisdom Form EXP
-patch=1,EE,11D1A260,extended,0000XXXX// Exp to lvl 2
-patch=1,EE,11D1A268,extended,0000XXXX// Exp to lvl 3
-patch=1,EE,11D1A270,extended,0000XXXX// Exp to lvl 4
-patch=1,EE,11D1A278,extended,0000XXXX// Exp to lvl 5
-patch=1,EE,11D1A280,extended,0000XXXX// Exp to lvl 6
-patch=1,EE,11D1A288,extended,0000XXXX// Exp to lvl 7
+patch=1,EE,11D1A260,extended,0000XXXX //Exp to lvl 2
+patch=1,EE,11D1A268,extended,0000XXXX //Exp to lvl 3
+patch=1,EE,11D1A270,extended,0000XXXX //Exp to lvl 4
+patch=1,EE,11D1A278,extended,0000XXXX //Exp to lvl 5
+patch=1,EE,11D1A280,extended,0000XXXX //Exp to lvl 6
+patch=1,EE,11D1A288,extended,0000XXXX //Exp to lvl 7
 
 //Limit Form EXP
-patch=1,EE,11D1A298,extended,0000XXXX// Exp to lvl 2
-patch=1,EE,11D1A2A0,extended,0000XXXX// Exp to lvl 3
-patch=1,EE,11D1A2A8,extended,0000XXXX// Exp to lvl 4
-patch=1,EE,11D1A2B0,extended,0000XXXX// Exp to lvl 5
-patch=1,EE,11D1A2B8,extended,0000XXXX// Exp to lvl 6
-patch=1,EE,11D1A2C0,extended,0000XXXX// Exp to lvl 7
+patch=1,EE,11D1A298,extended,0000XXXX //Exp to lvl 2
+patch=1,EE,11D1A2A0,extended,0000XXXX //Exp to lvl 3
+patch=1,EE,11D1A2A8,extended,0000XXXX //Exp to lvl 4
+patch=1,EE,11D1A2B0,extended,0000XXXX //Exp to lvl 5
+patch=1,EE,11D1A2B8,extended,0000XXXX //Exp to lvl 6
+patch=1,EE,11D1A2C0,extended,0000XXXX //Exp to lvl 7
 
 //Master Form EXP
-patch=1,EE,11D1A2D0,extended,0000XXXX// Exp to lvl 2
-patch=1,EE,11D1A2D8,extended,0000XXXX// Exp to lvl 3
-patch=1,EE,11D1A2E0,extended,0000XXXX// Exp to lvl 4
-patch=1,EE,11D1A2E8,extended,0000XXXX// Exp to lvl 5
-patch=1,EE,11D1A2F0,extended,0000XXXX// Exp to lvl 6
-patch=1,EE,11D1A2F8,extended,0000XXXX// Exp to lvl 7
+patch=1,EE,11D1A2D0,extended,0000XXXX //Exp to lvl 2
+patch=1,EE,11D1A2D8,extended,0000XXXX //Exp to lvl 3
+patch=1,EE,11D1A2E0,extended,0000XXXX //Exp to lvl 4
+patch=1,EE,11D1A2E8,extended,0000XXXX //Exp to lvl 5
+patch=1,EE,11D1A2F0,extended,0000XXXX //Exp to lvl 6
+patch=1,EE,11D1A2F8,extended,0000XXXX //Exp to lvl 7
 
 //Final Form EXP
-patch=1,EE,11D1A308,extended,0000XXXX// Exp to lvl 2
-patch=1,EE,11D1A310,extended,0000XXXX// Exp to lvl 3
-patch=1,EE,11D1A318,extended,0000XXXX// Exp to lvl 4
-patch=1,EE,11D1A320,extended,0000XXXX// Exp to lvl 5
-patch=1,EE,11D1A328,extended,0000XXXX// Exp to lvl 6
-patch=1,EE,11D1A330,extended,0000XXXX// Exp to lvl 7
+patch=1,EE,11D1A308,extended,0000XXXX //Exp to lvl 2
+patch=1,EE,11D1A310,extended,0000XXXX //Exp to lvl 3
+patch=1,EE,11D1A318,extended,0000XXXX //Exp to lvl 4
+patch=1,EE,11D1A320,extended,0000XXXX //Exp to lvl 5
+patch=1,EE,11D1A328,extended,0000XXXX //Exp to lvl 6
+patch=1,EE,11D1A330,extended,0000XXXX //Exp to lvl 7
 ```
 
 Note: Independent of EXP from previous levels.
 
+# Drive Gauge Costs
+
+```
+patch=1,EE,01CCB6E0,extended,000000XX //Valor Form
+patch=1,EE,01CCB710,extended,000000XX //Wisdom Form
+patch=1,EE,01CD2D30,extended,000000XX //Limit Form
+patch=1,EE,01CCB7A0,extended,000000XX //Master Form
+patch=1,EE,01CCB7D0,extended,000000XX //Final Form
+patch=1,EE,01CCB800,extended,000000XX //Anti Form
+patch=1,EE,01CD0480,extended,000000XX //Chicken Little
+patch=1,EE,01CCC370,extended,000000XX //Genie
+patch=1,EE,01CCC3A0,extended,000000XX //Stitch
+patch=1,EE,01CCEAA0,extended,000000XX //Peter Pan
+patch=1,EE,01CD1740,extended,000000XX //Auto Valor
+patch=1,EE,01CD1770,extended,000000XX //Auto Wisdom
+patch=1,EE,01CD2D60,extended,000000XX //Auto Limit
+patch=1,EE,01CD17A0,extended,000000XX //Auto Master
+patch=1,EE,01CD17D0,extended,000000XX //Auto Final
+```
+
 # Current Drive Level
 
 ```
-patch=1,EE,0032EE26,extended,000000VV // Valor
-patch=1,EE,0032EE5E,extended,000000WW // Wisdom
-patch=1,EE,0032EE96,extended,000000LL // Limit
-patch=1,EE,0032EECE,extended,000000MM // Master
-patch=1,EE,0032EF06,extended,000000FF // Final
-patch=1,EE,0032F056,extended,000000SS // Summon
+patch=1,EE,0032EE26,extended,000000VV //Valor
+patch=1,EE,0032EE5E,extended,000000WW //Wisdom
+patch=1,EE,0032EE96,extended,000000LL //Limit
+patch=1,EE,0032EECE,extended,000000MM //Master
+patch=1,EE,0032EF06,extended,000000FF //Final
+patch=1,EE,0032F056,extended,000000SS //Summon
 ```
 
 Notes:
@@ -138,12 +158,12 @@ Notes:
 # Current Level's EXP
 
 ```
-patch=1,EE,1032EE28,extended,0000VVVV // Valor
-patch=1,EE,1032EE60,extended,0000WWWW // Wisdom
-patch=1,EE,1032EE98,extended,0000LLLL // Limit
-patch=1,EE,1032EED0,extended,0000MMMM // Master
-patch=1,EE,1032EF08,extended,0000FFFF // Final
-patch=1,EE,1032F214,extended,0000SSSS // Summon
+patch=1,EE,1032EE28,extended,0000VVVV //Valor
+patch=1,EE,1032EE60,extended,0000WWWW //Wisdom
+patch=1,EE,1032EE98,extended,0000LLLL //Limit
+patch=1,EE,1032EED0,extended,0000MMMM //Master
+patch=1,EE,1032EF08,extended,0000FFFF //Final
+patch=1,EE,1032F214,extended,0000SSSS //Summon
 ```
 
 Notes:
@@ -155,14 +175,14 @@ Notes:
 
 ```
 // Drive Bar Percentage Filled
-patch=1,EE,01C6C900,extended,000000AA
+patch=1,EE,01C6C900,extended,000000XX
 ```
 
 Note: Values more than 100 will carry over to the next gauge(s).
 
 ```
 // Current Drive Gauge
-patch=1,EE,01C6C901,extended,000000BB
+patch=1,EE,01C6C901,extended,000000XX
 ```
 
 Notes:
@@ -172,23 +192,23 @@ Notes:
 
 ```
 // Max Drive Gauge
-patch=1,EE,01C6C902,extended,000000CC
+patch=1,EE,01C6C902,extended,000000XX
 ```
 
 Note: Causes graphical glitches for values above 9.
 
 ```
 // Remaining Form/Summon Time
-patch=1,EE,21C6C904,extended,EEEEEEEE
+patch=1,EE,21C6C904,extended,XXXXXXXX
 // Max Form/Summon Time
-patch=1,EE,21C6C908,extended,FFFFFFFF
+patch=1,EE,21C6C908,extended,XXXXXXXX
 ```
 
 Note: Both of these are floats. They're counted in frames where 1 gauge = 600 frames = 10 seconds.
 
 ```
 // Maximum Form/Summon Gauge
-patch=1,EE,0032F05B,extended,000000KK
+patch=1,EE,0032F05B,extended,000000XX
 ```
 
 Note: Purely cosmetic. Independent of Form/Summon Duration
@@ -196,35 +216,34 @@ Note: Purely cosmetic. Independent of Form/Summon Duration
 # Current Form/Summon
 
 ```
-// Current Form
-patch=1,EE,0032F054,extended,000000GG
+// Current Form and Summon
+patch=1,EE,1032F054,extended,0000SSFF
 ```
+
+| FF | Form        | SS | Summon         |
+|:--:|-------------|----|----------------|
+| 00 | Base Sora   | 00 | Base Sora      |
+| 01 | Valor Form  | 01 | Chicken Little |
+| 02 | Wisdom Form | 02 | Genie          |
+| 03 | Limit Form  | 03 | Stitch         |
+| 04 | Master Form | 04 | Peter Pan      |
+| 05 | Final Form  |    |                |
+| 06 | Anti Form   |    |                |
+| 07 | Mickey      |    |                |
 
 Notes:
 - Takes effect in room transitions. Requires the current & max time codes to work properly.
-- Does not need actually obtain the respective form.
-- 00 = Base, 01 = Valor, 02 = Wisdom, 03 = Limit, 04 = Master, 05 = Final. All can be dismissed normally.
-- 06 = Anti. Can't do RC/be dismissed/use items, but still works in cutscenes.
-- 07 = Mickey. Can't use Pearl/be dismissed. May cause a softlock.
-- Higher values cause a softlock (as far as I tested).
-- Combining this and current summon code can cause problems when reverting. There's no problem if you revert them both simultaneously using another code though.
-
-```
-// Current Summon
-patch=1,EE,0032F055,extended,000000HH
-```
-
-Notes:
-- Takes effect in room transitions (mostly). Requires the current & max time codes to work properly.
-- Does not need to actually obtain the respective charm.
-- 00 = None. Causes softlock if Sora tries to summon with this in effect.
-- 01 = Chicken, 02 = Genie, 03 = Stitch, 04 = Pan. When Sora is solo, it doesn't appear, can't be dismissed, and causes softlock if Sora dies. Otherwise works just fine.
-- Higher values doesn't have anything appear. It can be dismissed, but the party members still won't appear. You can also drive, but can't revert.
-- Combining this and current form code can cause problems when reverting. There's no problem if you revert them both simultaneously using another code though.
+- Does not need actually obtain the respective form or charm.
+- Trying to summon while a HH=00 code is active causes a softlock.
+- Setting higher values for forms or summons causes glitches or softlocks.
+- Mickey can't use pearl or his usual RC.
+- Otherwise all forms and summons work as intended (including Anti Form's limitations).
+- Driving and Summoning simultaneously eats up a large part of the memory, causing t-poses or softlocks.
+- It'll also cause problems when reverting, though there's no problem if you revert them both simultaneously using another code.
 
 ```
 // Genie's Form
-patch=1,EE,0032F057,extended,000000JJ // 
+patch=1,EE,0032F057,extended,000000GG // 
 ```
 
 Notes:

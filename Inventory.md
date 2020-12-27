@@ -362,7 +362,7 @@ Bitmasks work by toggling states based on what Bits inside a Byte are 1s and whi
 | 40 | Master Form    |
 | 80 | NULL           |
 
-Note: Giving Anti Form doesn't actually work without some other code AFAIK but it will add it to the inventory and your Drive list.
+Note: Giving Anti Form will allow you to transform to it at the cost of 9 Drive Gauges.
 
 ## 2032F1F4 Bitmask
 

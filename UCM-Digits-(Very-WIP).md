@@ -808,43 +808,43 @@
 | 0320 | Tiny Gold Urn (from Phil's Training) (Object) | F_HE030_S |
 | 0321 | Large Gold Urn (from Phil's Training) (Object) | F_HE030_L |
 | 0322 | Freeze |  |
-| 0323 | Roxas (Valor Form) (aka. Dual-Wielded Roxas) |  |
-| 0324 | Nala (Dummy) |  |
-| 0325 | "Gargoyle" (Object) |  |
-| 0326 | "Guillotine" (Object) |  |
-| 0327 | "Explosion from the ground" (Object) |  |
-| 0328 | "Spooky Door" (Object) |  |
-| 0329 | "Rollerskates?" (Object) (Dummy) |  |
-| 032A | "Christmas Door" (Object) |  |
-| 032B | "Present" (Object) (Dummy) |  |
-| 032C | "Long Platform?" (Object) (Dummy) |  |
-| 032D | "Rope" (Object) (Dummy) |  |
-| 032E | "Sally's Leg" (Object) (Dummy) |  |
+| 0323 | Roxas (Valor Form) (aka. Dual-Wielded Roxas) | P_EX110_BTLF |
+| 0324 | Nala (Dummy) | H_LK030 |
+| 0325 | Spitting Fountain (Object) | F_NM020 |
+| 0326 | Guillotine (Object) | F_NM000 |
+| 0327 | Exploding Sewer (Object) | F_NM010 |
+| 0328 | Spooky Door (Object) | F_NM030 |
+| 0329 | Rollerskates? (Object) (Dummy) | F_NM560_ISHIDA |
+| 032A | Christmas Door (Object) | F_NM620_ISHIDA |
+| 032B | Decoy Present (Object) (Dummy) | F_NM650_ISHIDA |
+| 032C | Conveyor Belt (Object) (Dummy) | F_NM680_ISHIDA |
+| 032D | Rope (Object) (Dummy) | F_NM750_ISHIDA |
+| 032E | Sally's Leg (Object) (Dummy) | F_NM760_ISHIDA |
 | 032F | Freeze |  |
 | 0330 | Freeze |  |
-| 0331 | Belle (NPC) (Dummy) |  |
-| 0332 | Treasure Chest (Little) (Agrabah) (Object) |  |
-| 0333 | Treasure Chest (Little) (Port Royal) |  |
-| 0334 | Treasure Chest (Little) (Halloween Town) |  |
-| 0335 | Treasure Chest (Little) (Land of Dragons) |  |
-| 0336 | Treasure Chest (Little) (100 Acre Wood) |  |
-| 0337 | Treasure Chest (Little) (Disney Castle) |  |
-| 0338 | Treasure Chest (Little) (Timeless River) |  |
-| 0339 | Treasure Chest (Little) (The World That Never Was) |  |
-| 033A | Treasure Chest (Big) (Beast's Castle) |  |
-| 033B | Treasure Chest (Big) (Olympus Coliseum) |  |
-| 033C | Treasure Chest (Big) (Agrabah) |  |
-| 033D | Treasure Chest (Big) (Port Royal) |  |
-| 033E | Treasure Chest (Big) (Halloween Town) |  |
-| 033F | Treasure Chest (Big) (Land of Dragons) |  |
-| 0340 | Treasure Chest (Big) (100 Acre Woods) |  |
-| 0341 | Treasure Chest (Big) (Disney Castle) |  |
-| 0342 | Treasure Chest (Big) (Timeless River) |  |
-| 0343 | Treasure Chest (Big) (The World That Never Was) |  |
-| 0344 | Demyx (T-Stance) (Dummy) |  |
-| 0345 | "Duck" (Toy) (Object) (Dummy) |  |
-| 0346 | "Pumpkin Box" (Object) (Dummy) |  |
-| 0347 | "Part Door" (Object) (Dummy) |  |
+| 0331 | Belle (NPC) (Dummy) | N_BB010_RTN |
+| 0332 | Treasure Chest (Little) (Agrabah) | F_EX030_AL |
+| 0333 | Treasure Chest (Little) (Port Royal) | F_EX030_CA |
+| 0334 | Treasure Chest (Little) (Halloween Town) | F_EX030_NM |
+| 0335 | Treasure Chest (Little) (Land of Dragons) | F_EX030_MU |
+| 0336 | Treasure Chest (Little) (100 Acre Wood) | F_EX030_PO |
+| 0337 | Treasure Chest (Little) (Disney Castle) |F_EX030_DC  |
+| 0338 | Treasure Chest (Little) (Timeless River) | F_EX030_WI |
+| 0339 | Treasure Chest (Little) (The World That Never Was) | F_EX030_EH |
+| 033A | Treasure Chest (Big) (Beast's Castle) | F_EX040_BB |
+| 033B | Treasure Chest (Big) (Olympus Coliseum) | F_EX040_HE |
+| 033C | Treasure Chest (Big) (Agrabah) | F_EX040_AL |
+| 033D | Treasure Chest (Big) (Port Royal) | F_EX040_CA |
+| 033E | Treasure Chest (Big) (Halloween Town) | F_EX040_NM |
+| 033F | Treasure Chest (Big) (Land of Dragons) | F_EX040_MU |
+| 0340 | Treasure Chest (Big) (100 Acre Woods) | F_EX040_PO |
+| 0341 | Treasure Chest (Big) (Disney Castle) | F_EX040_DC |
+| 0342 | Treasure Chest (Big) (Timeless River) | F_EX040_WI |
+| 0343 | Treasure Chest (Big) (The World That Never Was) | F_EX040_EH |
+| 0344 | Demyx (T-Stance) (Dummy) | H_EX580 |
+| 0345 | Duck (Toy) (Object) (Dummy) | F_NM510_ISHIDA |
+| 0346 | Pumpkin Box (Object) (Dummy) | F_NM520_ISHIDA |
+| 0347 | Lab Door (Object) (Dummy) | F_NM530_ISHIDA |
 | 0348 | Freeze |  |
 | 0349 | Freeze |  |
 | 034A | Freeze |  |
@@ -854,24 +854,24 @@
 | 034E | Freeze |  |
 | 034F | Freeze |  |
 | 0350 | Freeze |  |
-| 0351 | Nothing |  |
+| 0351 | Nothing | F_HB010 |
 | 0352 | Freeze |  |
-| 0353 | "Burning House" (Object) |  |
+| 0353 | "Burning House" (Object) | F_WI020 |
 | 0354 | Freeze |  |
 | 0355 | Freeze |  |
 | 0356 | Freeze |  |
-| 0357 | Tron (T-Stance) (Dummy) |  |
-| 0358 | "A Board?" (Object) (Dummy) |  |
+| 0357 | Tron (T-Stance) (Dummy) | H_TR010 |
+| 0358 | "A Board?" (Object) (Dummy) | F_AL570_MATSU |
 | 0359 | Freeze |  |
 | 035A | Freeze |  |
 | 035B | Sora (A Blustery Rescue) | PO06_PLAYER |
 | 035C | Sora (Hunny Slider) | PO07_PLAYER |
 | 035D | Sora (Balloon Bounce) | PO08_PLAYER |
-| 035E | Sark (Boss) |  |
-| 035F | MCP Walls (Object) |  |
-| 0360 | Sark's Wall with Reaction Commands (Object) |  |
-| 0361 | "Grey Triangle" (Object) (Dummy) |  |
-| 0362 | Elizabeth Swann (T- Pose / T-Stance) (Dummy) |  |
+| 035E | Sark (Boss) | N_TR010_BTL |
+| 035F | MCP Walls (Object) | F_TR050 |
+| 0360 | Sark's Wall with Reaction Commands (Object) | F_TR060 |
+| 0361 | "Grey Triangle" (Object) (Dummy) | B_EX200 |
+| 0362 | Elizabeth Swann (T- Pose / T-Stance) (Dummy) | H_CA020 |
 | 0363 | Freeze |  |
 | 0364 | Freeze |  |
 | 0365 | Freeze |  |
@@ -905,49 +905,49 @@
 | 0381 | Freeze |  |
 | 0382 | Freeze |  |
 | 0383 | Freeze |  |
-| 0384 | Nothing |  |
-| 0385 | Sark (T-Stance) (Dummy) |  |
-| 0386 | "Freeze" |  |
-| 0387 | Ursula (Large) (T-Stance) (Dummy) |  |
-| 0388 | "Data Fragment in the ground" (Object) (Dummy) |  |
-| 0389 | Donald (Atlantica-Form) (Dummy) |  |
-| 038A | Ursula (T-Stance) (Dummy) |  |
+| 0384 | Nothing | W_EX000 |
+| 0385 | Sark (T-Stance) (Dummy) | N_TR010_TSURU |
+| 0386 | "Freeze" | LAST_ATTACKER |
+| 0387 | Ursula (Large) (T-Stance) (Dummy) | N_LM270_MATSU |
+| 0388 | "Data Fragment in the ground" (Object) (Dummy) | N_LM280_MATSU |
+| 0389 | Donald (Atlantica-Form) (Dummy) | H_LM070 |
+| 038A | Ursula (T-Stance) (Dummy) | H_LM090 |
 | 038B | Freeze |  |
-| 038C | Ursula (T-Stance) (Dummy) |  |
+| 038C | Ursula (T-Stance) (Dummy) | N_LM290_MATSU |
 | 038D | Freeze |  |
 | 038E | Freeze |  |
-| 038F | "Wooden Boat" (Object) (Dummy) |  |
-| 0390 | "Box, Barrel, and Boards in the ground" (Object) (Dummy) |  |
-| 0391 | "Board" (Object) (Dummy) |  |
+| 038F | "Wooden Boat" (Object) (Dummy) | F_LM570_MATSU |
+| 0390 | "Box, Barrel, and Boards in the ground" (Object) (Dummy) |F_LM580_MATSU  |
+| 0391 | "Board" (Object) (Dummy) | F_LM590_MATSU |
 | 0392 | Freeze |  |
 | 0393 | Freeze |  |
 | 0394 | Jack Sparrow (Undead) (T-Stance) (Attackable) (Dummy) | P_CA000_SKL_NPC |
-| 0395 | Merlin (Dummy) |  |
-| 0396 | Donald (Atlantica) (May crash elsewhere) |  |
-| 0397 | Goofy (Atlantica) (May crash elsewhere) |  |
+| 0395 | Merlin (Dummy) | N_HB030_TSURU |
+| 0396 | Donald (Atlantica) (May crash elsewhere) | N_LM010_PLY |
+| 0397 | Goofy (Atlantica) (May crash elsewhere) | N_LM020_PLY |
 | 0398 | Freeze |  |
 | 0399 | Freeze |  |
-| 039A | Hydra's Head (Boss) |  |
+| 039A | Hydra's Head (Boss) | B_HE110 |
 | 039B | Freeze |  |
-| 039C | "Data Lift" (Object) (Dummy) |  |
-| 039D | "Data Thing" (Object) (Dummy) |  |
-| 039E | "Solar Sailer" (Object) (Dummy) |  |
-| 039F | Tron (T-Stance) (Dummy) |  |
-| 03A0 | Oogie's Moving Conveyors (Oogie Fight) |  |
-| 03A1 | Freeze |  |
-| 03A2 | Freeze |  |
-| 03A3 | Freeze |  |
-| 03A4 | Freeze |  |
-| 03A5 | Freeze |  |
-| 03A6 | Freeze |  |
-| 03A7 | Freeze |  |
-| 03A8 | Freeze |  |
-| 03A9 | Freeze |  |
-| 03AA | Freeze |  |
-| 03AB | Freeze |  |
-| 03AC | Freeze |  |
+| 039C | "Data Lift" (Object) (Dummy) | F_TR510 |
+| 039D | "Data Thing" (Object) (Dummy) | F_TR520 |
+| 039E | "Solar Sailer" (Object) (Dummy) | F_TR540 |
+| 039F | Tron (T-Stance) (Dummy) | H_TR010_TSURU |
+| 03A0 | Oogie's Moving Conveyors (Oogie Fight) | F_NM140 |
+| 03A1 | Freeze | WM_CURSOR |
+| 03A2 | Freeze | WM_SYMBOL_TT |
+| 03A3 | Freeze | WM_SYMBOL_HB |
+| 03A4 | Freeze | WM_SYMBOL_MU |
+| 03A5 | Freeze | WM_SYMBOL_BB |
+| 03A6 | Freeze | WM_SYMBOL_HE |
+| 03A7 | Freeze | WM_SYMBOL_DC |
+| 03A8 | Freeze | WM_SYMBOL_LM |
+| 03A9 | Freeze | WM_SYMBOL_CA |
+| 03AA | Freeze | WM_SYMBOL_NM |
+| 03AB | Freeze | WM_SYMBOL_AL |
+| 03AC | Freeze | WM_SYMBOL_LK |
 | 03AD | Freeze |  |
-| 03AE | Nothing |  |
+| 03AE | Nothing | WM_GUMI_01 |
 | 03AF | Freeze |  |
 | 03B0 | Freeze |  |
 | 03B1 | Freeze |  |
@@ -955,26 +955,26 @@
 | 03B3 | Freeze |  |
 | 03B4 | Freeze |  |
 | 03B5 | Freeze |  |
-| 03B6 | "Mickey's Throne" (Object) (Dummy) |  |
+| 03B6 | Mickey's Throne (Object) (Dummy) | F_DC510 |
 | 03B7 | Freeze |  |
-| 03B8 | Item |  |
-| 03B9 | Synthesis Item |  |
-| 03BA | Special Item |  |
-| 03BB | Special Synthesis Item |  |
-| 03BC | Box (Oogie Fight) (Object) (Dummy) |  |
-| 03BD | Oogie's Gift (contains Enemy) (Object) |  |
-| 03BE | Sora (Atlantica) (May crash elsewhere) |  |
+| 03B8 | Item Drop | PRIZE_BOX_YELLOW |
+| 03B9 | Synthesis Item Drop | PRIZE_BOX_RED |
+| 03BA | Special Item Drop | PRIZE_BOX_BLUE |
+| 03BB | Special Synthesis Item Drop | PRIZE_BOX_GREEN |
+| 03BC | Box (Oogie Fight) (Object) (Dummy) | F_NM100 |
+| 03BD | Oogie's Gift (contains Enemy) (Object) | F_NM110 |
+| 03BE | Sora (Atlantica) (May crash elsewhere) | P_LM100 |
 | 03BF | Freeze |  |
 | 03C0 | Freeze |  |
 | 03C1 | Freeze |  |
 | 03C2 | Freeze |  |
 | 03C3 | Freeze |  |
-| 03C4 | Sark (Large) (Boss) |  |
+| 03C4 | Sark (Large) (Boss) | N_TR010_BTL_L |
 | 03C5 | Freeze |  |
-| 03C6 | Spiky Wall (Oogie Fight) (Object) |  |
-| 03C7 | Present Generator (Gift Wrapping Mini-Game) (Object) |  |
-| 03C8 | Present Gun (Gift Wrapping Mini-Game) (Object) |  |
-| 03C9 | Oogie's Terminal Switch (Oogie Fight) |  |
+| 03C6 | Spiky Wall (Oogie Fight) (Object) | F_NM120 |
+| 03C7 | Present Generator (Gift Wrapping Mini-Game) (Object) | F_NM160 |
+| 03C8 | Present Gun (Gift Wrapping Mini-Game) (Object) | F_NM180 |
+| 03C9 | Oogie's Terminal Switch (Oogie Fight) | F_NM130 |
 | 03CA | Freeze |  |
 | 03CB | Freeze |  |
 | 03CC | Freeze |  |
@@ -991,69 +991,69 @@
 | 03D7 | Freeze |  |
 | 03D8 | Freeze |  |
 | 03D9 | Freeze |  |
-| 03DA | Demyx (Hooded) (T-Stance) (Dummy) |  |
-| 03DB | Pete (Timeless River) (Ally) |  |
-| 03DC | Auron (Statue) (Dummy) |  |
+| 03DA | Demyx (Hooded) (T-Stance) (Dummy) | N_EX770 |
+| 03DB | Pete (Timeless River) (Ally) | N_WI010_BTL |
+| 03DC | Auron (Statue) (Dummy) | F_HE600 |
 | 03DD | Freeze |  |
-| 03DE | Maleficent's Raven (T-Stance) (Dummy) |  |
+| 03DE | Maleficent's Raven (T-Stance) (Dummy) | N_EX800 |
 | 03DF | Freeze |  |
-| 03E0 | Lock (Dummy) (From Prison Keeper) |  |
-| 03E1 | Shock (Dummy) (From Prison Keeper) |  |
-| 03E2 | Barrel (Dummy) (From Prison Keeper) |  |
-| 03E3 | Shan-Yu (T-Stance) (Dummy) |  |
-| 03E4 | Lumiere (Dummy) |  |
-| 03E5 | Xaldin (Boss) |  |
-| 03E6 | Sora (Valor Form) (Halloween Town) (Glitchy) |  |
-| 03E7 | Sora (Wisdom Form) (Halloween Town) (Glitchy) |  |
-| 03E8 | Sora (Master Form) (Halloween Town) (Glitchy) |  |
-| 03E9 | Sora (Final Form) (Halloween Town) (Glitchy) |  |
-| 03EA | Sora (Anti Form) (Halloween Town) (Glitchy) |  |
-| 03EB | Oogie's Terminal (Oogie Fight) (Object) (Dummy) |  |
-| 03EC | "Door to Timeless River" (Object) (Dummy) |  |
-| 03ED | Xaldin (Hooded) (T-Stance) (Dummy) |  |
-| 03EE | Freeze |  |
-| 03EF | "Part of a Disney Castle Door" (Object) (Dummy) |  |
-| 03F0 | Jack Skellington (T-Stance) (Dummy) |  |
-| 03F1 | Xaldin (with Spears) (T-Stance) (Dummy) |  |
+| 03E0 | Lock (Dummy) (From Prison Keeper) | N_NM050_BTL_2 |
+| 03E1 | Shock (Dummy) (From Prison Keeper) | N_NM060_BTL_2 |
+| 03E2 | Barrel (Dummy) (From Prison Keeper) | N_NM070_BTL_2 |
+| 03E3 | Shan-Yu (T-Stance) (Dummy) | H_MU050 |
+| 03E4 | Lumiere (Dummy) | N_BB060_RTN |
+| 03E5 | Xaldin (Boss) | B_EX130 |
+| 03E6 | Sora (Valor Form) (Halloween Town) (Glitchy) | P_EX100_NM_BTLF |
+| 03E7 | Sora (Wisdom Form) (Halloween Town) (Glitchy) | P_EX100_NM_MAGF |
+| 03E8 | Sora (Master Form) (Halloween Town) (Glitchy) | P_EX100_NM_TRIF |
+| 03E9 | Sora (Final Form) (Halloween Town) (Glitchy) |  	P_EX100_NM_ULTF |
+| 03EA | Sora (Anti Form) (Halloween Town) (Glitchy) |  	P_EX100_NM_HTLF |
+| 03EB | Oogie's Terminal (Oogie Fight) (Object) (Dummy) | F_NM080 |
+| 03EC | "Door to Timeless River" (Object) (Dummy) | F_DC580 |
+| 03ED | Xaldin (Hooded) (T-Stance) (Dummy) | N_EX850 |
+| 03EE | Freeze | MENU_FRIEND_3 |
+| 03EF | "Part of a Disney Castle Door" (Object) (Dummy) | F_DC520 |
+| 03F0 | Jack Skellington (T-Stance) (Dummy) | H_NM000 |
+| 03F1 | Xaldin (with Spears) (T-Stance) (Dummy) | H_EX670 |
 | 03F2 | Freeze |  |
-| 03F3 | "Wall" (Object) (Dummy) |  |
-| 03F4 | Barbossa (Attackable) (T-Stance) (Dummy) |  |
-| 03F5 | Barbossa (Undead) (Attackable) (T-Stance) (Dummy) |  |
+| 03F3 | "Wall" (Object) (Dummy) | F_BB680 |
+| 03F4 | Barbossa (Attackable) (T-Stance) (Dummy) | B_CA010_HUM_NPC |
+| 03F5 | Barbossa (Undead) (Attackable) (T-Stance) (Dummy) | B_CA010_SKL_NPC |
 | 03F6 | Freeze |  |
-| 03F7 | Barbossa (Boss) |  |
-| 03F8 | Nothing |  |
-| 03F9 | Nothing |  |
-| 03FA | Nothing |  |
-| 03FB | "Data Thing" (Object) (Dummy) |  |
-| 03FC | "Data Thing" (Object) (Dummy) |  |
-| 03FD | "Data Thing" (Object) (Dummy) |  |
-| 03FE | "Tiny Pyramid" (Object) (Dummy) |  |
-| 03FF | The Beast (Prince Outfit) (NPC) (Dummy) |  |
-| 0400 | Chip (NPC) (Dummy) |  |
-| 0401 | Cogsworth (NPC) (Dummy) |  |
-| 0402 | Mrs. Potts (NPC) (Dummy) |  |
-| 0403 | The Wardrobe (NPC) (Dummy) |  |
-| 0404 | Belle (Ball Dress) (Dummy) |  |
-| 0405 | The Beast (NPC) (Dummy) |  |
-| 0406 | Nothing |  |
+| 03F7 | Barbossa (Boss) | B_CA010 |
+| 03F8 | Nothing | F_TR080 |
+| 03F9 | Nothing | F_TR090 |
+| 03FA | Nothing | F_TR100 |
+| 03FB | Data Thing (Object) (Dummy) | F_TR110 |
+| 03FC | Data Thing (Object) (Dummy) | F_TR120 |
+| 03FD | Data Thing (Object) (Dummy) | F_TR130 |
+| 03FE | Tiny Pyramid (Object) (Dummy) | F_MU590 |
+| 03FF | The Beast (Prince Outfit) (NPC) (Dummy) | N_BB020_RTN |
+| 0400 | Chip (NPC) (Dummy) | N_BB040_RTN |
+| 0401 | Cogsworth (NPC) (Dummy) | N_BB050_RTN |
+| 0402 | Mrs. Potts (NPC) (Dummy) | N_BB070_RTN |
+| 0403 | The Wardrobe (NPC) (Dummy) | N_BB080_RTN |
+| 0404 | Belle (Ball Dress) (Dummy) |  N_BB090_RTN|
+| 0405 | The Beast (NPC) (Dummy) | P_BB000_RTN |
+| 0406 | Nothing | TR_PLAYER |
 | 0407 | Freeze |  |
 | 0408 | Freeze |  |
-| 0409 | "Crane from Port Royal" (Object)  |  |
-| 040A | "Crane from Port Royal" (Object)  |  |
-| 040B | Volcanic Lord (Boss) |  |
-| 040C | Blizzard Lord  (Boss) |  |
+| 0409 | Crane from Port Royal (Object) | F_CA030_DARK |
+| 040A | Crane from Port Royal (Object) | F_CA030_LIGHT |
+| 040B | Volcanic Lord (Boss) | B_AL100_FIRE |
+| 040C | Blizzard Lord  (Boss) | B_AL100_ICE |
 | 040D | Jack Sparrow (NPC) (Dummy) | P_CA000_RTN |
-| 040E | Elizabeth Swann (NPC) (Dummy) |  |
-| 040F | Will Turner (NPC) (Dummy) |  |
+| 040E | Elizabeth Swann (NPC) (Dummy) | N_CA010_RTN |
+| 040F | Will Turner (NPC) (Dummy) | N_CA020_RTN |
 | 0410 | Freeze |  |
-| 0411 | "Rock" (Object) (Dummy) |  |
-| 0412 | "Agrabah Tent" (Object) (Dummy) |  |
+| 0411 | "Rock" (Object) (Dummy) | F_HE560 |
+| 0412 | "Agrabah Tent" (Object) (Dummy) | F_AL520_MATSU |
 | 0413 | Jack Sparrow (Undead) (T-Stance) (Dummy) | H_CA030 |
 | 0414 | Freeze |  |
-| 0415 | Mickey (NPC) (Timeless River) (T-Stance) (Dummy) |  |
+| 0415 | Mickey (NPC) (Timeless River) (T-Stance) (Dummy) |N_WI050_ISHI  |
 | 0416 | Freeze |  |
 | 0417 | Freeze |  |
-| 0418 | Triton (Algae Form) (Dummy) |  |
+| 0418 | Triton (Algae Form) (Dummy) | N_LM300_MATSU |
 | 0419 | Freeze |  |
 | 041A | Freeze |  |
 | 041B | Freeze |  |
@@ -1063,64 +1063,64 @@
 | 041F | Freeze |  |
 | 0420 | Freeze |  |
 | 0421 | Freeze |  |
-| 0422 | Iago (NPC) (Dummy) |  |
-| 0423 | "Present Box from Lock/Shock/Barrel Battle" (Object) |  |
-| 0424 | "Present Box from Gift Wrapping Mini-Game" (Object) |  |
-| 0425 | "Present Box from Gift Wrapping Mini-Game" (Object) |  |
-| 0426 | "Present Box from Gift Wrapping Mini-Game" (Object) |  |
-| 0427 | "Present Box from Gift Wrapping Mini-Game" (Object) |  |
-| 0428 | Winnie the Pooh (NPC) (Dummy) |  |
-| 0429 | Tigger (NPC) (Dummy) |  |
-| 042A | Piglet (NPC) (Dummy) |  |
-| 042B | Rabbit (NPC) (Dummy) |  |
-| 042C | Owl (NPC) (Dummy) |  |
-| 042D | Kanga (NPC) (Dummy) |  |
-| 042E | "Black Branch" (Object) (Dummy) |  |
-| 042F | Barbossa (T-Stance) (Dummy) |  |
-| 0430 | "TT-Train (Violet)" (Object) (Dummy) |  |
-| 0431 | "TT-Train (Violet) Door" (Object) (Dummy) |  |
-| 0432 | "Gate 0" (Object) (Dummy) |  |
-| 0433 | Donald (NPC) (Dummy) |  |
-| 0434 | Goofy (NPC) (Dummy) |  |
-| 0435 | Ariel (NPC) (Dummy) |  |
-| 0436 | Sebastian (NPC) (Dummy) |  |
-| 0437 | Flounder (NPC) (Dummy) |  |
+| 0422 | Iago (NPC) (Dummy) | N_AL020_RTN |
+| 0423 | Present Box from Lock/Shock/Barrel Battle (Object) | F_NM170_CATCH |
+| 0424 | Present Box from Gift Wrapping Mini-Game XL (Object) | F_NM170_XL |
+| 0425 | Present Box from Gift Wrapping Mini-Game L (Object) | F_NM170_L |
+| 0426 | Present Box from Gift Wrapping Mini-Game M (Object) | F_NM170_M |
+| 0427 | Present Box from Gift Wrapping Mini-Game S (Object) | F_NM170_S |
+| 0428 | Winnie the Pooh (NPC) (Dummy) | N_PO010_RTN |
+| 0429 | Tigger (NPC) (Dummy) | N_PO020_RTN |
+| 042A | Piglet (NPC) (Dummy) | N_PO030_RTN |
+| 042B | Rabbit (NPC) (Dummy) | N_PO050_RTN |
+| 042C | Owl (NPC) (Dummy) | N_PO060_RTN |
+| 042D | Kanga (NPC) (Dummy) | N_PO080_RTN |
+| 042E | "Black Branch" (Object) (Dummy) | F_MU530 |
+| 042F | Barbossa (T-Stance) (Dummy) | H_CA050 |
+| 0430 | TT Train (Violet) (Object) (Dummy) | F_TT600 |
+| 0431 | TT Train (Violet) Door (Object) (Dummy) | F_TT610 |
+| 0432 | Gate 0 (Object) (Dummy) | F_TT790 |
+| 0433 | Donald (NPC) (Dummy) | P_EX020_RTN |
+| 0434 | Goofy (NPC) (Dummy) | P_EX030_RTN |
+| 0435 | Ariel (NPC) (Dummy) | N_LM030_RTN |
+| 0436 | Sebastian (NPC) (Dummy) | N_LM050_RTN |
+| 0437 | Flounder (NPC) (Dummy) | N_LM060_RTN |
 | 0438 | Freeze |  |
 | 0439 | Freeze |  |
 | 043A | Freeze |  |
 | 043B | Freeze |  |
 | 043C | Freeze |  |
 | 043D | Freeze |  |
-| 043E | Will Turner (T-Stance) (Dummy) |  |
-| 043F | Li Shang (NPC) (Dummy) |  |
-| 0440 | Yao (NPC) (Dummy) |  |
-| 0441 | Chien-Po (NPC) (Dummy) |  |
-| 0442 | Ling (NPC) (Dummy) |  |
-| 0443 | Emperor of China (Sitting) (NPC) (Dummy) |  |
-| 0444 | Chinese Soldier 1 (NPC) (Dummy) |  |
-| 0445 | Chinese Soldier 2 (NPC) (Dummy) |  |
-| 0446 | Hercules (NPC) (Dummy) |  |
+| 043E | Will Turner (T-Stance) (Dummy) | H_CA040 |
+| 043F | Li Shang (NPC) (Dummy) | N_MU010_RTN |
+| 0440 | Yao (NPC) (Dummy) | N_MU020_RTN |
+| 0441 | Chien-Po (NPC) (Dummy) | N_MU030_RTN |
+| 0442 | Ling (NPC) (Dummy) | N_MU040_RTN |
+| 0443 | Emperor of China (Sitting) (NPC) (Dummy) | N_MU050_RTN |
+| 0444 | Chinese Soldier 1 (NPC) (Dummy) | N_MU060_RTN |
+| 0445 | Chinese Soldier 2 (NPC) (Dummy) | N_MU070_RTN |
+| 0446 | Hercules (NPC) (Dummy) | N_HE010_RTN |
 | 0447 | Freeze |  |
 | 0448 | Freeze |  |
 | 0449 | Freeze |  |
 | 044A | Freeze |  |
 | 044B | Freeze |  |
 | 044C | Freeze |  |
-| 044D | Philoctetes (NPC) (Dummy) |  |
-| 044E | Megara (NPC) (Dummy) |  |
-| 044F | Pegasus (NPC) (Dummy) |  |
-| 0450 | Pain (NPC) (Dummy) |  |
-| 0451 | Panic (NPC) (Dummy) |  |
-| 0452 | Hades (NPC) (Dummy) |  |
-| 0453 | Undead Pirate A (Enemy) |  |
-| 0454 | Undead Pirate B (Enemy) |  |
-| 0455 | Undead Pirate C (Enemy) |  |
-| 0456 | Freeze |  |
-| 0457 | "Ride the Wind" (Reaction Command) |  |
+| 044D | Philoctetes (NPC) (Dummy) | N_HE020_RTN |
+| 044E | Megara (NPC) (Dummy) | N_HE030_RTN |
+| 044F | Pegasus (NPC) (Dummy) | N_HE040_RTN |
+| 0450 | Pain (NPC) (Dummy) | N_HE050_RTN |
+| 0451 | Panic (NPC) (Dummy) | N_HE060_RTN |
+| 0452 | Hades (NPC) (Dummy) | B_HE030_RTN |
+| 0453 | Undead Pirate A (Enemy) | B_CA020 |
+| 0454 | Undead Pirate B (Enemy) | B_CA030 |
+| 0455 | Undead Pirate C (Enemy) | B_CA040 |
+| 0456 | Freeze | WM_SYMBOL_EH |
+| 0457 | "Ride the Wind" (Reaction Command) | F_MU070_BOSS |
 | 0458 | Freeze |  |
-| 0459 | Groundshaker (Boss) |  |
-| 045A | Strafer (Enemy) |  |
-| 045B | Peter Pan (Summon) |  |
+| 0459 | Groundshaker (Boss) | B_LK120 |
+| 045A | Strafer (Enemy) | M_EX610 |
+| 045B | Peter Pan (Summon) | P_EX330 |
 | 045C | Freeze |  |
 | 045D | Freeze |  |
 | 045E | Freeze |  |
@@ -1142,9 +1142,9 @@
 | 046E | Freeze |  |
 | 046F | Freeze |  |
 | 0470 | Freeze |  |
-| 0471 | Cursed Medallion (Object) (Dummy) |  |
-| 0472 | Cursed Medallion (Bloody) (Object) (Dummy) |  |
-| 0473 | "Opened Present" (Object) (Dummy) |  |
+| 0471 | Cursed Medallion (Object) (Dummy) | F_CA670 |
+| 0472 | Cursed Medallion (Bloody) (Object) (Dummy) | F_CA671 |
+| 0473 | Opened Present (Object) (Dummy) | F_NM540_ISHIDA |
 | 0474 | Freeze |  |
 | 0475 | Freeze |  |
 | 0476 | Freeze |  |
@@ -1164,127 +1164,127 @@
 | 0484 | Freeze |  |
 | 0485 | Freeze |  |
 | 0486 | Freeze |  |
-| 0487 | Moogle (NPC) (Dummy) |  |
-| 0488 | Peddler (NPC) (Dummy) |  |
+| 0487 | Moogle (NPC) (Dummy) | SHOP_POINT_SUB |
+| 0488 | Peddler (NPC) (Dummy) | N_AL080_RTN |
 | 0489 | Freeze |  |
-| 048A | Pete (Timeless River) (NPC) (Dummy) |  |
-| 048B | Pete (NPC) (Dummy) |  |
-| 048C | Horace Horsecollar (NPC) (Dummy) |  |
-| 048D | Clarabelle Cow (NPC) (Dummy) |  |
-| 048E | Clara Cluck (NPC) (Dummy) |  |
-| 048F | Minnie (NPC) (Dummy) |  |
-| 0490 | Daisy (NPC) (Dummy) |  |
-| 0491 | Chip (NPC) (Dummy) |  |
-| 0492 | Dale (NPC) (Dummy) |  |
-| 0493 | Broomstick (NPC) (Dummy) |  |
-| 0494 | Merlin (NPC) (Dummy) |  |
+| 048A | Pete (Timeless River) (NPC) (Dummy) | N_WI010_RTN |
+| 048B | Pete (NPC) (Dummy) | N_EX760_RTN |
+| 048C | Horace Horsecollar (NPC) (Dummy) | N_WI020_RTN |
+| 048D | Clarabelle Cow (NPC) (Dummy) | N_WI030_RTN |
+| 048E | Clara Cluck (NPC) (Dummy) | N_WI040_RTN |
+| 048F | Minnie (NPC) (Dummy) | N_DC010_RTN |
+| 0490 | Daisy (NPC) (Dummy) | N_DC020_RTN |
+| 0491 | Chip (NPC) (Dummy) | N_DC030_RTN |
+| 0492 | Dale (NPC) (Dummy) | N_DC040_RTN |
+| 0493 | Broomstick (NPC) (Dummy) | N_DC050_RTN |
+| 0494 | Merlin (NPC) (Dummy) | N_HB030_RTN |
 | 0495 | Freeze |  |
-| 0496 | Sally (NPC) (Dummy) |  |
-| 0497 | Dr. Finklestein (NPC) (Dummy) |  |
-| 0498 | Mayor (NPC) (Dummy) |  |
-| 0499 | Lock (NPC) (Dummy) |  |
-| 049A | Shock (NPC) (Dummy) |  |
-| 049B | Barrel (NPC) (Dummy) |  |
-| 049C | Santa Claus (NPC) (Dummy) |  |
-| 049D | Green Elf (NPC) (Dummy) |  |
-| 049E | Red Elf (NPC) (Dummy) |  |
-| 049F | King Triton (T-Stance) (Dummy) |  |
-| 04A0 | Demyx's Water Clone (Enemy) |  |
-| 04A1 | Moogle Shop (Dummy) |  |
-| 04A2 | Aladdin (NPC) (Dummy) |  |
-| 04A3 | Abu (NPC) (Dummy) |  |
-| 04A4 | Jasmine (NPC) (Dummy) |  |
+| 0496 | Sally (NPC) (Dummy) | N_NM010_RTN |
+| 0497 | Dr. Finklestein (NPC) (Dummy) | N_NM020_RTN |
+| 0498 | Mayor (NPC) (Dummy) | N_NM040_RTN |
+| 0499 | Lock (NPC) (Dummy) | N_NM050_RTN |
+| 049A | Shock (NPC) (Dummy) | N_NM060_RTN |
+| 049B | Barrel (NPC) (Dummy) | N_NM070_RTN |
+| 049C | Santa Claus (NPC) (Dummy) | N_NM090_RTN |
+| 049D | Green Elf (NPC) (Dummy) | N_NM100_RTN |
+| 049E | Red Elf (NPC) (Dummy) | N_NM110_RTN |
+| 049F | King Triton (T-Stance) (Dummy) | H_LM040 |
+| 04A0 | Demyx's Water Clone (Enemy) | M_EX880_DANCER |
+| 04A1 | Moogle Shop (Dummy) | SHOP_POINT |
+| 04A2 | Aladdin (NPC) (Dummy) | P_AL000_RTN |
+| 04A3 | Abu (NPC) (Dummy) | N_AL030_RTN |
+| 04A4 | Jasmine (NPC) (Dummy) | N_AL040_RTN |
 | 04A5 | Freeze |  |
 | 04A6 | Freeze |  |
-| 04A7 | "Barbossa's Sword" (Object) (Dummy) |  |
-| 04A8 | Cursed Medallion (Object) (Dummy) |  |
-| 04A9 | Cursed Medallion (Bloody) (Object) (Dummy) |  |
+| 04A7 | "Barbossa's Sword" (Object) (Dummy) | F_CA730 |
+| 04A8 | Cursed Medallion (Object) (Dummy) | F_CA740 |
+| 04A9 | Cursed Medallion (Bloody) (Object) (Dummy) | F_CA741 |
 | 04AA | Freeze |  |
-| 04AB | Timon (NPC) (Dummy) |  |
-| 04AC | Pumbaa (NPC) (Dummy) |  |
-| 04AD | Nala (NPC) (Dummy) |  |
-| 04AE | Lioness (NPC) (Dummy) |  |
-| 04AF | Rafiki (NPC) (Dummy) |  |
-| 04B0 | Simba (NPC) (Dummy) |  |
+| 04AB | Timon (NPC) (Dummy) | N_LK010_RTN |
+| 04AC | Pumbaa (NPC) (Dummy) | N_LK020_RTN |
+| 04AD | Nala (NPC) (Dummy) | N_LK030_RTN |
+| 04AE | Lioness (NPC) (Dummy) | N_LK050_RTN |
+| 04AF | Rafiki (NPC) (Dummy) |  N_LK120_RTN|
+| 04B0 | Simba (NPC) (Dummy) | P_LK000_RTN |
 | 04B1 | Freeze |  |
 | 04B2 | Freeze |  |
-| 04B3 | Ping (NPC) (Dummy) |  |
-| 04B4 | Freeze |  |
-| 04B5 | Auron (NPC) (Dummy) |  |
-| 04B6 | Roxas (Hooded) (T-Stance) (Dummy) |  |
+| 04B3 | Ping (NPC) (Dummy) | P_MU010_RTN |
+| 04B4 | Freeze | LAST_HITMARK |
+| 04B5 | Auron (NPC) (Dummy) | P_HE000_RTN |
+| 04B6 | Roxas (Hooded) (T-Stance) (Dummy) | N_EX820 |
 | 04B7 | Freeze |  |
-| 04B8 | Hostile Program (Boss) |  |
-| 04B9 | Atlantica Necklace |  |
-| 04BA | Eric (T-Stance) (Dummy) |  |
-| 04BB | Minnie (Partner) |  |
-| 04BC | Eeyore (NPC) |  |
-| 04BD | Roo (NPC) |  |
-| 04BE | Gopher (NPC) |  |
-| 04BF | Kanga & Roo (NPC) |  |
+| 04B8 | Hostile Program (Boss) | B_TR000 |
+| 04B9 | Atlantica Necklace | F_LM530_MATSU |
+| 04BA | Eric (T-Stance) (Dummy) | H_LM060 |
+| 04BB | Minnie (Partner) | N_DC010_BTL |
+| 04BC | Eeyore (NPC) | N_PO040_RTN |
+| 04BD | Roo (NPC) | N_PO070_RTN |
+| 04BE | Gopher (NPC) | N_PO090_RTN |
+| 04BF | Kanga & Roo (NPC) | N_PO100_RTN |
 | 04C0 | Freeze |  |
 | 04C1 | Freeze |  |
-| 04C2 | Ariel (T-Stance) (Dummy) |  |
-| 04C3 | Ariel (Rag Clothes) (T-Stance) (Dummy) |  |
-| 04C4 | Shadow (Halloween Town) (Enemy) |  |
-| 04C5 | Nothing |  |
-| 04C6 | Burning Barrel (Reaction Command) (Object) |  |
+| 04C2 | Ariel (T-Stance) (Dummy) | H_LM030 |
+| 04C3 | Ariel (Rag Clothes) (T-Stance) (Dummy) | H_LM050 |
+| 04C4 | Shadow (Halloween Town) (Enemy) | M_EX020_NM |
+| 04C5 | Nothing | F_CA020 |
+| 04C6 | Burning Barrel (Reaction Command) (Object) |F_CA050  |
 | 04C7 | Freeze |  |
 | 04C8 | Freeze |  |
 | 04C9 | Freeze |  |
 | 04CA | Freeze |  |
-| 04CB | Donald (Altantica) (NPC) (Dummy) |  |
-| 04CC | Goofy (Atlantica) (NPC) (Dummy) |  |
-| 04CD | King Triton (NPC) (Dummy) |  |
-| 04CE | Roxas (Org. Outfit) (T-Stance) (Dummy) |  |
+| 04CB | Donald (Altantica) (NPC) (Dummy) | N_LM010_RTN |
+| 04CC | Goofy (Atlantica) (NPC) (Dummy) | N_LM020_RTN |
+| 04CD | King Triton (NPC) (Dummy) | N_LM040_RTN |
+| 04CE | Roxas (Org. Outfit) (T-Stance) (Dummy) | H_EX650 |
 | 04CF | Freeze |  |
 | 04D0 | Jack Sparrow | P_CA000_HUMAN |
-| 04D1 | Interceptor (Object) (Dummy) |  |
-| 04D2 | Black Pearl (Object) (Dummy) |  |
-| 04D3 | Black Pearl (Blurry) (Object) (Dummy) |  |
-| 04D4 | Black Pearl (Object) (Dummy) |  |
-| 04D5 | "Grass Door" (Object) (Dummy) |  |
-| 04D6 | "Window to Mickeys House" (Object) (Dummy) |  |
-| 04D7 | Hayner (Boss) |  |
-| 04D8 | "Pete's Door to Timeless River" (Object) (Dummy) |  |
-| 04D9 | "Door to Timeless River" (Object) (Dummy) |  |
-| 04DA | "Sword" (Object) (Dummy) |  |
-| 04DB | "Note" (Object) (Dummy) |  |
-| 04DC | Axel (Partner) |  |
-| 04DD | "Triton's Trident" (Object) (Dummy) |  |
-| 04DE | "Harpoon" (Object) (Dummy) |  |
-| 04DF | Nothing |  |
-| 04E0 | Pirate A (Attackable) (T-Stance) (Dummy) |  |
+| 04D1 | Interceptor (Object) (Dummy) | F_CA550 |
+| 04D2 | Black Pearl (Object) (Dummy) | F_CA650 |
+| 04D3 | Black Pearl (Blurry) (Object) (Dummy) | F_CA660 |
+| 04D4 | Black Pearl (Object) (Dummy) | F_CA720 |
+| 04D5 | Grass Door (Object) (Dummy) | F_DC530 |
+| 04D6 | Window to Mickey's House (Object) (Dummy) | F_WI510 |
+| 04D7 | Hayner (Boss) | N_EX500_BTL |
+| 04D8 | Pete's Door to Timeless River (Object) (Dummy) | F_WI550 |
+| 04D9 | Door to Timeless River (Object) (Dummy) | F_WI500 |
+| 04DA | Skill and Crossbones (Object) (Dummy) | W_CA000_HUMAN |
+| 04DB | Ursula's Contract (Object) (Dummy) |  F_LM600_MATSU|
+| 04DC | Axel (Partner) | B_EX110_FRIEND |
+| 04DD | "Triton's Trident" (Object) (Dummy) | F_LM610_MATSU |
+| 04DE | "Harpoon" (Object) (Dummy) | F_LM700_MATSU |
+| 04DF | Nothing | PO06_F_ZZ000 |
+| 04E0 | Pirate A (Attackable) (T-Stance) (Dummy) | B_CA020_HUM_OKA |
 | 04E1 | Freeze |  |
 | 04E2 | Freeze |  |
 | 04E3 | Freeze |  |
 | 04E4 | Freeze |  |
 | 04E5 | Freeze |  |
-| 04E6 | Pirate A (Undead) (Attackable) (T-Stance) (Dummy) |  |
-| 04E7 | Pirate B (Attackable) (T-Stance) (Dummy) |  |
-| 04E8 | Pirate B (Undead) (Attackable) (T-Stance) (Dummy) |  |
-| 04E9 | Pirate C (Attackable) (T-Stance) (Dummy) |  |
-| 04EA | Pirate C (Undead) (Attackable) (T-Stance) (Dummy) |  |
-| 04EB | "Scroll" (Object) (T-Stance) (Dummy) |  |
-| 04EC | "Scroll" (Opened) (Object) (Dummy) |  |
-| 04ED | Tron (NPC) (Dummy) |  |
-| 04EE | Pluto (Dummy) |  |
-| 04EF | Jiminy (T-Stance) (Dummy) |  |
-| 04F0 | Vanessa (Ursula's Disguise) (T-Stance) (Dummy) |  |
-| 04F1 | Huey (T-Stance) (Dummy) |  |
-| 04F2 | "Door" (Object) (Dummy) |  |
-| 04F3 | "Thank You!" (Tron's Message)  |  |
-| 04F4 | Tinker Bell (Summon) |  |
-| 04F5 | Goofy (Timeless River) (Glitchy) |  |
+| 04E6 | Pirate A (Undead) (Attackable) (T-Stance) (Dummy) | B_CA020_SKL_OKA |
+| 04E7 | Pirate B (Attackable) (T-Stance) (Dummy) | B_CA030_HUM_OKA |
+| 04E8 | Pirate B (Undead) (Attackable) (T-Stance) (Dummy) | B_CA030_SKL_OKA |
+| 04E9 | Pirate C (Attackable) (T-Stance) (Dummy) | B_CA040_HUM_OKA |
+| 04EA | Pirate C (Undead) (Attackable) (T-Stance) (Dummy) | B_CA040_SKL_OKA |
+| 04EB | Letter (Object) (T-Stance) (Dummy) | F_LM510_MATSU |
+| 04EC | Music Sheet (Opened) (Object) (Dummy) | F_LM520_MATSU |
+| 04ED | Tron (NPC) (Dummy) | P_TR000_RTN |
+| 04EE | Pluto (Dummy) | N_DC060_OKA |
+| 04EF | Jiminy (T-Stance) (Dummy) | N_DC070_OKA |
+| 04F0 | Vanessa (Ursula's Disguise) (T-Stance) (Dummy) | N_LM260_MATSU |
+| 04F1 | Huey (T-Stance) (Dummy) | N_HB020_TSURU |
+| 04F2 | Door (Object) (Dummy) | F_HB630 |
+| 04F3 | Thank You! (Tron's Message)  | F_HB660 |
+| 04F4 | Tinker Bell (Summon) | P_EX340 |
+| 04F5 | Goofy (Timeless River) (Glitchy) | P_WI030 |
 | 04F6 | Freeze |  |
 | 04F7 | Freeze |  |
 | 04F8 | Freeze |  |
 | 04F9 | Freeze |  |
 | 04FA | Freeze |  |
-| 04FB | Xigbar (Dummy) |  |
-| 04FC | "Yellow Item" (Object) (Dummy) |  |
-| 04FD | "Young Simba" (Dummy) |  |
-| 04FE | "Shell" (Object) (Dummy) |  |
-| 04FF | Sora (On Carpet) |  |
+| 04FB | Xigbar (Dummy) | N_EX780_RTN |
+| 04FC | Fish Skeleton (Object) (Dummy) | F_LM710_MATSU |
+| 04FD | Young Simba (Dummy) | N_LK090_MATSU |
+| 04FE | Shell (Object) (Dummy) | F_LM560_MATSU |
+| 04FF | Sora (On Carpet) | P_EX100_AL_CARPET |
 | 0500 | Scrooge (NPC) (Dummy) |  |
 | 0501 | Huey (NPC) (Dummy) |  |
 | 0502 | Dewey (NPC) (Dummy) |  |

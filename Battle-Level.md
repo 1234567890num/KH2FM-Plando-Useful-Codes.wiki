@@ -1,3 +1,5 @@
+There are 3 types of battle levels. They follow the priority of World < Event < Enemy. All of them are independent of one another.
+
 # Battle Level Code
 
 The game originally have static values pointed by the bitmask. The bitmask is the values changed by the game as you progress, and it's the one changed by the GoA mod. The values themselves are static.
@@ -30,8 +32,6 @@ Notes:
 - With a different bitmask values, you can put in many possibilities for battle levels (explanation below). You can also just use conditionals to change the values themselves, so eh.
 
 # Event Exceptions
-
-These events have fixed battle levels, so we need additional codes to change them. These codes can be used independently from the above.
 
 ```
 patch=1,EE,01C59658,extended,000000XX //Vexen AS
@@ -87,11 +87,11 @@ patch=1,EE,01C584F4,extended,000000XX //Transport to Remembrance (Spawn 0x04)
 Notes:
 - A value of 0 will make the fight follow the world's battle level.
 - Make sure to use conditionals for the corresponding world and room (event ID is optional).
-- The spawn codes here refer to the 2nd Event ID (the one from btl). It is unknown when each are used, so just apply all the codes from each area together.
+- The spawn codes here refer to the 2nd Event ID (the one from btl). It is unknown when each are used, so just apply all the codes from each room.
 
-# Fight Exceptions
+# Enemy Exceptions
 
-Some enemies also have fixed battle levels. These are usually unnoticed because they usually appear in events with fixed battle levels.
+Some enemies have fixed battle levels. These are usually unnoticed because they usually appear in events with fixed battle levels.
 
 ```
 patch=1,EE,01D166FA,extended,000000XX //Data Xemnas
@@ -106,9 +106,8 @@ patch=1,EE,01D168C6,extended,000000XX //Terra
 ```
 
 Notes:
-- The specific enemy's fixed battle level will take priority over the event's fixed battle level, which in turn takes priority over the world's.
 - No conditional is necessary for these codes.
-- A value of 0 will make the fight follow the world's battle level.
+- A value of 0 will make the fight follow the world's or event's battle level.
 - You can find addresses for other enemies and change their battle levels too, but honestly I'd suggest just changing the world's battle level.
 
 # Default

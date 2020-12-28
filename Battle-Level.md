@@ -29,9 +29,9 @@ Notes:
 - A battle level outside [1,99] range will cause glitches.
 - With a different bitmask values, you can put in many possibilities for battle levels (explanation below). You can also just use conditionals to change the values themselves, so eh.
 
-# Exceptions
+# Event Exceptions
 
-These events have fixed battle levels, so we need additional codes to change them.
+These events have fixed battle levels, so we need additional codes to change them. These codes can be used independently from the above.
 
 ```
 patch=1,EE,01C59658,extended,000000XX //Vexen AS
@@ -86,10 +86,30 @@ patch=1,EE,01C584F4,extended,000000XX //Transport to Remembrance (Spawn 0x04)
 
 Notes:
 - A value of 0 will make the fight follow the world's battle level.
-- The code in the first section (the one with the bitmask) is completely separate from this.
 - Make sure to use conditionals for the corresponding world and room (event ID is optional).
 - The spawn codes here refer to the 2nd Event ID (the one from btl). It is unknown when each are used, so just apply all the codes from each area together.
-- However, we do know when each spawn ID is used in the mineshaft and transport to remembrance. Just check the event ID used in those particular fights.
+
+# Fight Exceptions
+
+Some enemies also have fixed battle levels. These are usually unnoticed because they usually appear in events with fixed battle levels.
+
+```
+patch=1,EE,01D166FA,extended,000000XX //Data Xemnas
+patch=1,EE,01D16B4A,extended,000000XX //Data Xigbar
+patch=1,EE,01D1697E,extended,000000XX //Data Xaldin
+patch=1,EE,01D16BA6,extended,000000XX //Data Saix
+patch=1,EE,01D16922,extended,000000XX //Data Axel
+patch=1,EE,01D16756,extended,000000XX //Data Demyx
+patch=1,EE,01D1686A,extended,000000XX //Data Luxord
+patch=1,EE,01D1680E,extended,000000XX //Data Roxas
+patch=1,EE,01D168C6,extended,000000XX //Terra
+```
+
+Notes:
+- The specific enemy's fixed battle level will take priority over the event's fixed battle level, which in turn takes priority over the world's.
+- No conditional is necessary for these codes.
+- A value of 0 will make the fight follow the world's battle level.
+- You can find addresses for other enemies and change their battle levels too, but honestly I'd suggest just changing the world's battle level.
 
 # Default
 

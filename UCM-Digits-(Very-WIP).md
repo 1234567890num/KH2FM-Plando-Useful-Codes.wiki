@@ -1664,6 +1664,9 @@
 | 0676 | Fujin (T-Stance) (Dummy) | N_EX590 |
 | 0677 | Nothing | F_NM150 |
 | 0678 | Seifer (Boss) | N_EX570_BTL |
+| TAB | 00 - Normal | |
+| TAB | 01 - Tutorial | |
+| TAB | 05 - Struggle | |
 | 0679 | Nothing | F_EH000 |
 | 067A | Freeze | F_EH010 |
 | 067B | White Area? | F_EH020 |

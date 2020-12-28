@@ -20,6 +20,7 @@
 
 Notes:
 - See [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID) for the addresses of each item's block.
+- Status ID deal with the stat boosts from equipping items. It's faster to use the plandomizer tool to edit them.
 - Only [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID) work for the name and description texts.
 - You can add 0x8000 to the text ID and it still seem to work fine.
 - Action ID are used by battle items and forms. These can be used to change what's displayed in the command menu (see [Command Menu Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Command-Menu-Modification) for details).
@@ -312,69 +313,67 @@ Note: Values not listed are either unused duplicate addresses or glitchy images.
 
 # Icon ID
 
-| ID | Icon                            |
-|----|---------------------------------|
-| 00 | Battle Consumable               |
-| 01 | Menu Consumable                 |
-| 02 | Key Item                        |
-| 03 | Unequipped Ability              |
-| 04 | Keyblade                        |
-| 05 | Staff                           |
-| 06 | Shield                          |
-| 07 | Armor                           |
-| 08 | Magic                           |
-| 09 | Synthesis Material              |
-| 0A | ! (Exclamation Mark)            |
-| 0B | ? (Question Mark)               |
-| 0C | Battle Consumable (Auto Reload) |
-| 0D | Equipped Ability                |
-| 0E | Sparkling Keyblade              |
-| 0F | Sparkling Staff                 |
-| 10 | Sparkling Shield                |
-| 11 | Accessory                       |
-| 12 | Magic (No MP Recharge)          |
-| 13 | Mickey Logo (Ally Weapon)       |
-| 14 | Select                          |
-| 15 | Start                           |
-| 16 | D-Pad                           |
-| 17 | Tranquil Synthesis Material     |
-| 18 | Remembrance Synthesis Material  |
-| 19 | Star (Drive Forms)              |
-| 1A | ↑ (Up Arrow) (Free)             |
-| 1B | ← (Left Arrow) (Well-Balanced)  |
-| 1C | ↓ (Down Arrow) (Rare)           |
-| 1D | Heart (Party AI)                |
-| 1E | R1                              |
-| 1F | R2                              |
-| 20 | L1                              |
-| 21 | L2                              |
-| 22 | △ (Triangle)                    |
-| 23 | ✕ (Cross)                       |
-| 24 | ▢ (Square)                      |
-| 25 | ◯ (Circle)                      |
-| 26 | Dark Synth Material             |
-| 27 | Blazing Synth Material          |
-| 28 | Frost Synth Material            |
-| 29 | Lightning Synth Material        |
-| 2A | Power Synth Material            |
-| 2B | Lucid Synth Material            |
-| 2C | Dense Synth Material            |
-| 2D | Twilight Synth Material         |
-| 2E | Mythril Synth Material          |
-| 2F | Bright Synth Material           |
-| 30 | Energy Synth Material           |
-| 31 | Serenity Synth Material         |
-| 32 | Orichalcum Synth Material       |
-| 33 | S Synth Rank                    |
-| 34 | A Synth Rank                    |
-| 35 | B Synth Rank                    |
-| 36 | C Synth Rank                    |
-| 37 | Paintbrush (Gummi Skins)        |
-| 38 | Green Page (Gummi Ability)      |
-| 39 | Rocket (Gummi Model)            |
-| 3A | Cube (Gummi Part)               |
-| 3B | Gear (Gummi Cost Limit Upgrade) |
-
-Note: The rest are either glitchy or has no icon.
+| ID | Icon                  |
+|----|-----------------------|
+| 00 | item-consumable       |
+| 01 | item-tent             |
+| 02 | item-key              |
+| 03 | ability-unequip       |
+| 04 | weapon-keyblade       |
+| 05 | weapon-staff          |
+| 06 | weapon-shield         |
+| 07 | armor                 |
+| 08 | magic                 |
+| 09 | material              |
+| 0A | exclamation-mark      |
+| 0B | question-mark         |
+| 0C | auto-equip            |
+| 0D | ability-equip         |
+| 0E | weapon-keyblade-equip |
+| 0F | weapon-staff-equip    |
+| 10 | weapon-shield-equip   |
+| 11 | accessory             |
+| 12 | magic-nocharge        |
+| 13 | party                 |
+| 14 | button-select         |
+| 15 | button-start          |
+| 16 | button-dpad           |
+| 17 | tranquil              |
+| 18 | remembrance           |
+| 19 | form                  |
+| 1A | ai-mode-frequent      |
+| 1B | ai-mode-moderate      |
+| 1C | ai-mode-rare          |
+| 1D | ai-settings           |
+| 1E | button-r1             |
+| 1F | button-r2             |
+| 20 | button-l1             |
+| 21 | button-l2             |
+| 22 | button-triangle       |
+| 23 | button-cross          |
+| 24 | button-square         |
+| 25 | button-circle         |
+| 26 | gem-dark              |
+| 27 | gem-blazing           |
+| 28 | gem-frost             |
+| 29 | gem-lightning         |
+| 2A | gem-power             |
+| 2B | gem-lucid             |
+| 2C | gem-dense             |
+| 2D | gem-twilight          |
+| 2E | gem-mythril           |
+| 2F | gem-bright            |
+| 30 | gem-energy            |
+| 31 | gem-serenity          |
+| 32 | gem-orichalcum        |
+| 33 | rank-s                |
+| 34 | rank-a                |
+| 35 | rank-b                |
+| 36 | rank-c                |
+| 37 | gumi-brush            |
+| 38 | gumi-blueprint        |
+| 39 | gumi-ship             |
+| 3A | gumi-block            |
+| 3B | gumi-gear             |
 
 ![](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/blob/main/KH2FM%20Icons.png)

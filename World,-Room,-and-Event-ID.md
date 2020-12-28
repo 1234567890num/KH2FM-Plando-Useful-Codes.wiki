@@ -467,8 +467,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **52.** Leon and Cloud
 - **53.** Cloud, Dark Fate
 
-## 04.11. The Great Maw (1,000 Heartless
-- **42.** 1,000 Heartlesses Battle
+## 04.11. The Great Maw (1,000 Heartless Battle Area)
+- **42.** 1,000 Heartless Battle
 
 ## 04.12. Restoration Site (After Destruction)
 - **01.** Aerith and Leon

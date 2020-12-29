@@ -2548,6 +2548,8 @@
 | 09C8 | Luxord (Data) (Boss) | B_EX150_LV99 |
 | 09C9 | Xemnas (Data)  (Boss) | B_EX170_LV99 |
 | 09CA | Final Xemnas (Data) (Boss) | B_EX170_LAST_LV99 |
+| TAB | 00 - Invisible Clone | |
+| TAB | 01 - Normal | |
 | 09CB | Xaldin (Data) (Boss) | B_EX130_LV99 |
 | 09CC | Demyx (Data) (Boss) | B_EX120_HB_LV99 |
 | 09CD | Bulky Vendor (Halloween Town) (Enemy) | M_EX590_NM |

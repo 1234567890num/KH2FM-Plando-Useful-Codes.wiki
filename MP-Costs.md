@@ -1,4 +1,4 @@
-Setting MP Costs without any conditionals will crash the game during bootup. They are never overwritten by the game other than during the bootup.
+Setting MP Costs without any conditionals crashes some games during bootup. It's probably safer to use conditionals for after bootup.
 
 Numbers in brackets are the default MP costs.
 

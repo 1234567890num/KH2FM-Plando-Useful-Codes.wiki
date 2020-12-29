@@ -1525,7 +1525,7 @@
 | 05ED | Rope (Object) (Dummy) | F_CA760 |
 | 05EE | Rope (Object) (Dummy) | F_CA770 |
 | 05EF | Donald (Pride Lands) | P_LK020 |
-| 05F0 | Nothing | F_HB020 |
+| 05F0 | Hollow Bastion Defense System | F_HB020 |
 | 05F1 | Tiny Pyramid (Object) (Dummy) | F_HB670 |
 | 05F2 | Small Medallion | PRIZE_CA |
 | 05F3 | Phil's Orbs | PRIZE_HE |

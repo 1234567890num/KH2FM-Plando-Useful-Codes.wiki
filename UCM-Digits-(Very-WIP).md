@@ -2050,7 +2050,7 @@
 | 07F5 | Genie (Summon) | P_AL010 |
 | 07F6 | Freeze |  |
 | 07F7 | Freeze |  |
-| 07F8 | Nothing | F_HB030 |
+| 07F8 | Bailey Gate | F_HB030 |
 | 07F9 | Freeze |  |
 | 07FA | Freeze |  |
 | 07FB | Volcanic Lord's Lava Pool | B_AL110 |

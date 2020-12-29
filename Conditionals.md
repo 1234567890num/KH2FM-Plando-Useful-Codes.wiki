@@ -17,6 +17,12 @@ patch=1,EE,E0010001,extended,0032BAE8 //Event at selecting dream weapon
 patch=1,EE,E001FFFF,extended,0032BAE0 //Location at Bootup (Main Menu)
 ```
 
+# If not in room transition
+
+```
+patch=1,EE,E0020000,extended,1032BAD8
+```
+
 # Dream Weapon
 
 ```

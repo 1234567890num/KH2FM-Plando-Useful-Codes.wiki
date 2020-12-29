@@ -2214,7 +2214,7 @@
 | 0897 | Cursed Medallions (Gamblers) | PRIZE_CA_GAMBLER |
 | 0898 | Cursed Medallions (Grim Reaper II Fight) (Object) | PRIZE_CA_SEA |
 | 0899 | Freeze |  |
-| 089A | Nobody from Final Battle v1  (Enemy) | EH_G_EX250 |
+| 089A | Dragon Xemnas Nobody v1 (Enemy) | EH_G_EX250 |
 | 089B | Riku (Hovercraft) | P_EH000_SIDECAR |
 | 089C | Hayner (NPC) (Dummy) | N_EX500_RAW_RTN |
 | 089D | Pence (NPC) (Dummy) | N_EX510_RAW_RTN |
@@ -2300,7 +2300,7 @@
 | 08EA | Hercules (Dummy) (Freeze) | N_HE010_GM1 |
 | 08EB | Hercules (Dummy) (Freeze) | N_HE010_GM2 |
 | 08EC | Phil (Dummy) (Freeze) | N_HE020_GM |
-| 08ED | Nobody from Final Battle v2  (Enemy) | EH_G_EX250_FLY |
+| 08ED | Dragon Xemnas Nobody v2 (Enemy) | EH_G_EX250_FLY |
 | 08EE | Luxord's Card (Attacking) (Object) (Dummy) | B_EX210_EH |
 | 08EF | "Door from Ansems Room" (Object) (Dummy) | F_HB630_01 |
 | 08F0 | Bolt Tower (Disney Castle; Escort Minnie Part II) (Enemy) |  M_EX800_DC |

@@ -382,7 +382,7 @@ patch=1,EE,1032F030,extended,0000XXXX //Skill 7 (Damage Control)
 # Anti Form Codes
 
 ```
-// Current Anti Points
+// Current Anti Points (aka Anti Form EXP)
 patch=1,EE,2032EF40,extended,AAAAAAAA
 
 // Anti Points' Effect

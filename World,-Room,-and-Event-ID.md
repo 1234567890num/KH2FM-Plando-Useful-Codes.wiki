@@ -245,7 +245,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **D4.** Data Axel Disappears
 - **D5.** Axel II Battle (Data)
 
-## 02.15. Mansion: 
+## 02.15. Mansion: Computer Room
 - **01.** In Front of the Computer
 - **02.** The Password is...
 - **03.** It Worked!
@@ -285,6 +285,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **96.** The Mysterious Tower
 - **154.** The Tower's Dweller is...
 
+## 02.1A. Tower: Entryway
+
 ## 02.1B. Tower: Sorcerer's Loft
 - **01.** Master Yen Sid
 - **02.** Past and Future
@@ -303,11 +305,15 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **99.** Heartless Waves Battle
 - **155.** The Worlds Remain Unchanged
 
-## 02.20. Station Plaza
+## 02.1F. Tower: Wayward Stairs I
+
+## 02.20. Station of Serenity
 - **01.** Select Your Level Up Setup
 - **9A.** Triple Dusks Battle
 - **9B.** The Keyblade
 - **9C.** The Station of Awakening
+
+## 02.21. Station of Calling
 
 ## 02.22. Station of Awakening
 - **01.** The Giant Foe
@@ -319,6 +325,12 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 
 ## 02.24. Tunnelway
 - **9F.** Vivi Clones Battle
+
+## 02.25. Underground Concourse
+
+## 02.26. Tower: Wayward Stairs II
+
+## 02.27. Tower: Wayward Stairs III
 
 ## 02.28. Betwixt and Between
 - **01.** Ambushed
@@ -334,6 +346,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **BA.** Nobody Waves Battle (With Mickey)
 
 # 03. Destiny Islands
+## 03.00. Beach
+
 ## 03.01. Main Island: Ocean's Road
 - **33.** Kairi and Selphie
 - **34.** Kairi Running
@@ -405,7 +419,9 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **5D.** Run Leon
 - **5E.** Radiant Garden
 
-## 04.08. Bailey
+## 04.07. Restoration Site (Intact)
+
+## 04.08. Bailey (Intact)
 - **01.** Look at That
 - **02.** The 3 Mysterious Girls
 - **03.** Their Goal is...
@@ -453,6 +469,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **0B.** Peace in the Town
 - **0C.** Program Complete
 
+## 04.0E. Castle Oblivion
+
 ## 04.0F. Ansem's Study (Before Xehanort Takes Over)
 - **01.** The King's Memory
 
@@ -470,12 +488,12 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 ## 04.11. The Great Maw (1,000 Heartless Battle Area)
 - **42.** 1,000 Heartless Battle
 
-## 04.12. Restoration Site (After Destruction)
+## 04.12. Restoration Site (Destroyed)
 - **01.** Aerith and Leon
 - **0A.** Pillars of Light
 - **49.** Nobody Waves Battle
 
-## 04.13. Bailey (After Destruction)
+## 04.13. Bailey (Destroyed)
 - **03.** Before the Broken Path
 - **04.** Sorry, Your Highness!
 - **05.** The Opened Path
@@ -483,7 +501,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **54.** "Everyone, Hang in There!"
 - **C4.** Hurry to the Castle Gate!
 
-## 04.14. Corridors (Sealed)
+## 04.14. Corridors (With Barrier)
 - **56.** Heartless and Nobody Waves Battle
 
 ## 04.15. Cavern of Remembrance: Depths
@@ -571,7 +589,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **0B.** Belle, Deep Within Her Sorrow
 - **68.** Belle's Worries
 
-## 05.03. Beast'
+## 05.03. Beast's Room
 - **01.** Organization XIII's Play
 - **0A.** The Missing Rose
 - **0B.** Don't Give Up
@@ -584,7 +602,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **4A.** Nobody Wave Battle
 - **77.** What I Hold Dear
 
-## 05.05. Ballroom (Covered in Darkness)
+## 05.05. Ballroom (Darkness)
 - **4E.** Shadow Stalker Battle
 - **4F.** Dark Thorn Battle
 - **71.** Dark Thorn
@@ -593,6 +611,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 ## 05.06. Courtyard
 - **0A.** Belle Is Kidnapped
 - **0B.** Stay With Me
+
+## 05.07. The East Wing
 
 ## 05.08. The West Hall
 - **02.** Find a Way Into the Undercroft
@@ -638,7 +658,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **8C.** Phil's Training - Practice
 - **8D.** Phil's Training - Maniac
 
-## 06.01. Coliseum Gates (Normal)
+## 06.01. Coliseum Gates (Intact)
 - **02.** Reunion With the Hero Hercules (Replace "2032BAE0 00000106" With "2032BAE0 00320106" To Make It Work Properly.)
 
 ## 06.02. Coliseum Gates (Destroyed) (Day)
@@ -711,6 +731,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **01.** Escaping Organization XIII
 - **03.** Legendary Guardian
 
+## 06.0B. Underworld Caverns: Entrance
+
 ## 06.0C. The Lock
 - **00, 00, 01.** Lifting the Seal
 - **02.** The Hero is Never Neglected
@@ -733,6 +755,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 ## 06.0F. Cave of the Dead: Passage
 - **01.** Suspicious Silhouette
 
+## 06.10. Underworld Caverns: The Lost Road
+
 ## 06.11. Underworld Caverns: Atrium
 - **00, 00, 01.** Bout with Demyx
 - **7B.** Demyx's Water Clones Battle
@@ -742,12 +766,12 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **AB.** Hydra Battle
 - **F3.** Spoils of Battle
 
-## 06.13. Underdrome (Hades Fights)
+## 06.13. Underdrome (Hades Battle Area)
 - **C9.** Hades Battle (Part I)
 - **CA.** Hades Battle (Part II)
 
 # 07. Agrabah
-## 07.00. 
+## 07.00. Agrabah
 - **01.** Iago's Melancholy
 - **02.** Lamp-thief?
 - **03.** Aladdin and Abu
@@ -758,6 +782,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **39.** Infinite Heartless Waves Battle
 - **6E.** SB Sand Slider
 - **71.** Nice Assist
+
+## 07.01. Bazaar
 
 ## 07.02. The Peddler's Shop (1st Visit)
 - **01.** Find Aladdin
@@ -802,6 +828,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 ## 07.0B. Ruined Chamber
 - **0A.** Iago's Confession
 
+## 07.0C. The Cave of Wonders: Valley of Stone
+
 ## 07.0D. The Cave of Wonders: Chasm of Challenges
 - **02.** Behind the Door is... (Replace "2032BAE0 00000D07" With "2032BAE0 00320D07" To Make It Work Properly.)
 - **4F.** Chasms of Challenges
@@ -823,7 +851,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **8C.** Press the Switch
 - **8D.** Rush to the Door!
 
-## 07.0F. The Peddler's Sho
+## 07.0F. The Peddler's Shop (2nd Visit)
 - **0A.** Jafar's Coming
 - **85.** Suspicious Shopkeeper
 - **87.** To the Desert Ruins
@@ -854,6 +882,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 ## 08.03. Mountain Trail
 - **01.** Danger Approaches the Summit
 - **47.** Hurry to the Mountain Summit!
+
+## 08.04. Village (Destroyed)
 
 ## 08.05. Village Cave
 - **01.** Checking in the Cave
@@ -899,7 +929,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **0B.** The Highest Reward
 - **40.** Captain Shang's Been Defeated
 
-## 08.0C. Village (Repaired)
+## 08.0C. Village (Intact)
 - **01.** Annihilated Army
 - **0A.** The Village With No-One In It
 
@@ -936,7 +966,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **03.** Rabbit's Secret
 - **04.** Just Enough Honey
 
-## 09.04. P
+## 09.04. Piglet's House
 - **01.** Blowing' in the Wind
 - **??.** Windswept Piglet
 - **04.** Rescue Successful
@@ -1015,6 +1045,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **04.** Nothing to Say
 - **0A.** The Looming Shadow
 - **0B.** What It Means to Be King
+
+## 0A.0A. Pride Rock (Lush)
 
 ## 0A.0B. Oasis (Night)
 - **01.** Waking from a Nightmare
@@ -1104,6 +1136,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **61.** Song 4: Ursula's Revenge (Theater Mode)
 - **62.** Ursula Disappeared Into the Sea
 
+## 0B.0A. Wedding Ship
+
 # 0C. Disney Castle
 ## 0C.00. Audience Chamber
 - **01.** There Are Heartless Here Too?
@@ -1121,7 +1155,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 ## 0C.03. Courtyard
 - **01.** Welcome to Disney Castle
 
-## 0C.04. The Hall of the Cornerstone (With Thorns)
+## 0C.04. The Hall of the Cornerstone (Darkness)
 - **01.** The Cornerstone of Light
 - **02.** The Mysterious Door
 - **03.** Into the Door
@@ -1184,12 +1218,12 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **38.** Heartless Waves Battle
 - **4A.** Mysterious Little Window 2
 
-## 0D.07. M
+## 0D.07. Mickey's House
 - **02.** Ruckus at the King's House
 - **39.** Heartless Waves Battle
 - **46.** Mysterious Little Window 1
 
-## 0D.08. Villian's Vale (Black & White)
+## 0D.08. Villian's Vale (Monochrome)
 - **01.** Time Window: Maleficent's Verdict
 - **02.** Time Window: The Good Old Days
 - **03.** Time Window: Door to the Past
@@ -1268,6 +1302,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **48.** Gift Wrapping (Wrap Over 150 Presents)
 
 # 0F. World Map
+
 # 10. Port Royal
 ## 10.00. Rampart
 - **01.** The View From High Ground
@@ -1335,10 +1370,18 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 ## 10.0B. Ship Graveyard: The Interceptor's Hold
 - **0A.** The Ship Graveyard
 
+## 10.0C. Isla de Muerta: Powder Store
+
+## 10.0D. Isla de Muerta: Moonlight Nook
+
 ## 10.0E. Ship Graveyard: Seadrift Keep
 - **0A.** Give Back the Gold Coin!
 - **3E.** Gambler Nobody Battle
 - **7B.** The Captain is Elizabeth?
+
+## 10.0F. Ship Graveyard: Seadrift Row
+
+## 10.10. Isla de Muerta: Rock Face
 
 ## 10.11. Isla de Muerta: Treasure Heap
 - **01.** What Happened On the Island?
@@ -1353,6 +1396,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **0A.** Ambush Battle 1 - Undead Pirate B x2, Lance Soldier x2
 - **0B.** Ambush Battle 2 - Undead Pirate B x3, Rabid Dog x5
 
+## 10.14. The Black Pearl
+
 ## 10.15. The Interceptor
 - **02.** Ambush Battle - Undead Pirate A x2, Undead Pirate B x2
 
@@ -1362,7 +1407,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 ## 10.17. The Black Pearl: Captain's Stateroom
 - **4F.** The Cursed Medallion
 
-## 10.18. 
+## 10.18. Harbor
 - **52.** Showdown With the Grim Reaper
 - **54.** The Legendary Pirate, Jack Sparrow
 
@@ -1402,7 +1447,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **36.** Infinite Heartless Waves (Stop All of the Monitors)
 - **5B.** Tron's Restoration!
 
-## 11.04. I/O Tower
+## 11.04. I/O Tower: Hallway
 - **01.** Dangerous Program Initiated
 - **0A.** Almost There
 - **37.** Hostile Program Battle
@@ -1414,6 +1459,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **02.** Tron and Ansem
 - **04.** Now, to Hollow Bastion
 - **0A.** Reception Successful!
+
+## 11.06. Simulation Hangar
 
 ## 11.07. Solar Sailor Simulation
 - **0A.** In the Sea of Data
@@ -1454,6 +1501,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **B2.** The World That Never Was (Theater Mode - English)
 - **DB.** The World That Never Was (Theater Mode - Japanese)
 
+## 12.02. Fragment Crossing
+
 ## 12.03. Memory's Skyscraper
 - **01.** His Awakening
 - **02.** There Was No One There
@@ -1493,6 +1542,10 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **01.** The Castle That Never Was
 - **BA.** The Castle That Never Was (Theater Mode - English)
 - **E3.** The Castle That Never Was (Theater Mode - Japanese)
+
+## 12.07. Crooked Ascension (Going Up)
+
+## 12.08. Crooked Ascension (Going Down)
 
 ## 12.09. Twilight's View
 - **84.** The Chamber of Repose (Theater Mode - English)
@@ -1542,7 +1595,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **EC.** Luxord (Theater Mode - Japanese)
 - **ED.** As the Battle Ends (Theater Mode - Japanese)
 
-## 12.0F. Addled Impulse
+## 12.0F. Addled Impasse
 - **01.** Saix
 - **38.** Saix Battle (Normal)
 - **60.** A Friend Within
@@ -1602,17 +1655,17 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **FA.** Kairi's Voice (Theater Mode - Japanese)
 
 ## 12.14. The World of Nothing
-- **4A.** Twilight Xemnas Battle (Normal)
+- **4A.** Xemnas II Battle (Normal)
 - **55.** The Final Battle
-- **62.** Twilight Xemnas Battle (Data)
-- **69.** Data Twilight Xemnas Appears
-- **6A.** Data Twilight Xemnas Disappears
+- **62.** Xemnas II Battle (Data)
+- **69.** Data Xemnas II Appears
+- **6A.** Data Xemnas II Disappears
 - **D9.** The Final Battle (Theater Mode - English)
 - **DA.** The Edge of Oblivion (Theater Mode - English)
 - **102.** The Final Battle (Theater Mode - Japanese)
 - **103.** The Edge of Oblivion (Theater Mode - Japanese)
 
-## 12.15. Station of Awakening (Roxas' Battle Area)
+## 12.15. Station of Awakening (Roxas Battle Area)
 - **01.** Why Sora Was Chosen
 - **41.** Roxas Battle (Normal)
 - **63.** Roxas Battle (Data)
@@ -1624,7 +1677,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **DD.** Why Sora Was Chosen (Theater Mode - Japanese)
 - **DE.** Time to Sleep (Theater Mode - Japanese)
 
-## 12.16. The World of Nothing
+## 12.16. The World of Nothing (Dragon Xemnas Battle Area)
 - **48.** Xemnas (Dragon Form) Battle
 
 ## 12.17. The World of Nothing

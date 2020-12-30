@@ -2311,6 +2311,8 @@
 | 08F5 | Yuffie (Boss) (Buggy) | N_HB580_BOSS |
 | 08F6 | Demyx's Water Clone (Hollow Bastion) (Boss) | M_EX880_DANCER_EH |
 | 08F7 | Demyx (Hollow Bastion) (Boss) | B_EX120_HB |
+| TAB | 00 - Olympus Coliseum | |
+| TAB | 01 - Normal | |
 | 08F8 | Leon (Boss) | N_HB530_BTL2 |
 | 08F9 | Cloud (Boss) | N_HB550_BTL2 |
 | 08FA | Tifa (Boss) | N_HB570_BTL2 |

@@ -1666,6 +1666,7 @@
 | 0678 | Seifer (Boss) | N_EX570_BTL |
 | TAB | 00 - Normal | |
 | TAB | 01 - Tutorial | |
+| TAB | 03 - Day 4 | |
 | TAB | 05 - Struggle | |
 | 0679 | Nothing | F_EH000 |
 | 067A | Freeze | F_EH010 |

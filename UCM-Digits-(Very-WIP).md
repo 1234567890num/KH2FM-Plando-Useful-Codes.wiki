@@ -1667,6 +1667,7 @@
 | TAB | 00 - Normal | |
 | TAB | 01 - Tutorial | |
 | TAB | 03 - Day 4 | |
+| TAB | 04 - Day 5 | |
 | TAB | 05 - Struggle | |
 | 0679 | Nothing | F_EH000 |
 | 067A | Freeze | F_EH010 |

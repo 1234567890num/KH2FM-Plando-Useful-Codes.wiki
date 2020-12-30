@@ -1664,8 +1664,9 @@
 | 0676 | Fujin (T-Stance) (Dummy) | N_EX590 |
 | 0677 | Nothing | F_NM150 |
 | 0678 | Seifer (Boss) | N_EX570_BTL |
-| TAB | 00 - Normal | |
+| TAB | 00 - Normal but Unused? | |
 | TAB | 01 - Tutorial | |
+| TAB | 02 - Day 1 | |
 | TAB | 03 - Day 4 | |
 | TAB | 04 - Day 5 | |
 | TAB | 05 - Struggle | |

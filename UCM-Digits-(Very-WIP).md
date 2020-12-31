@@ -2399,8 +2399,6 @@
 | 0936 | Roxas (Attackable Dummy) (T-Stance) | N_EX820_BTL |
 | 0937 | Larxene (Absent Silhouette) (Doesn't fight back; can't be killed) | N_CM010_BTL |
 | 0938 | Zexion (Absent Silhouette) (Attackable Dummy) | N_CM030_BTL |
-| TAB | TAB | 00 - Absent Silhouette |
-| TAB | TAB | 01 - Data |
 | 0939 | Two Become One (Dummy) =| W_EX010_P0 |
 | 093A | Winner's Proof (Dummy) | W_EX010_R0 |
 | 093B | Two Become One (Halloween Town) (Dummy) | W_EX010_P0_NM |
@@ -2473,7 +2471,9 @@
 | 0978 | Cavern of Remembrance Spiral Pillar | F_HB740 |
 | 0979 | Cavern of Remembrance Side Pillar (Not Solid) | F_HB750 |
 | 097A | Cave of Remembrance Pillar (Not Solid) | F_HB760 |
-| 097B | Zexion (Absent Silhouette) (Boss) | B_EX370 |
+| 097B | Zexion (Boss) | B_EX370 |
+| TAB | TAB | 00 - Absent Silhouette |
+| TAB | TAB | 01 - Data |
 | 097C | Magic Phantom (T-Stance) (Freeze) | M_EX500_HB_GM |
 | 097D | Zexion's Book (Object) (Enemy) | B_EX380 |
 | 097E | Something from Zexion's fight | B_EX410 |

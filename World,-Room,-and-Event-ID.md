@@ -633,7 +633,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 
 ## 05.0C. Secret Passage
 - **01.** The Dark Lanterns
-- **02.** Light the Lanterns
+- **02.16.02.** Light the Lanterns
 
 ## 05.0D. Bridge (Normal)
 - **0A.** Belle or the Rose?

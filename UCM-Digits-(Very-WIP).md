@@ -1750,7 +1750,7 @@
 | 06C6 | Ansem the Wise (T-Stance) (Dummy) | H_EX730 |
 | 06C7 | Selphie (T-Stance) (Dummy) | H_DI500 |
 | 06C8 | Chicken Little (Summon) | P_EX350 |
-| 06C9 | Saix (Normal) (Boss) | B_EX160 |
+| 06C9 | Saix (Boss) | B_EX160 |
 | 06CA | Falling Crystal (Object) (Dummy) | F_HE020_PO |
 | 06CB | Xemnas (T-Stance) (Dummy) | H_EX660 |
 | 06CC | Aztec Treasure (Grim Reaper Battle) (Object) (Dummy) | F_CA690_BTL |

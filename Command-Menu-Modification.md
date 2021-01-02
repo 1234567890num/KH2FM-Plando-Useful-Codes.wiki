@@ -15,6 +15,7 @@ Notes:
 - The meaning of values at 21C5FF50 and 21C5FF52 are both still unknown.
 - The addresses at 21C5FF2C - 21C5FF37 seem to be important, but their exact workings are still unknown.
 
+```
 //Shortcut Modifier
 patch=1,EE,1032F228,extended,0000???? //◯
 patch=1,EE,1032F22A,extended,0000???? //△

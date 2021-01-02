@@ -5,11 +5,15 @@
 patch=1,EE,21C5FF48,extended,0000000X
 patch=1,EE,21C5FF4C,extended,????0000
 patch=1,EE,21C5FF50,extended,00010Y01
+```
 
-//X = 1 if RC detection is currently on. It'll overwrite the other 2 addresses every frame if on.
-//If X = 0, you can't do any RC that isn't detected whenever you turn it off.
-//Y = 0 if an RC is available, 5 if unavailable (i.e. grayed out), and 8 if currently in progress.
-//The meaning of values at 21C5FF50 and 21C5FF52 are both still unknown.
+Notes:
+
+- X = 1 if RC detection is currently on. It'll overwrite the other 2 addresses every frame if on.
+- If X = 0, you can't do any RC that isn't detected whenever you turn it off.
+- Y = 0 if an RC is available, 5 if unavailable (i.e. grayed out), and 8 if currently in progress.
+- The meaning of values at 21C5FF50 and 21C5FF52 are both still unknown.
+- The addresses at 21C5FF2C - 21C5FF37 seem to be important, but their exact workings are still unknown.
 
 //Shortcut Modifier
 patch=1,EE,1032F228,extended,0000???? //◯

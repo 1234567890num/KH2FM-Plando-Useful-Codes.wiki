@@ -1609,7 +1609,7 @@ patch=1,EE,11C5BBF0,extended,0000???? //Samurai (3rd Wave; Front-Left)
 patch=1,EE,11C5BC30,extended,0000???? //Samurai (3rd Wave; Front-Right)
 patch=1,EE,11C5BC70,extended,0000???? //Samurai (3rd Wave; Middle)
 
-//Between and Betwix Nobodies Fight 1
+//Betwixt and Between Nobodies Fight 1
 patch=1,EE,11C50364,extended,0000???? //Dusk (Mid-Right)
 patch=1,EE,11C503A4,extended,0000???? //Dusk (Front-Left)
 patch=1,EE,11C503E4,extended,0000???? //Dusk (Mid-Left)
@@ -1617,7 +1617,7 @@ patch=1,EE,11C50424,extended,0000???? //Dusk (Back-Left)
 patch=1,EE,11C50464,extended,0000???? //Dusk (Front-Right)
 patch=1,EE,11C504A4,extended,0000???? //Dusk (Back-Right)
 
-//Between and Betwix Nobodies Fight 2
+//Betwixt and Between Nobodies Fight 2
 patch=1,EE,11C505D8,extended,0000???? //Axel (Ally)
 patch=1,EE,11C50644,extended,0000???? //Dusk (Back-Middle)
 patch=1,EE,11C50684,extended,0000???? //Dusk

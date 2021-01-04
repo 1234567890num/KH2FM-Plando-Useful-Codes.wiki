@@ -17,6 +17,13 @@
 |    1AC | Byte  | Darkness Damage %      |
 |    1AD | Byte  | Light Damage %         |
 |    1AE | Byte  | Universal Damage %     |
+|    1AF | Byte  | Drive Bar Display      |
+|    1B0 | Byte  | Drive Gauge Fill       |
+|    1B1 | Byte  | Current Drive Gauge    |
+|    1B2 | Byte  | Max Drive Gauge        |
+|    1B3 | Byte  | Max Drive Time Display |
+|    1B4 | Float | Current Drive Time     |
+|    1B8 | Float | Max Drive Time         |
 |    1BC | Float | Current MP Charge Time |
 |    1C0 | Float | Max MP Charge Time     |
 

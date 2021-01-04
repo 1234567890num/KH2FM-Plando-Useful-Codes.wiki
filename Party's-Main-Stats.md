@@ -170,6 +170,7 @@ Notes:
 - There's a maximum of 8 slots for each category. Exceeding it will cause the values to bleed over to the next addresses.
 - An equipped ability has a value of 0x8000 added to the ID (ex: Guard's value is 0x0052 while unequipped and 0x8052 while equipped).
 - Make sure to have a maximum of 80 visible abilities per person (which includes abilities from weapons but not armors or accessories). Depending on how it works, GoA might break this.
+- There might be more slots for AI Abilities, but 4 are the most one can have normally (that character being Donald).
 
 # AI Values
 

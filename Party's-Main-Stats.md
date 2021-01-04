@@ -40,10 +40,7 @@ patch=1,EE,2032EC0B,extended,AABBCCDD //Tron
 patch=1,EE,2032ED1F,extended,AABBCCDD //Riku
 ```
 
-Notes:
-- There's a maximum of 20 graphical slots before causing glitches and 28 graphical slots before crashing.
-- There's also a maximum of 32 memory slots with item taking 2 memory slots (half of it being used for auto-reload). Each memory slots take 2 bytes and are written soon after the addresses for each character below. If you trawl through cheat engine, you can see what are equipped in those slots.
-- Stats in levels might go down, but the levels themselves won't. So you can jack up the levels without worrying about it reverting. The reverse isn't true, though; it'll go up if you have too much EXP.
+Notes: There's a maximum of 8 slots for each category.
 
 # Abilities
 

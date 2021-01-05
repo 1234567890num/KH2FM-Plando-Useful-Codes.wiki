@@ -65,7 +65,9 @@ patch=1,EE,1036DC8C,extended,0000???? //Strike Raid
 patch=1,EE,1036DC8E,extended,0000???? //Ragnarok
 ```
 
-Note: Addresses for Limit, and Main Command Menu slots are all still unknown.
+Notes:
+- Addresses for Limit, and Main Command Menu slots are all still unknown.
+- Editing Potion's value will also affect Chicken Little and Genie.
 
 # Command Menu Page Modifier
 

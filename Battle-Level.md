@@ -24,6 +24,10 @@ patch=1,EE,01D1129F,extended,000000XX //World Map
 patch=1,EE,01D112A0,extended,000000XX //Port Royal
 patch=1,EE,01D112A1,extended,000000XX //Space Paranoids
 patch=1,EE,01D112A2,extended,000000XX //The World that Never Was
+
+//Universal Modifier
+patch=1,EE,41D11290,extended,00050001
+patch=1,EE,XXXXXXXX,extended,00000000
 ```
 
 Notes:

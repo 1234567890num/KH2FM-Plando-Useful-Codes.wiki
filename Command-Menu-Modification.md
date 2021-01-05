@@ -67,7 +67,7 @@ patch=1,EE,1036DC8E,extended,0000???? //Ragnarok
 
 Notes:
 - Addresses for Limit, and Main Command Menu slots are all still unknown.
-- Editing Potion's value will also affect Chicken Little and Genie.
+- Editing the values for items causes party members, Chicken Little, and Genie to be unable to use them.
 
 # Command Menu Page Modifier
 

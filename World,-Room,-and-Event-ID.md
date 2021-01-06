@@ -1631,8 +1631,8 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 
 ## 12.12. The Altar of Naught
 - **01.** Kingdom Hearts Will Soon Be Ready
-- **02.** Why Do You Hate the Darkness?
-- **03.** The Door to Kingdom Hearts
+- **02.00.02.** Why Do You Hate the Darkness?
+- **02.00.03.** The Door to Kingdom Hearts
 - **04.** Opening the Door
 - **C0.** Kingdom Hearts Will Soon Be Ready (Theater Mode - English)
 - **CF.** Why Do You Hate the Darkness? (Theater Mode - English)
@@ -1644,7 +1644,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **FC.** Opening the Door (Theater Mode - Japanese)
 
 ## 12.13. Memory's Contortion
-- **01.** A Grand Battle
+- **00.00.01.** A Grand Battle
 - **3B.** Xemnas I Battle (Normal)
 - **61.** Xemnas I Battle (Data)
 - **67.** Data Xemnas I Appears

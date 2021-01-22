@@ -21,129 +21,129 @@
 | 12     | Byte  | Item Slots         |
 | 13     | Byte  | ???                |
 | 14     | Short | Armor 1            |
-| 15     | Short | Armor 2            |
-| 16     | Short | Armor 3            |
-| 17     | Short | Armor 4            |
-| 18     | Short | Armor 5            |
-| 19     | Short | Armor 6            |
-| 1A     | Short | Armor 7            |
-| 1B     | Short | Armor 8            |
-| 1C     | Short | Accessory 1        |
-| 1D     | Short | Accessory 2        |
-| 1E     | Short | Accessory 3        |
-| 1F     | Short | Accessory 4        |
-| 20     | Short | Accessory 5        |
-| 21     | Short | Accessory 6        |
-| 22     | Short | Accessory 7        |
-| 23     | Short | Accessory 8        |
-| 24     | Short | Item 1             |
-| 25     | Short | Item 2             |
-| 26     | Short | Item 3             |
-| 27     | Short | Item 4             |
-| 28     | Short | Item 5             |
-| 29     | Short | Item 6             |
-| 2A     | Short | Item 7             |
-| 2B     | Short | Item 8             |
-| 2C     | Short | Item Auto Reload 1 |
-| 2D     | Short | Item Auto Reload 2 |
-| 2E     | Short | Item Auto Reload 3 |
-| 2F     | Short | Item Auto Reload 4 |
-| 30     | Short | Item Auto Reload 5 |
-| 31     | Short | Item Auto Reload 6 |
-| 32     | Short | Item Auto Reload 7 |
-| 33     | Short | Item Auto Reload 8 |
-| 34     | Short | Ability 1          |
-| 35     | Short | Ability 2          |
-| 36     | Short | Ability 3          |
-| 37     | Short | Ability 4          |
-| 38     | Short | Ability 5          |
-| 39     | Short | Ability 6          |
-| 3A     | Short | Ability 7          |
-| 3B     | Short | Ability 8          |
-| 3C     | Short | Ability 9          |
-| 3D     | Short | Ability 10         |
-| 3E     | Short | Ability 11         |
-| 3F     | Short | Ability 12         |
-| 40     | Short | Ability 13         |
-| 41     | Short | Ability 14         |
-| 42     | Short | Ability 15         |
-| 43     | Short | Ability 16         |
-| 44     | Short | Ability 17         |
-| 45     | Short | Ability 18         |
-| 46     | Short | Ability 19         |
-| 47     | Short | Ability 20         |
-| 48     | Short | Ability 21         |
-| 49     | Short | Ability 22         |
-| 4A     | Short | Ability 23         |
-| 4B     | Short | Ability 24         |
-| 4C     | Short | Ability 25         |
-| 4D     | Short | Ability 26         |
-| 4E     | Short | Ability 27         |
-| 4F     | Short | Ability 28         |
-| 50     | Short | Ability 29         |
-| 51     | Short | Ability 30         |
-| 52     | Short | Ability 31         |
-| 53     | Short | Ability 32         |
-| 54     | Short | Ability 33         |
-| 55     | Short | Ability 34         |
-| 56     | Short | Ability 35         |
-| 57     | Short | Ability 36         |
-| 58     | Short | Ability 37         |
-| 59     | Short | Ability 38         |
-| 5A     | Short | Ability 39         |
-| 5B     | Short | Ability 40         |
-| 5C     | Short | Ability 41         |
-| 5D     | Short | Ability 42         |
-| 5E     | Short | Ability 43         |
-| 5F     | Short | Ability 44         |
-| 60     | Short | Ability 45         |
-| 61     | Short | Ability 46         |
-| 62     | Short | Ability 47         |
-| 63     | Short | Ability 48         |
-| 64     | Short | Ability 49         |
-| 65     | Short | Ability 50         |
-| 66     | Short | Ability 51         |
-| 67     | Short | Ability 52         |
-| 68     | Short | Ability 53         |
-| 69     | Short | Ability 54         |
-| 6A     | Short | Ability 55         |
-| 6B     | Short | Ability 56         |
-| 6C     | Short | Ability 57         |
-| 6D     | Short | Ability 58         |
-| 6E     | Short | Ability 59         |
-| 6F     | Short | Ability 60         |
-| 70     | Short | Ability 61         |
-| 71     | Short | Ability 62         |
-| 72     | Short | Ability 63         |
-| 73     | Short | Ability 64         |
-| 74     | Short | Ability 65         |
-| 75     | Short | Ability 66         |
-| 76     | Short | Ability 67         |
-| 77     | Short | Ability 68         |
-| 78     | Short | Ability 69         |
-| 79     | Short | Ability 70         |
-| 7A     | Short | Ability 71         |
-| 7B     | Short | Ability 72         |
-| 7C     | Short | Ability 73         |
-| 7D     | Short | Ability 74         |
-| 7E     | Short | Ability 75         |
-| 7F     | Short | Ability 76         |
-| 80     | Short | Ability 77         |
-| 81     | Short | Ability 78         |
-| 82     | Short | Ability 79         |
-| 83     | Short | Ability 80         |
-| 84     | Byte  | AI Battle Style    |
-| 85     | Byte  | AI Potion          |
-| 86     | Byte  | AI Hi-Potion       |
-| 87     | Byte  | AI Ether           |
-| 88     | Byte  | AI Elixir          |
-| 89     | Byte  | AI Mega-Potion     |
-| 8A     | Byte  | AI Mega-Ether      |
-| 8B     | Byte  | AI Megalixir       |
-| 8C     | Byte  | AI Ability 1       |
-| 8D     | Byte  | AI Ability 2       |
-| 8E     | Byte  | AI Ability 3       |
-| 8F     | Byte  | AI Ability 4       |
+| 16     | Short | Armor 2            |
+| 18     | Short | Armor 3            |
+| 1A     | Short | Armor 4            |
+| 1C     | Short | Armor 5            |
+| 1E     | Short | Armor 6            |
+| 20     | Short | Armor 7            |
+| 22     | Short | Armor 8            |
+| 24     | Short | Accessory 1        |
+| 26     | Short | Accessory 2        |
+| 28     | Short | Accessory 3        |
+| 2A     | Short | Accessory 4        |
+| 2C     | Short | Accessory 5        |
+| 2E     | Short | Accessory 6        |
+| 30     | Short | Accessory 7        |
+| 32     | Short | Accessory 8        |
+| 34     | Short | Item 1             |
+| 36     | Short | Item 2             |
+| 38     | Short | Item 3             |
+| 3A     | Short | Item 4             |
+| 3C     | Short | Item 5             |
+| 3E     | Short | Item 6             |
+| 40     | Short | Item 7             |
+| 42     | Short | Item 8             |
+| 44     | Short | Item Auto Reload 1 |
+| 46     | Short | Item Auto Reload 2 |
+| 48     | Short | Item Auto Reload 3 |
+| 4A     | Short | Item Auto Reload 4 |
+| 4C     | Short | Item Auto Reload 5 |
+| 4E     | Short | Item Auto Reload 6 |
+| 50     | Short | Item Auto Reload 7 |
+| 52     | Short | Item Auto Reload 8 |
+| 54     | Short | Ability 1          |
+| 56     | Short | Ability 2          |
+| 58     | Short | Ability 3          |
+| 5A     | Short | Ability 4          |
+| 5C     | Short | Ability 5          |
+| 5E     | Short | Ability 6          |
+| 60     | Short | Ability 7          |
+| 62     | Short | Ability 8          |
+| 64     | Short | Ability 9          |
+| 66     | Short | Ability 10         |
+| 68     | Short | Ability 11         |
+| 6A     | Short | Ability 12         |
+| 6C     | Short | Ability 13         |
+| 6E     | Short | Ability 14         |
+| 70     | Short | Ability 15         |
+| 72     | Short | Ability 16         |
+| 74     | Short | Ability 17         |
+| 76     | Short | Ability 18         |
+| 78     | Short | Ability 19         |
+| 7A     | Short | Ability 20         |
+| 7C     | Short | Ability 21         |
+| 7E     | Short | Ability 22         |
+| 80     | Short | Ability 23         |
+| 82     | Short | Ability 24         |
+| 84     | Short | Ability 25         |
+| 86     | Short | Ability 26         |
+| 88     | Short | Ability 27         |
+| 8A     | Short | Ability 28         |
+| 8C     | Short | Ability 29         |
+| 8E     | Short | Ability 30         |
+| 90     | Short | Ability 31         |
+| 92     | Short | Ability 32         |
+| 94     | Short | Ability 33         |
+| 96     | Short | Ability 34         |
+| 98     | Short | Ability 35         |
+| 9A     | Short | Ability 36         |
+| 9C     | Short | Ability 37         |
+| 9E     | Short | Ability 38         |
+| A0     | Short | Ability 39         |
+| A2     | Short | Ability 40         |
+| A4     | Short | Ability 41         |
+| A6     | Short | Ability 42         |
+| A8     | Short | Ability 43         |
+| AA     | Short | Ability 44         |
+| AC     | Short | Ability 45         |
+| AE     | Short | Ability 46         |
+| B0     | Short | Ability 47         |
+| B2     | Short | Ability 48         |
+| B4     | Short | Ability 49         |
+| B6     | Short | Ability 50         |
+| B8     | Short | Ability 51         |
+| BA     | Short | Ability 52         |
+| BC     | Short | Ability 53         |
+| BE     | Short | Ability 54         |
+| C0     | Short | Ability 55         |
+| C2     | Short | Ability 56         |
+| C4     | Short | Ability 57         |
+| C6     | Short | Ability 58         |
+| C8     | Short | Ability 59         |
+| CA     | Short | Ability 60         |
+| CC     | Short | Ability 61         |
+| CE     | Short | Ability 62         |
+| D0     | Short | Ability 63         |
+| D2     | Short | Ability 64         |
+| D4     | Short | Ability 65         |
+| D6     | Short | Ability 66         |
+| D8     | Short | Ability 67         |
+| DA     | Short | Ability 68         |
+| DC     | Short | Ability 69         |
+| DE     | Short | Ability 70         |
+| E0     | Short | Ability 71         |
+| E2     | Short | Ability 72         |
+| E4     | Short | Ability 73         |
+| E6     | Short | Ability 74         |
+| E8     | Short | Ability 75         |
+| EA     | Short | Ability 76         |
+| EC     | Short | Ability 77         |
+| EE     | Short | Ability 78         |
+| F0     | Short | Ability 79         |
+| F2     | Short | Ability 80         |
+| F4     | Byte  | AI Battle Style    |
+| F5     | Byte  | AI Potion          |
+| F6     | Byte  | AI Hi-Potion       |
+| F7     | Byte  | AI Ether           |
+| F8     | Byte  | AI Elixir          |
+| F9     | Byte  | AI Mega-Potion     |
+| FA     | Byte  | AI Mega-Ether      |
+| FB     | Byte  | AI Megalixir       |
+| FC     | Byte  | AI Ability 1       |
+| FD     | Byte  | AI Ability 2       |
+| FE     | Byte  | AI Ability 3       |
+| FF     | Byte  | AI Ability 4       |
 
 # Addresses
 

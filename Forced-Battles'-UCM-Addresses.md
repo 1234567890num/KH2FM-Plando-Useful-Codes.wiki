@@ -1723,10 +1723,10 @@ patch=1,EE,11C586B4,extended,0000????
 //Armor Xemnas II
 patch=1,EE,11C58840,extended,0000????
 
-//Twilight Xemnas (Normal) (No HP Bar)
+//Xemnas II (Normal) (No HP Bar)
 patch=1,EE,11C558CC,extended,0000????
 
-//Twilight Xemnas (Normal) (HP Bar)
+//Xemnas II (Normal) (HP Bar)
 patch=1,EE,11C5590C,extended,0000????
 
 //Sephiroth (NPC)
@@ -1917,10 +1917,10 @@ patch=1,EE,11C5A0DC,extended,0000???? //Creeper
 //Xemnas (Data)
 patch=1,EE,11C59BA8,extended,0000????
 
-//Twilight Xemnas (Data) (No HP Bar)
+//Xemnas II (Data) (No HP Bar)
 patch=1,EE,11C55A6C,extended,0000????
 
-//Twilight Xemnas (Data) (HP Bar)
+//Xemnas II (Data) (HP Bar)
 patch=1,EE,11C55AAC,extended,0000????
 
 //Xigbar (Data)

@@ -38,23 +38,23 @@ These codes will give Sora base 97 Str, 40 Mag, 22 Def, 8 AP for Level 2 before 
 
 ## Addresses
 
-Addresses shown below are for the start of the blocks for lv 1 (aka required EXP for lv2). Next level's blocks come immediately after.
+Addresses shown below are for the start of the blocks for Lv 1 (aka required EXP for lv2). Next level's blocks come immediately after.
 
-```
-patch=1,EE,21D0B6A8,extended,XXXXXXXX //Sora
-patch=1,EE,21D0BCDC,extended,XXXXXXXX //Donald
-patch=1,EE,21D0C310,extended,XXXXXXXX //Goofy
-patch=1,EE,21D0C944,extended,XXXXXXXX //Mickey
-patch=1,EE,21D0CF78,extended,XXXXXXXX //Auron
-patch=1,EE,21D0D5AC,extended,XXXXXXXX //Mulan
-patch=1,EE,21D0DBE0,extended,XXXXXXXX //Aladdin
-patch=1,EE,21D0E214,extended,XXXXXXXX //Jack Sparrow
-patch=1,EE,21D0E848,extended,XXXXXXXX //Beast
-patch=1,EE,21D0EE7C,extended,XXXXXXXX //Jack Skellington
-patch=1,EE,21D0F4B0,extended,XXXXXXXX //Simba
-patch=1,EE,21D0FAE4,extended,XXXXXXXX //Tron
-patch=1,EE,21D10118,extended,XXXXXXXX //Riku
-```
+| Address  | Character        |
+|----------|------------------|
+| 21D0B6A8 | Sora             |
+| 21D0BCDC | Donald           |
+| 21D0C310 | Goofy            |
+| 21D0C944 | Mickey           |
+| 21D0CF78 | Auron            |
+| 21D0D5AC | Mulan            |
+| 21D0DBE0 | Aladdin          |
+| 21D0E214 | Jack Sparrow     |
+| 21D0E848 | Beast            |
+| 21D0EE7C | Jack Skellington |
+| 21D0F4B0 | Simba            |
+| 21D0FAE4 | Tron             |
+| 21D10118 | Riku             |
 
 Note: EXP required is cumulative. If it is less than the EXP required for previous level, you level up instantly. It is impossible to level down without codes.
 

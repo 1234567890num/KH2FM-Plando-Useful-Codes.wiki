@@ -49,7 +49,7 @@ Notes:
 
 # Universal Party Modifier
 
-This affects all worlds. Going into a cutscene will revert that world's party back to what it's supposed to be.
+This affects all worlds. Going into most cutscenes will revert that world's party back to what it's supposed to be.
 
 ```
 patch=1,EE,4032F068,extended,00120001
@@ -62,7 +62,7 @@ patch=1,EE,DDCCBBAA,extended,00000000
 - Ravine Trail Heartless
 - Minnie Escort
 - Riku
-- Armored Xemnas II
+- Armor Xemnas II
 - Xemnas II (can only fit 1 party member)
 
 You're going to have to change one of the spawns into the party member in these cases.

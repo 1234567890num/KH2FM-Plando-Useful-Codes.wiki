@@ -12,7 +12,7 @@
   - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Modification)
   - [Inventory](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Inventory)
 - Stats
-  - [Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels)
+  - [Levels & Bonus Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels-&-Bonus-Levels)
   - [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats)
   - [MP Costs](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/MP-Costs)
   - [Drive Forms & Summons](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Drive-Forms-&-Summons)

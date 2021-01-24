@@ -83,9 +83,9 @@ These codes can be used to modify what the values above refers to by inputting n
 
 | Address  | Party                                                  |
 |----------|--------------------------------------------------------|
-| 21CE0B68 | Main (Hooded Mickey)                                   |
-| 21CE0B7C | Main (Normal Mickey)                                   |
-| 21CE0BD0 | Main (Normal Mickey Again?)                            |
+| 21CE0B68 | Default (Hooded Mickey)                                |
+| 21CE0B7C | Default (Normal Mickey)                                |
+| 21CE0BD0 | Default (Normal Mickey Again?)                         |
 | 21CE0C04 | Simulated Twilight Town                                |
 | 21CE0C38 | Simulated Twilight Town (DW Roxas)                     |
 | 21CE0C6C | Twilight Town 1 (KHI Sora) (Unused in GoA Randomizer?) |

@@ -239,4 +239,7 @@ patch=1,EE,2032DF74,extended,XXXXXXXX //Current Playtime in frames (60 frames pe
 //# of Times Saved by Mickey
 patch=1,EE,1032F8E0,extended,0000MMMM //Mickey points
 patch=1,EE,1032F8E2,extended,0000MMMM //Shown in final end screen
+
+//Ability to Pause
+patch=1,EE,00347E08,extended,000000PP //00 = able to pause, 01 = paused a cutscene, 02 = unable to pause, 04 = dying, 05 = continue screen
 ```

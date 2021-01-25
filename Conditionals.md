@@ -50,6 +50,18 @@ patch=1,EE,E00100CC,extended,0032BAE8
 
 Note: Generally AA=BB=CC, thus you can use just one of the three lines.
 
+# Types of Battles
+
+```
+patch=1,EE,E001000X,extended,01C61958 //00 = Not in Battle (Blue), 01 = In Mob Battle (Yellow), 02 = In Required Battle (Red)
+```
+
+# If Sora can be Controlled (aka the loading has been completed)
+
+```
+patch=1,EE,E0010000,extended,01D48DB8
+```
+
 # Controller Buttons
 
 ```

@@ -196,6 +196,10 @@ patch=1,EE,21D48FA4,extended,42C60000
 # 100 Acre Wood Minigames
 
 ```
+// A Blustery Rescue (Story)
+patch=1,EE,E0020609,extended,0032BAE0
+patch=1,EE,E0010037,extended,0032BAE8
+patch=1,EE,20349DE8,extended,00000001
 // Hunny Slider (Story)
 patch=1,EE,E0020709,extended,0032BAE0
 patch=1,EE,E0010039,extended,0032BAE8

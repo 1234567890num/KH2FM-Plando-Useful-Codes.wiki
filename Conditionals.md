@@ -26,7 +26,7 @@ patch=1,EE,E0020000,extended,1032BAD8
 # Dream Weapon
 
 ```
-patch=1,EE,E101000X,extended,0032E02C //X = 0 for Dream Sword, 1 for Dream Shield, 2 for Dream Staff
+patch=1,EE,E101000X,extended,0032E02C //0=Dream Sword, 1=Dream Shield, 2=Dream Staff
 ```
 
 # General World Conditional
@@ -53,7 +53,7 @@ Note: Generally AA=BB=CC, thus you can use just one of the three lines.
 # Types of Battles
 
 ```
-patch=1,EE,E001000X,extended,01C61958 //00 = Not in Battle (Blue), 01 = In Mob Battle (Yellow), 02 = In Required Battle (Red)
+patch=1,EE,E001000X,extended,01C61958 //0=Not in Battle (Blue), 1=In Mob Battle (Yellow), 2=In Required Battle (Red)
 ```
 
 # If Sora can be Controlled (aka the loading has been completed)

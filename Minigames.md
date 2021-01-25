@@ -42,8 +42,7 @@ patch=1,EE,E002020D,extended,0032BAE0
 patch=1,EE,20349DE8,extended,00000383
 patch=1,EE,20349DF0,extended,00000000
 // Mushroom XII
-patch=1,EE,E0020E02,extended,0032BAE0
-patch=1,EE,E001007F,extended,1032BAE8 //Avoid conflict with first Dusk fight's Hit Counter
+patch=1,EE,E0010E02,extended,0032BAE0
 patch=1,EE,21D48EFC,extended,00000032
 ```
 
@@ -144,7 +143,7 @@ patch=1,EE,21D48EFC,extended,00003A98
 // Beast's Castle Lantern
 patch=1,EE,E0020C05,extended,0032BAE0
 patch=1,EE,E0010002,extended,0032BAE8
-patch=1,EE,11D48FA6,extended,00004208
+patch=1,EE,21D48FA4,extended,42080000
 
 // Agrabah Magic Carpet (Story)
 patch=1,EE,E0030E07,extended,0032BAE0
@@ -186,10 +185,12 @@ patch=1,EE,51C6C754,extended,00000004
 patch=1,EE,01C6C750,extended,00000000
 
 // The World that Never Was Armored Dragon Xemnas
-patch=1,EE,E0031612,extended,0032BAE0
-patch=1,EE,E0020048,extended,0032BAE8
+patch=1,EE,E0051612,extended,0032BAE0
+patch=1,EE,E0040048,extended,0032BAE8
 patch=1,EE,51C6C754,extended,00000004
 patch=1,EE,01C6C750,extended,00000000
+patch=1,EE,E00142C6,extended,21D48FA6
+patch=1,EE,21D48FA4,extended,42C60000
 ```
 
 # 100 Acre Wood Minigames

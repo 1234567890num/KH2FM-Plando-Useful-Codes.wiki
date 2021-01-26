@@ -138,61 +138,6 @@ patch=1,EE,E00100C4,extended,0032BAE8
 patch=1,EE,21D48EFC,extended,00003A98
 ```
 
-# Other Minigames
-```
-// Beast's Castle Lantern
-patch=1,EE,E0020C05,extended,0032BAE0
-patch=1,EE,E0010002,extended,0032BAE8
-patch=1,EE,21D48FA4,extended,42080000
-
-// Agrabah Magic Carpet (Story)
-patch=1,EE,E0030E07,extended,0032BAE0
-patch=1,EE,E002003D,extended,0032BAE8
-patch=1,EE,51C6C754,extended,00000004
-patch=1,EE,01C6C750,extended,00000000
-// Agrabah Magic Carpet (Minigame)
-patch=1,EE,E0040E07,extended,0032BAE0
-patch=1,EE,E003006F,extended,0032BAE8
-patch=1,EE,21D48EFC,extended,00000041
-patch=1,EE,51C6C754,extended,00000004
-patch=1,EE,01C6C750,extended,00000000
-
-// Christmas Town Gift Wrapping (Story)
-patch=1,EE,E0030A0E,extended,0032BAE0
-patch=1,EE,E002003F,extended,0032BAE8
-patch=1,EE,E0010000,extended,01D48EFC
-patch=1,EE,21D48EFC,extended,00000063
-// Christmas Town Gift Wrapping (Minigame)
-patch=1,EE,E0020A0E,extended,0032BAE0
-patch=1,EE,E0010048,extended,0032BAE8
-patch=1,EE,21D48EFC,extended,00000096
-
-// Space Paranoid Light Cycle (Story)
-patch=1,EE,E0080211,extended,0032BAE0
-patch=1,EE,E004003D,extended,0032BAE8
-patch=1,EE,E0010005,extended,01D48EFC
-patch=1,EE,21D48EFC,extended,00000001
-patch=1,EE,51C6C754,extended,00000004
-patch=1,EE,01C6C750,extended,00000000
-patch=1,EE,E002003E,extended,0032BAE4
-patch=1,EE,51C6C754,extended,00000004
-patch=1,EE,01C6C750,extended,00000000
-// Space Paranoid Light Cycle (Minigame)
-patch=1,EE,E0040211,extended,0032BAE0
-patch=1,EE,E003003F,extended,0032BAE8
-patch=1,EE,21D48EFC,extended,0000001E
-patch=1,EE,51C6C754,extended,00000004
-patch=1,EE,01C6C750,extended,00000000
-
-// The World that Never Was Armored Dragon Xemnas
-patch=1,EE,E0051612,extended,0032BAE0
-patch=1,EE,E0040048,extended,0032BAE8
-patch=1,EE,51C6C754,extended,00000004
-patch=1,EE,01C6C750,extended,00000000
-patch=1,EE,E00142C6,extended,21D48FA6
-patch=1,EE,21D48FA4,extended,42C60000
-```
-
 # 100 Acre Wood Minigames
 
 ```
@@ -302,20 +247,64 @@ patch=1,EE,E001001D,extended,21F803C0
 patch=1,EE,11F803C0,extended,0000001D
 ```
 
-# Some optional notes
+# Other Minigames
 
 ```
-patch=1,EE,21D48EFC,extended,XXXXXXXX //Current Score
-patch=1,EE,20349DF8,extended,XXXXXXXX //Shown time (rounded up)
-patch=1,EE,21D49080,extended,XXXXXXXX //Max Combo Counter
-patch=1,EE,21d48fa4,extended,XXXXXXXX //Gauge filled (in float). Most are maxed at 100, but some are maxed at lower values
-//On timer: (counting down)
-patch=1,EE,20349DE8,extended,XXXXXXXX //Time elapsed
-patch=1,EE,20349DF4,extended,XXXXXXXX //Base time
-//On stopwatch: (counting up)
-patch=1,EE,20349DE8,extended,XXXXXXXX //Time elapsed
-patch=1,EE,20349DF0,extended,XXXXXXXX //Time subtracted from above (yeah... I don't know why this exists either)
+// Beast's Castle Lantern
+patch=1,EE,E0020C05,extended,0032BAE0
+patch=1,EE,E0010002,extended,0032BAE8
+patch=1,EE,21D48FA4,extended,42080000
+
+// Agrabah Magic Carpet (Story)
+patch=1,EE,E0030E07,extended,0032BAE0
+patch=1,EE,E002003D,extended,0032BAE8
+patch=1,EE,51C6C754,extended,00000004
+patch=1,EE,01C6C750,extended,00000000
+// Agrabah Magic Carpet (Minigame)
+patch=1,EE,E0040E07,extended,0032BAE0
+patch=1,EE,E003006F,extended,0032BAE8
+patch=1,EE,21D48EFC,extended,00000041
+patch=1,EE,51C6C754,extended,00000004
+patch=1,EE,01C6C750,extended,00000000
+
+// Christmas Town Gift Wrapping (Story)
+patch=1,EE,E0030A0E,extended,0032BAE0
+patch=1,EE,E002003F,extended,0032BAE8
+patch=1,EE,E0010000,extended,01D48EFC
+patch=1,EE,21D48EFC,extended,00000063
+// Christmas Town Gift Wrapping (Minigame)
+patch=1,EE,E0020A0E,extended,0032BAE0
+patch=1,EE,E0010048,extended,0032BAE8
+patch=1,EE,21D48EFC,extended,00000096
+
+// Space Paranoid Light Cycle (Story)
+patch=1,EE,E0080211,extended,0032BAE0
+patch=1,EE,E004003D,extended,0032BAE8
+patch=1,EE,E0010005,extended,01D48EFC
+patch=1,EE,21D48EFC,extended,00000001
+patch=1,EE,51C6C754,extended,00000004
+patch=1,EE,01C6C750,extended,00000000
+patch=1,EE,E002003E,extended,0032BAE4
+patch=1,EE,51C6C754,extended,00000004
+patch=1,EE,01C6C750,extended,00000000
+// Space Paranoid Light Cycle (Minigame)
+patch=1,EE,E0040211,extended,0032BAE0
+patch=1,EE,E003003F,extended,0032BAE8
+patch=1,EE,21D48EFC,extended,0000001E
+patch=1,EE,51C6C754,extended,00000004
+patch=1,EE,01C6C750,extended,00000000
+
+// The World that Never Was Armored Dragon Xemnas
+patch=1,EE,E0051612,extended,0032BAE0
+patch=1,EE,E0040048,extended,0032BAE8
+patch=1,EE,51C6C754,extended,00000004
+patch=1,EE,01C6C750,extended,00000000
+patch=1,EE,E00142C6,extended,21D48FA6
+patch=1,EE,21D48FA4,extended,42C60000
 ```
+
+# Notes
+
 - All of these values are reset at the start of each minigame, not the end. So if you're planning on putting a minigame on where they're not supposed to be, don't forget to restart these.
 - Time:
   - Shown Time is at 0349DF8. All time-based values are integers at 1 per frame (60 per second).

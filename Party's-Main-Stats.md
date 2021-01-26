@@ -1,5 +1,7 @@
 # Structure
 
+Stuff with asterisk (*) can't be edited using these addresses.
+
 | Offset | Type  | Content            |
 |--------|-------|--------------------|
 | 0      | Short | Equipped Weapon    |

@@ -40,21 +40,21 @@ These codes will give Sora base 97 Str, 40 Mag, 22 Def, 8 AP for Level 2 before 
 
 Addresses shown below are for the start of the blocks for Lv 1 (aka required EXP for lv2). Next level's blocks come immediately after.
 
-| Address  | Character        |
-|----------|------------------|
-| 21D0B6A8 | Sora             |
-| 21D0BCDC | Donald           |
-| 21D0C310 | Goofy            |
-| 21D0C944 | Mickey           |
-| 21D0CF78 | Auron            |
-| 21D0D5AC | Mulan            |
-| 21D0DBE0 | Aladdin          |
-| 21D0E214 | Jack Sparrow     |
-| 21D0E848 | Beast            |
-| 21D0EE7C | Jack Skellington |
-| 21D0F4B0 | Simba            |
-| 21D0FAE4 | Tron             |
-| 21D10118 | Riku             |
+| Address | Character        |
+|---------|------------------|
+| 1D0B6A8 | Sora             |
+| 1D0BCDC | Donald           |
+| 1D0C310 | Goofy            |
+| 1D0C944 | Mickey           |
+| 1D0CF78 | Auron            |
+| 1D0D5AC | Mulan            |
+| 1D0DBE0 | Aladdin          |
+| 1D0E214 | Jack Sparrow     |
+| 1D0E848 | Beast            |
+| 1D0EE7C | Jack Skellington |
+| 1D0F4B0 | Simba            |
+| 1D0FAE4 | Tron             |
+| 1D10118 | Riku             |
 
 Note: EXP required is cumulative. If it is less than the EXP required for previous level, you level up instantly. It is impossible to level down without codes.
 

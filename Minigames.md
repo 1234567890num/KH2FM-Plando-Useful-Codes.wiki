@@ -199,7 +199,7 @@ patch=1,EE,21D48FA4,extended,42C60000
 // A Blustery Rescue (Story)
 patch=1,EE,E0020609,extended,0032BAE0
 patch=1,EE,E0010037,extended,0032BAE8
-patch=1,EE,20349DE8,extended,00000001
+patch=1,EE,20349DE8,extended,00000001 //Prevent conflict with GoA Speed-up code.
 // Hunny Slider (Story)
 patch=1,EE,E0020709,extended,0032BAE0
 patch=1,EE,E0010039,extended,0032BAE8
@@ -316,7 +316,17 @@ patch=1,EE,20349DF4,extended,XXXXXXXX //Base time
 patch=1,EE,20349DE8,extended,XXXXXXXX //Time elapsed
 patch=1,EE,20349DF0,extended,XXXXXXXX //Time subtracted from above (yeah... I don't know why this exists either)
 ```
-
+- All of these values are reset at the start of each minigame, not the end. So if you're planning on putting a minigame on where they're not supposed to be, don't forget to restart these.
+- Time:
+  - Shown Time's address is 0349DF8. All time-based values are integers at 1 per frame (60 per second).
+  - Base Time's address is 0349DF4. Editing the value on stopwatches breaks stuff.
+  - Time Elapsed's value is the value at 0349DE8 subtracted by value at 0349DF0. Not sure why 2 addresses are needed.
+- Score:
+  - Current Score's address is 1D48EFC. All score-based values are integers.
+  - 2nd Score's address is 1D48F34. It's used mostly in High-Scores, but also used on Struggle Opponent's score and Lexaeus' Power.
+- Gauges:
+  - Most gauges' address is 1D48FA4. All gauge-based values are floats. Max gauge is usually 100 but some minigames use 35 instead.
+  - 2nd gauge's address is 1D48FD8. It's used in as Luxord's Time but I don't know any other place that uses it.
 - Changing shown time directly works for mushroom V,VII,XI but not the rest of the minigames.
-- Shown time resets at the start of each minigame, not at the end.
 - Grandstander & SB Freestyle uses combo counter instead of normal points.
+- Atlantica Minigames use a different set of addresses.

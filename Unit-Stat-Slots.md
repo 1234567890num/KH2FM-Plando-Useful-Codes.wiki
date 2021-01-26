@@ -29,19 +29,19 @@
 
 # Addresses
 
-| Address  | Content |
-|----------|---------|
-| 21C6C750 | Slot 1  |
-| 21C6C4E8 | Slot 2  |
-| 21C6C280 | Slot 3  |
-| 21C6C018 | Slot 4  |
-| 21C6BDB0 | Slot 5  |
-| 21C6BB48 | Slot 6  |
-| 21C6B8E0 | Slot 7  |
-| 21C6B678 | Slot 8  |
-| 21C6B410 | Slot 9  |
-| 21C6B1A8 | Slot 10 |
-| 21C6AF40 | Slot 11 |
+| Address | Content |
+|---------|---------|
+| 1C6C750 | Slot 1  |
+| 1C6C4E8 | Slot 2  |
+| 1C6C280 | Slot 3  |
+| 1C6C018 | Slot 4  |
+| 1C6BDB0 | Slot 5  |
+| 1C6BB48 | Slot 6  |
+| 1C6B8E0 | Slot 7  |
+| 1C6B678 | Slot 8  |
+| 1C6B410 | Slot 9  |
+| 1C6B1A8 | Slot 10 |
+| 1C6AF40 | Slot 11 |
 
 Notes:
 - The game loads the characters in order of Sora -> party -> ally -> enemies.

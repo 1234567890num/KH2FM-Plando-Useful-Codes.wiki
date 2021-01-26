@@ -1,6 +1,6 @@
-The world ID is used at 2032BAE0 and the room ID is used at 2032BAE1. 2032BAE2's value shows which door you came into the room from.
+The world ID is used at 032BAE0 and the room ID is used at 032BAE1. 032BAE2's value shows which door you came into the room from.
 
-Three event ID are used at 2032BAE4, 2032BAE6, and 2032BAE8. They are taken from the map, btl, and evt subfile of the .ard files. They determine the spawning of party/NPC, enemies/bosses, and cutscenes/pop-up rewards respectively.
+Three event ID are used at 032BAE4, 032BAE6, and 032BAE8. They are taken from the map, btl, and evt subfile of the .ard files. They determine the spawning of party/NPC, enemies/bosses, and cutscenes/pop-up rewards respectively.
 
 All you need to know is in most cases all 3 event IDs have the same value, which is what's listed here.
 
@@ -1717,7 +1717,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 
 # Addendum: The Underdrome Coliseum Cups
 
-Values at the headers are the world, room, and event IDs. Fight ID is used at 2032BAE2.
+Values at the headers are the world, room, and event IDs. Fight ID is used at 032BAE2.
 
 ## 06.09.BD. The Pain and Panic Cup
 - **01.** Round 01: Shadow x5, Hook Bat x5

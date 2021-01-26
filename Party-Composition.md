@@ -81,34 +81,34 @@ These codes can be used to modify what the values above refers to by inputting n
 |     12 | Short | Anti Form   |
 |     14 | Short | Mickey      |
 
-| Address  | Party                                                  |
-|----------|--------------------------------------------------------|
-| 21CE0B68 | Default (Hooded Mickey)                                |
-| 21CE0B7C | Default (Normal Mickey)                                |
-| 21CE0BD0 | Default (Normal Mickey Again?)                         |
-| 21CE0C04 | Simulated Twilight Town                                |
-| 21CE0C38 | Simulated Twilight Town (DW Roxas)                     |
-| 21CE0C6C | Twilight Town 1 (KHI Sora) (Unused in GoA Randomizer?) |
-| 21CE0CA0 | Hollow Bastion                                         |
-| 21CE0CD4 | 100 Acre Wood                                          |
-| 21CE0D08 | Disney Castle                                          |
-| 21CE0D3C | World Map                                              |
-| 21CE0D70 | World of Darkness                                      |
-| 21CE0DA4 | Destiny Island                                         |
-| 21CE0DD8 | Port Royal (Normal Jack)                               |
-| 21CE0E74 | Port Royal (Barbossa)                                  |
-| 21CE0EA8 | Port Royal 2 (Undead Jack)                             |
-| 21CE0EDC | Olympus Coliseum                                       |
-| 21CE0F78 | Agrabah                                                |
-| 21CE0FAC | Halloween Town (Halloween Town & Jack)                 |
-| 21CE0FE0 | Halloween Town (Christmas Town)                        |
-| 21CE1014 | Halloween Town (Christmas Jack)                        |
-| 21CE1048 | Beast's Castle                                         |
-| 21CE107C | Land of Dragons (Ping)                                 |
-| 21CE10B0 | Land of Dragons (Mulan)                                |
-| 21CE10E4 | The World that Never Was                               |
-| 21CE114C | The World that Never Was (Immortal Riku)               |
-| 21CE11E8 | Space Paranoids                                        |
-| 21CE121C | Timeless River                                         |
-| 21CE1250 | Pride Lands                                            |
-| 21CE1284 | Atlantica                                              |
+| Address | Party                                                  |
+|---------|--------------------------------------------------------|
+| 1CE0B68 | Default (Hooded Mickey)                                |
+| 1CE0B7C | Default (Normal Mickey)                                |
+| 1CE0BD0 | Default (Normal Mickey Again?)                         |
+| 1CE0C04 | Simulated Twilight Town                                |
+| 1CE0C38 | Simulated Twilight Town (DW Roxas)                     |
+| 1CE0C6C | Twilight Town 1 (KHI Sora) (Unused in GoA Randomizer?) |
+| 1CE0CA0 | Hollow Bastion                                         |
+| 1CE0CD4 | 100 Acre Wood                                          |
+| 1CE0D08 | Disney Castle                                          |
+| 1CE0D3C | World Map                                              |
+| 1CE0D70 | World of Darkness                                      |
+| 1CE0DA4 | Destiny Island                                         |
+| 1CE0DD8 | Port Royal (Normal Jack)                               |
+| 1CE0E74 | Port Royal (Barbossa)                                  |
+| 1CE0EA8 | Port Royal 2 (Undead Jack)                             |
+| 1CE0EDC | Olympus Coliseum                                       |
+| 1CE0F78 | Agrabah                                                |
+| 1CE0FAC | Halloween Town (Halloween Town & Jack)                 |
+| 1CE0FE0 | Halloween Town (Christmas Town)                        |
+| 1CE1014 | Halloween Town (Christmas Jack)                        |
+| 1CE1048 | Beast's Castle                                         |
+| 1CE107C | Land of Dragons (Ping)                                 |
+| 1CE10B0 | Land of Dragons (Mulan)                                |
+| 1CE10E4 | The World that Never Was                               |
+| 1CE114C | The World that Never Was (Immortal Riku)               |
+| 1CE11E8 | Space Paranoids                                        |
+| 1CE121C | Timeless River                                         |
+| 1CE1250 | Pride Lands                                            |
+| 1CE1284 | Atlantica                                              |

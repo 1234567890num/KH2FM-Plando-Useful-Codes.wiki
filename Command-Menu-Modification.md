@@ -63,6 +63,28 @@ patch=1,EE,1036DC88,extended,0000???? //Sonic Blade
 patch=1,EE,1036DC8A,extended,0000???? //Ars Arcanum
 patch=1,EE,1036DC8C,extended,0000???? //Strike Raid
 patch=1,EE,1036DC8E,extended,0000???? //Ragnarok
+
+//Limit Modifier
+patch=1,EE,11D18E80,extended,0000???? //Bushido
+patch=1,EE,11D18EC0,extended,0000???? //Twin Howl
+patch=1,EE,11D18F00,extended,0000???? //Red Rocket
+patch=1,EE,11D18F40,extended,0000???? //Whirli-Goof (Timeless River)
+patch=1,EE,11D18F80,extended,0000???? //Whirli-Goof
+patch=1,EE,11D18FC0,extended,0000???? //Teamwork (Timeless River)
+patch=1,EE,11D19000,extended,0000???? //Teamwork
+patch=1,EE,11D19040,extended,0000???? //Comet (Timeless River)
+patch=1,EE,11D19080,extended,0000???? //Comet
+patch=1,EE,11D190C0,extended,0000???? //Duck Flare (Timless River)
+patch=1,EE,11D19100,extended,0000???? //Duck Flare
+patch=1,EE,11D19140,extended,0000???? //Speedster
+patch=1,EE,11D19180,extended,0000???? //Bluff
+patch=1,EE,11D191C0,extended,0000???? //Wildcat
+patch=1,EE,11D19200,extended,0000???? //Dance Call
+patch=1,EE,11D19240,extended,0000???? //Setup
+patch=1,EE,11D19280,extended,0000???? //Session
+patch=1,EE,11D192C0,extended,0000???? //Trinity (Timeless River)
+patch=1,EE,11D19300,extended,0000???? //Trinity
+patch=1,EE,11D19340,extended,0000???? //Trinity (Solo)
 ```
 
 Notes:

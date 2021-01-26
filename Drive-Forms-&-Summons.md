@@ -279,11 +279,11 @@ Notes:
 
 # Form Abilities Codes
 
-Skills in brackets are the default abilities. There are no way to change them, so make sure to equip those abilities (see [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats) for details). Only those with default abilities are shown, but you can add more.
+Skills in brackets are the default abilities. There are no way to change them, so make sure to equip those abilities (see [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats) for details). Only those with default abilities are shown, but you can add more following the structure above.
 
 Notes:
 - Maximum of 24 abilities for each drive form (not including Keyblade's ability), but you can't have more than 80 visible after you add the passive abilities from base Sora.
-- Apparently there's some things going on behind the scenes which causes adding abilities to not always work. It's probably safest to add abilities starting from slot 24 and work backward from there.
+- The "Remove Growth Ability Rewards" code makes use of the immediate unused ability slot. If you wanna add a new form ability, use the slot after that.
 
 ```
 //Valor Form

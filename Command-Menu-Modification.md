@@ -88,8 +88,9 @@ patch=1,EE,11D19340,extended,0000???? //Trinity (Solo)
 ```
 
 Notes:
-- Addresses for Limit, and Main Command Menu slots are all still unknown.
-- Editing the values for items causes party members, Chicken Little, and Genie to be unable to use them.
+- Addresses for Main Command Menu slots are all still unknown.
+- Changing a Limit's value into another Limit's will change the name but still do the same action.
+- Editing the values for items causes party members, Chicken Little, and Genie to be unable to use them. Might also affect party's restorative skills too.
 
 # Command Menu Page Modifier
 

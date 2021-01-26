@@ -147,21 +147,21 @@
 
 # Addresses
 
-| Address  | Character        |
-|----------|------------------|
-| 2032E020 | Sora             |
-| 2032E134 | Donald           |
-| 2032E248 | Goofy            |
-| 2032E35C | Mickey           |
-| 2032E470 | Auron            |
-| 2032E584 | Mulan            |
-| 2032E698 | Aladdin          |
-| 2032E7AC | Jack Sparrow     |
-| 2032E8C0 | Beast            |
-| 2032E9D4 | Jack Skellington |
-| 2032EAE8 | Simba            |
-| 2032EBFC | Tron             |
-| 2032ED10 | Riku             |
+| Address | Character        |
+|---------|------------------|
+| 032E020 | Sora             |
+| 032E134 | Donald           |
+| 032E248 | Goofy            |
+| 032E35C | Mickey           |
+| 032E470 | Auron            |
+| 032E584 | Mulan            |
+| 032E698 | Aladdin          |
+| 032E7AC | Jack Sparrow     |
+| 032E8C0 | Beast            |
+| 032E9D4 | Jack Skellington |
+| 032EAE8 | Simba            |
+| 032EBFC | Tron             |
+| 032ED10 | Riku             |
 
 Notes:
 - Sora has a default AP Boost of 50 at Critical and 2 at other difficulties. The rest all are 0 by default.

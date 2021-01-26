@@ -318,15 +318,16 @@ patch=1,EE,20349DF0,extended,XXXXXXXX //Time subtracted from above (yeah... I do
 ```
 - All of these values are reset at the start of each minigame, not the end. So if you're planning on putting a minigame on where they're not supposed to be, don't forget to restart these.
 - Time:
-  - Shown Time's address is 0349DF8. All time-based values are integers at 1 per frame (60 per second).
-  - Base Time's address is 0349DF4. Editing the value on stopwatches breaks stuff.
-  - Time Elapsed's value is the value at 0349DE8 subtracted by value at 0349DF0. Not sure why 2 addresses are needed.
+  - Shown Time is at 0349DF8. All time-based values are integers at 1 per frame (60 per second).
+  - Base Time is at 0349DF4. Editing the value on stopwatches breaks stuff.
+  - Time Elapsed is the value at 0349DE8 subtracted by value at 0349DF0. Not sure why 2 addresses are needed.
 - Score:
-  - Current Score's address is 1D48EFC. All score-based values are integers.
-  - 2nd Score's address is 1D48F34. It's used mostly in High-Scores, but also used on Struggle Opponent's score and Lexaeus' Power.
+  - Score 1 is at 1D48EFC. All score-based values are integers.
+  - Score 2 is at 1D48F34. It's used mostly in High-Scores, but also used on Struggle Opponent's score and Lexaeus' Power.
+  - Max Score is at 1D48EE8. Affects both scores and also marks the required kills for 1000 Heartless.
 - Gauges:
-  - Most gauges' address is 1D48FA4. All gauge-based values are floats. Max gauge is usually 100 but some minigames use 35 instead.
-  - 2nd gauge's address is 1D48FD8. It's used in as Luxord's Time but I don't know any other place that uses it.
+  - Gauge 1 is at 1D48FA4. All gauge-based values are floats. Max gauge is usually 100 but some minigames use 35 instead.
+  - Gauge 2 is at 1D48FD8. It's used as Luxord's Time but I don't know any other place that uses it.
 - Changing shown time directly works for mushroom V,VII,XI but not the rest of the minigames.
 - Grandstander & SB Freestyle uses combo counter instead of normal points.
 - Atlantica Minigames use a different set of addresses.

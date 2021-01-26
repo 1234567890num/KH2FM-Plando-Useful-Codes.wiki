@@ -349,7 +349,7 @@ Notes:
 
 Bitmasks work by toggling states based on what Bits inside a Byte are 1s and which are 0s. Add the digits (all in hexadecimal) to get desired items.
 
-## 2032F1F0 Bitmask
+## 032F1F0 Bitmask
 
 | F0 | Item           |
 |---:|----------------|
@@ -364,7 +364,7 @@ Bitmasks work by toggling states based on what Bits inside a Byte are 1s and whi
 
 Note: Giving Anti Form will allow you to transform to it at the cost of 9 Drive Gauges.
 
-## 2032F1F4 Bitmask
+## 032F1F4 Bitmask
 
 | F4 | Item          |
 |---:|---------------|
@@ -377,7 +377,7 @@ Note: Giving Anti Form will allow you to transform to it at the cost of 9 Drive 
 | 40 | NULL          |
 | 80 | NULL          |
 
-## 2032F1FA Bitmask
+## 032F1FA Bitmask
 
 | FA | Item       |
 |---:|------------|

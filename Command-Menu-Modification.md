@@ -130,24 +130,22 @@ Note: Technically it is possible to fix other menus into the main menu this way,
 
 # Force Cursor in a Slot
 
-All possible default Action ID are repeated here for easy reference.
+All possible default Action ID are repeated here for easy reference. Main Menu works differently, though.
 
 Note: If the value you entered isn't in the menu's slots, the code will do nothing.
 
 ## Main I
 
 ```
-patch=1,EE,11C5F5C4,extended,0000????
+patch=1,EE,01C5F5C0,extended,000000??
 ```
 
 | ID | Action |
 |----| ------ |
-| 0001 | Attack |
-| 0002 | Magic |
-| 0003 | Item |
-| 0004 | Drive |
-| 0005 | Revert |
-| 02C3 | Limit |
+| 00 | Attack |
+| 01 | Magic/Limit |
+| 02 | Item |
+| 03 | Drive/Revert |
 
 ## Magic
 
@@ -224,24 +222,15 @@ patch=1,EE,11C5F720,extended,0000????
 ## Main II
 
 ```
-patch=1,EE,11C5F87C,extended,0000????
+patch=1,EE,11C5F878,extended,0000????
 ```
 
 | ID | Action |
 |----| ------ |
-| 0001 | Attack |
-| 0048 | Summon |
-| 0049 | Party |
-| 0051 | Limit |
-| 013C | Dismiss |
-| 025D | Drive? |
-| 0211 | FPS Mode |
-| 021E | Sonic |
-| 0220 | Strike |
-| 0222 | Arcana |
-| 0224 | Ragnarok |
-| 0207 | Ohana! |
-| 01D4 | Never Land |
+| 00 | Attack |
+| 01 | Summon/Dismiss |
+| 02 | Party/Drive? |
+| 03 | Limit/FPS Mode/Sonic/Strike/Arcana/Ragnarok/Ohana!/Never Land |
 
 ## Summon
 

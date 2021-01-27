@@ -140,7 +140,7 @@ Note: If the value you entered isn't in the menu's slots, the code will do nothi
 patch=1,EE,01C5F5C0,extended,000000??
 ```
 
-| ID | Action |
+|Slot| Action |
 |----| ------ |
 | 00 | Attack |
 | 01 | Magic/Limit |
@@ -225,7 +225,7 @@ patch=1,EE,11C5F720,extended,0000????
 patch=1,EE,11C5F878,extended,0000????
 ```
 
-| ID | Action |
+|Slot| Action |
 |----| ------ |
 | 00 | Attack |
 | 01 | Summon/Dismiss |

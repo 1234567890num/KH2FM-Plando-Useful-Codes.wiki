@@ -20,7 +20,7 @@
 - World Codes
   - [Battle Level](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Battle-Level)
   - [Party Composition](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party-Composition)
-  - [GoA Doors Availability](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/GoA-Doors-Availability)
+  - [World Availability](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World-Availability)
   - [Forced Battles' UCM Addresses](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Forced-Battles'-UCM-Addresses)
   - [Minigames](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Minigames)
 - Miscellaneous

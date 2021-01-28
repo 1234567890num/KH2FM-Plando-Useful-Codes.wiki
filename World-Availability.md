@@ -41,4 +41,5 @@ AAAA is a bitmask.
 
 Notes:
 - Entering a menu without any available options crashes the game.
+- Unlisted value might not do anything...? Still pretty untested.
 - GoA mod edits this value at several places, so account for that when you use this code.

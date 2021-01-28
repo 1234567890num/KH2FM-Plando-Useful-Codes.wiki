@@ -1,3 +1,5 @@
+# GoA Doors
+
 X = 1 for removed doors and 3 for available doors.
 
 ```
@@ -17,3 +19,24 @@ patch=1,EE,01C5A474,extended,000009CX //TWTNW Door
 ```
 
 Note: Make sure to put these codes into "inside GoA" conditionals.
+
+# Olympus Cups
+
+```
+patch=1,EE,1032DECC,extended,0000AAAA
+```
+
+AAAA is a bitmask.
+
+| Value | Unlocked Cup         |
+|-------|----------------------|
+| 0002  | Pain & Panic         |
+| 0008  | Titan                |
+| 0010  | Goddess of Fate      |
+| 0020  | Pain & Panic Paradox |
+| 0080  | Titan Paradox        |
+| 0100  | Hades Paradox        |
+| 0200  | Cerberus             |
+| 0400  | Cerberus Paradox     |
+
+Note: Entering a menu without any available options crashes the game.

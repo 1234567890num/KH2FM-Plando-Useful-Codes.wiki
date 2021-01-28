@@ -39,4 +39,6 @@ AAAA is a bitmask.
 | 0200  | Cerberus             |
 | 0400  | Cerberus Paradox     |
 
-Note: Entering a menu without any available options crashes the game.
+Notes:
+- Entering a menu without any available options crashes the game.
+- GoA mod edits this value at several places, so account for that when you use this code.

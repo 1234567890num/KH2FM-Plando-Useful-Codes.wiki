@@ -10,15 +10,15 @@ patch=1,EE,01C5A6B4,extended,000009CX //Port Royal Door
 patch=1,EE,01C5A674,extended,000009CX //Hollow Bastion Door
 patch=1,EE,01C5A634,extended,000009CX //Twilight Town Door
 patch=1,EE,01C5A5F4,extended,000009CX //Pride Lands Door
-patch=1,EE,01C5A5B4,extended,000009CX //Olympus Colisseum Door
+patch=1,EE,01C5A5B4,extended,000009CX //Olympus Coliseum Door
 patch=1,EE,01C5A574,extended,000009CX //Agrabah Door
 patch=1,EE,01C5A534,extended,000009CX //Halloween Town Door
 patch=1,EE,01C5A4F4,extended,000009CX //Beast's Castle Door
 patch=1,EE,01C5A4B4,extended,000009CX //Land of Dragons Door
-patch=1,EE,01C5A474,extended,000009CX //TWTNW Door
+patch=1,EE,01C5A474,extended,000009CX //The World that Never Was Door
 ```
 
-Note: Make sure to put these codes into "inside GoA" conditionals.
+Note: Make sure to put these codes into "inside GoA" conditionals. Otherwise stuff might break in other places.
 
 # Olympus Cups
 

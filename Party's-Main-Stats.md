@@ -166,12 +166,13 @@ Stuff with asterisk (*) can't be edited using these addresses.
 | 032ED10 | Riku             |
 
 Notes:
+- Ability slots 70-74 are used by GoA for progressive growth abilities.
 - Sora has a default AP Boost of 50 at Critical and 2 at other difficulties. The rest all are 0 by default.
 - In normal play you can apply a max of 100 boosts of each stat to each character.
 - The game won't level you down even if you don't have the required EXP.
 - There's a maximum of 8 slots for each category. Exceeding it will cause the values to bleed over to the next addresses.
 - An equipped ability has a value of 0x8000 added to the ID (ex: Guard's value is 0x0052 while unequipped and 0x8052 while equipped).
-- Make sure to have a maximum of 80 visible abilities per person (which includes abilities from weapons but not armors or accessories). Depending on how it works, GoA might break this.
+- Make sure to have a maximum of 80 visible abilities per person (which includes abilities from weapons but not armors or accessories).
 - There might be more slots for AI Abilities, but 4 are the most one can have normally (that character being Donald).
 
 # AI Values

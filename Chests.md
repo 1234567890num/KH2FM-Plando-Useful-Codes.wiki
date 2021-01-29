@@ -1,5 +1,13 @@
 | Address | Value | Location | Vanilla Reward
-|:---:|:---:| --- | ---
+| :---: | :---: | --- | ---
+| 032DEE4 | 01 | Library | Torn Page
+| 032DEE4 | 02 | Courtyard | Mythril Shard
+| 032DEE4 | 04 | Courtyard | Star Recipe
+| 032DEE4 | 08 | Courtyard | AP Boost
+| 032DEE4 | 10 | Courtyard | Mythril Stone
+| 032DEE4 | 20 | Courtyard | Blazing Stone
+| 032DEE4 | 40 | Courtyard | Blazing Shard
+| 032DEE4 | 80 | Courtyard | Mythril Shard
 | 032DEFA | 20 | The Brink of Despair | Dark City Map
 | 032DEFA | 40 | Twilight's View | Cosmic Belt
 | 032DEFB | 10 | Fragment Crossing | Mythril Stone

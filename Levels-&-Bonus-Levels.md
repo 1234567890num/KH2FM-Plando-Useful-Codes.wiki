@@ -60,9 +60,11 @@ Note: EXP required is cumulative. If it is less than the EXP required for previo
 
 ## Addendum
 
-A Python script to edit everyone's EXP requirements (not just Sora's) is included in the repository. Feel free to use it.
+A Python script to edit everyone's EXP requirements (not just Sora's) can be found [here](https://gist.github.com/1234567890num/8994623bf72d09c9cbaad4a233ad0612). Feel free to use it.
 
 # Bonus Levels
+
+Begins at 1D10750 with 179 entries. Can be edited through GhosttheBoo's plandomizer tool, but here's the details. Note that we can leave some of those entries unused but we can't add any without causing offset issues.
 
 ## Structure
 

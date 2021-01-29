@@ -248,4 +248,6 @@ patch=1,EE,1032F8E2,extended,0000MMMM //Shown in final end screen
 
 //Ability to Pause
 patch=1,EE,00347E08,extended,0000000P //0=pause enabled, 1=paused, 2=pause disabled, 3=menu, 4=dying, 5=continue screen
+
+patch=1,EE,20330560,extended,XXXXXXXX //Synthesis EXP (Moogle Rank 9 requires 1980 SEXP)
 ```

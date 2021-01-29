@@ -11,7 +11,6 @@
 - Item Modification
   - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Modification)
   - [Inventory](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Inventory)
-  - [Chests (WIP)](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Chests)
 - Stats
   - [Levels & Bonus Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels-&-Bonus-Levels)
   - [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats)

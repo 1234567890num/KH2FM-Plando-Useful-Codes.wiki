@@ -1,5 +1,5 @@
 | Address | Value | Location | Vanilla Reward
-| --- | --- | --- | ---
+| --- |:---:| --- | ---
 | 032DEFA | 20 | The Brink of Despair | Dark City Map
 | 032DEFA | 40 | Twilight's View | Cosmic Belt
 | 032DEFB | 10 | Fragment Crossing | Mythril Stone

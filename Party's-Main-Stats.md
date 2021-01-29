@@ -230,7 +230,10 @@ patch=1,EE,01F31D38,extended,000000XX //Command Menu (00 = KH II, 01 = KH)
 patch=1,EE,0032DFC8,extended,000000XX //Difficulty (00 = Beginner, 01 = Standard, 02 = Proud, 03 = Critical)
 ```
 
-Note: Can't set Manual Field Camera and Command Menu Right Stick simultaneously.
+Notes:
+- Some of these only takes effect when you go into the Config menu.
+- Make sure to have a conditional to prevent this from playing in the end cutscene. Otherwise the postgame save file will be corrupted.
+- Can't set Manual Field Camera and Command Menu Right Stick simultaneously.
 
 # Others
 

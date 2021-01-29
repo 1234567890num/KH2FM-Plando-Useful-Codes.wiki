@@ -247,5 +247,5 @@ patch=1,EE,1032F8E0,extended,0000MMMM //Mickey points
 patch=1,EE,1032F8E2,extended,0000MMMM //Shown in final end screen
 
 //Ability to Pause
-patch=1,EE,00347E08,extended,000000PP //00 = able to pause, 01 = paused a cutscene, 02 = unable to pause, 04 = dying, 05 = continue screen
+patch=1,EE,00347E08,extended,0000000P //0=pause enabled, 1=paused, 2=pause disabled, 3=menu, 4=dying, 5=continue screen
 ```

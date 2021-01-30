@@ -323,22 +323,6 @@ patch=1,EE,0032F1EC,extended,000000XX //NULL
 patch=1,EE,0032F1ED,extended,000000XX //NULL
 patch=1,EE,0032F1EE,extended,000000XX //NULL
 patch=1,EE,0032F1EF,extended,000000XX //NULL
-patch=1,EE,0032F1F0,extended,000000XX //Ukulele/Baseball Charm/Non-limit Forms (Bitmask)
-patch=1,EE,0032F1F1,extended,000000XX //NULL
-patch=1,EE,0032F1F2,extended,000000XX //NULL
-patch=1,EE,0032F1F3,extended,000000XX //NULL
-patch=1,EE,0032F1F4,extended,000000XX //Lamp/Feather Charm (Bitmask)
-patch=1,EE,0032F1F5,extended,000000XX //NULL
-patch=1,EE,0032F1F6,extended,000000XX //NULL
-patch=1,EE,0032F1F7,extended,000000XX //NULL
-patch=1,EE,0032F1F8,extended,000000XX //NULL
-patch=1,EE,0032F1F9,extended,000000XX //NULL
-patch=1,EE,0032F1FA,extended,000000XX //Limit Form (Bitmask)
-patch=1,EE,0032F1FB,extended,000000XX //NULL
-patch=1,EE,0032F1FC,extended,000000XX //NULL
-patch=1,EE,0032F1FD,extended,000000XX //NULL
-patch=1,EE,0032F1FE,extended,000000XX //NULL
-patch=1,EE,0032F1FF,extended,000000XX //NULL
 ```
 
 Note: NULLs may or may not be used by the game in some way.
@@ -347,32 +331,87 @@ Note: NULLs may or may not be used by the game in some way.
 
 Bitmasks work by toggling states based on what Bits inside a Byte are 1s and which are 0s. Add the digits (all in hexadecimal) to get desired items.
 
-| Address | Value | Item           |
-|:-------:|------:|----------------|
-| 032F1F0 |     1 | Ukulele Charm  |
-| 032F1F0 |     2 | Valor Form     |
-| 032F1F0 |     4 | Wisdom Form    |
-| 032F1F0 |     8 | Baseball Charm |
-| 032F1F0 |    10 | Final Form     |
-| 032F1F0 |    20 | Anti Form      |
-| 032F1F0 |    40 | Master Form    |
-| 032F1F4 |    10 | Lamp Charm     |
-| 032F1F4 |    20 | Feather Charm  |
-| 032F1F4 |    40 | Report 1       |
-| 032F1F4 |    80 | Report 2       |
-| 032F1F5 |     1 | Report 3       |
-| 032F1F5 |     2 | Report 4       |
-| 032F1F5 |     4 | Report 5       |
-| 032F1F5 |     8 | Report 6       |
-| 032F1F5 |    10 | Report 7       |
-| 032F1F5 |    20 | Report 8       |
-| 032F1F5 |    40 | Report 9       |
-| 032F1F5 |    80 | Report 10      |
-| 032F1F6 |     1 | Report 11      |
-| 032F1F6 |     2 | Report 12      |
-| 032F1F6 |     4 | Report 13      |
-| 032F1FA |     8 | Limit Form     |
+| Address | Value | Item                        |
+|:-------:|------:|-----------------------------|
+| 032F1F0 |     1 | Ukulele Charm               |
+| 032F1F0 |     2 | Valor Form                  |
+| 032F1F0 |     4 | Wisdom Form                 |
+| 032F1F0 |     8 | Baseball Charm              |
+| 032F1F0 |    10 | Final Form                  |
+| 032F1F0 |    20 | Anti Form                   |
+| 032F1F0 |    40 | Master Form                 |
+| 032F1F0 |    80 | Navigational Map            |
+| 032F1F1 |     1 | Castle Map                  |
+| 032F1F1 |     2 | Basement Map                |
+| 032F1F1 |     4 | Castle Walls Map            |
+| 032F1F1 |    20 | The Interceptor Map         |
+| 032F1F1 |    40 | Encampment Area Map         |
+| 032F1F1 |    80 | Village Area Map            |
+| 032F1F2 |     1 | Cornerstone Hill Map        |
+| 032F1F2 |     2 | Windows of Time Map 2       |
+| 032F1F2 |     4 | Lilliput Map                |
+| 032F1F2 |     8 | Building Site Map           |
+| 032F1F2 |    10 | Mickey's House Map          |
+| 032F1F2 |    20 | Disney Castle Map           |
+| 032F1F2 |    40 | Agrabah Map                 |
+| 032F1F2 |    80 | Cave of Wonders Map         |
+| 032F1F3 |     1 | Ruins Map                   |
+| 032F1F3 |     2 | Undersea Kingdom Map        |
+| 032F1F3 |     4 | Starry Hill Map             |
+| 032F1F3 |     8 | 100 Acre Wood Map           |
+| 032F1F3 |    10 | Rabbit's Howse Map          |
+| 032F1F3 |    20 | Piglet's Howse Map          |
+| 032F1F3 |    40 | Kanga's Howse Map           |
+| 032F1F4 |    80 | Spooky Cave Map             |
+| 032F1F4 |     1 | Palace Map                  |
+| 032F1F4 |     2 | Coliseum Map                |
+| 032F1F4 |     4 | Underworld Map              |
+| 032F1F4 |     8 | Caverns Map                 |
+| 032F1F4 |    10 | Lamp Charm                  |
+| 032F1F4 |    20 | Feather Charm               |
+| 032F1F4 |    40 | Report 1                    |
+| 032F1F4 |    80 | Report 2                    |
+| 032F1F5 |     1 | Report 3                    |
+| 032F1F5 |     2 | Report 4                    |
+| 032F1F5 |     4 | Report 5                    |
+| 032F1F5 |     8 | Report 6                    |
+| 032F1F5 |    10 | Report 7                    |
+| 032F1F5 |    20 | Report 8                    |
+| 032F1F5 |    40 | Report 9                    |
+| 032F1F5 |    80 | Report 10                   |
+| 032F1F6 |     1 | Report 11                   |
+| 032F1F6 |     2 | Report 12                   |
+| 032F1F6 |     4 | Report 13                   |
+| 032F1F7 |     4 | Halloween Town Map          |
+| 032F1F7 |     8 | Naval Map                   |
+| 032F1F7 |    10 | Pride Rock Map              |
+| 032F1F7 |    20 | Marketplace Map             |
+| 032F1F7 |    40 | Pit Cell Area Map           |
+| 032F1F7 |    80 | Twilight Town Map           |
+| 032F1F8 |     1 | Dark City Map               |
+| 032F1F8 |     2 | The Black Pearl Map         |
+| 032F1F8 |     4 | Isla de Muerta Map          |
+| 032F1F8 |     8 | Ship Graveyard Map          |
+| 032F1F8 |    10 | Christmas Town Map          |
+| 032F1F8 |    20 | Curly Hill Map              |
+| 032F1F8 |    40 | Oasis Map                   |
+| 032F1F8 |    80 | Savannah Map                |
+| 032F1F9 |     1 | Castle Perimeter Map        |
+| 032F1F9 |     2 | The Great Maw Map           |
+| 032F1F9 |     4 | I/O Tower Map               |
+| 032F1F9 |     8 | Central Computer Core Map   |
+| 032F1F9 |    10 | Solar Sailer Simulation Map |
+| 032F1F9 |    20 | Windows of Time Map         |
+| 032F1F9 |    40 | Sunset Hill Map             |
+| 032F1F9 |    80 | Mansion Map                 |
+| 032F1FA |     1 | Tower Map                   |
+| 032F1FA |     2 | DH Map                      |
+| 032F1FA |     4 | Castle that Never Was Map   |
+| 032F1FA |     8 | Limit Form                  |
+| 032F1FA |    10 | Dark Remembrance Map        |
+| 032F1FA |    20 | Depths of Remembrance Map   |
+| 032F1FA |    80 | Garden of Assemblage Map    |
 
 Notes:
 - Giving Anti Form will allow you to transform to it at the cost of 9 Drive Gauges and both party members.
-- Values and addresses not listed are most likey used for maps. Which maps? It's not tested yet.
+- Values and addresses not listed are untested. Just like NULLs above, it may or may not be used by the game.

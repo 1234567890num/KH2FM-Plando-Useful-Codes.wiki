@@ -341,51 +341,38 @@ patch=1,EE,0032F1FE,extended,000000XX //NULL
 patch=1,EE,0032F1FF,extended,000000XX //NULL
 ```
 
-Notes:
-- NULLs may or may not be used by the game in some way.
-- Addresses given are ready to be plugged into codes. Use 8-bit (1-byte) Write Commands (preferably inside conditionals) to alter.
+Note: NULLs may or may not be used by the game in some way.
 
 # Bitmasks
 
 Bitmasks work by toggling states based on what Bits inside a Byte are 1s and which are 0s. Add the digits (all in hexadecimal) to get desired items.
 
-## 032F1F0 Bitmask
+| Address | Value | Item           |
+|:-------:|------:|----------------|
+| 032F1F0 |     1 | Ukulele Charm  |
+| 032F1F0 |     2 | Valor Form     |
+| 032F1F0 |     4 | Wisdom Form    |
+| 032F1F0 |     8 | Baseball Charm |
+| 032F1F0 |    10 | Final Form     |
+| 032F1F0 |    20 | Anti Form      |
+| 032F1F0 |    40 | Master Form    |
+| 032F1F4 |    10 | Lamp Charm     |
+| 032F1F4 |    20 | Feather Charm  |
+| 032F1F4 |    40 | Report 1       |
+| 032F1F4 |    80 | Report 2       |
+| 032F1F5 |     1 | Report 3       |
+| 032F1F5 |     2 | Report 4       |
+| 032F1F5 |     4 | Report 5       |
+| 032F1F5 |     8 | Report 6       |
+| 032F1F5 |    10 | Report 7       |
+| 032F1F5 |    20 | Report 8       |
+| 032F1F5 |    40 | Report 9       |
+| 032F1F5 |    80 | Report 10      |
+| 032F1F6 |     1 | Report 11      |
+| 032F1F6 |     2 | Report 12      |
+| 032F1F6 |     4 | Report 13      |
+| 032F1FA |     8 | Limit Form     |
 
-| F0 | Item           |
-|---:|----------------|
-|  1 | Ukulele Charm  |
-|  2 | Valor Form     |
-|  4 | Wisdom Form    |
-|  8 | Baseball Charm |
-| 10 | Final Form     |
-| 20 | Anti Form      |
-| 40 | Master Form    |
-| 80 | NULL           |
-
-Note: Giving Anti Form will allow you to transform to it at the cost of 9 Drive Gauges.
-
-## 032F1F4 Bitmask
-
-| F4 | Item          |
-|---:|---------------|
-|  1 | NULL          |
-|  2 | NULL          |
-|  4 | NULL          |
-|  8 | NULL          |
-| 10 | Lamp Charm    |
-| 20 | Feather Charm |
-| 40 | NULL          |
-| 80 | NULL          |
-
-## 032F1FA Bitmask
-
-| FA | Item       |
-|---:|------------|
-|  1 | NULL       |
-|  2 | NULL       |
-|  4 | NULL       |
-|  8 | Limit Form |
-| 10 | NULL       |
-| 20 | NULL       |
-| 40 | NULL       |
-| 80 | NULL       |
+Notes:
+- Giving Anti Form will allow you to transform to it at the cost of 9 Drive Gauges and both party members.
+- Values and addresses not listed are most likey used for maps. Which maps? It's not tested yet.

@@ -1,5 +1,7 @@
 Address 1 refers to the location of the content's ID while Address 2 and the Value refer to the bitmask flag of whether the chest has been opened.
 
+The table below is sorted by Address 1. A table sorted by Address 2 can be found [here](https://gist.github.com/1234567890num/c191d80f9f52a94fb7e5f3ce83b33dbc).
+
 | Address 1 | Address 2 | Value | Location                                 | Vanilla Reward            |
 |:---------:|:---------:|------:|------------------------------------------|---------------------------|
 |  1CDF72A  |  032DEDC  |     2 | Bamboo Grove                             | Dark Shard                |

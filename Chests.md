@@ -1,4 +1,4 @@
-Address 1 revers to the location of the content's ID while Address 2 and the Value refer to the bitmask flag of whether the chest has been opened.
+Address 1 refers to the location of the content's ID while Address 2 and the Value refer to the bitmask flag of whether the chest has been opened.
 
 | Address 1 | Address 2 | Value | Location                                 | Vanilla Reward            |
 |:---------:|:---------:|------:|------------------------------------------|---------------------------|

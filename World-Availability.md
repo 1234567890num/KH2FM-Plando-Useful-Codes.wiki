@@ -29,15 +29,15 @@ patch=1,EE,1032DECC,extended,0000AAAA
 AAAA is a bitmask.
 
 | Value | Unlocked Cup         |
-|-------|----------------------|
-| 0002  | Pain & Panic         |
-| 0008  | Titan                |
-| 0010  | Goddess of Fate      |
-| 0020  | Pain & Panic Paradox |
-| 0080  | Titan Paradox        |
-| 0100  | Hades Paradox        |
-| 0200  | Cerberus             |
-| 0400  | Cerberus Paradox     |
+|------:|----------------------|
+|    2  | Pain & Panic         |
+|    8  | Titan                |
+|   10  | Goddess of Fate      |
+|   20  | Pain & Panic Paradox |
+|   80  | Titan Paradox        |
+|  100  | Hades Paradox        |
+|  200  | Cerberus             |
+|  400  | Cerberus Paradox     |
 
 Notes:
 - Entering a menu without any available options crashes the game.

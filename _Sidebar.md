@@ -18,6 +18,7 @@
   - [MP Costs](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/MP-Costs)
   - [Drive Forms & Summons](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Drive-Forms-&-Summons)
   - [Unit Stat Slots](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Unit-Stat-Slots)
+  - [Other Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Other-Stats)
 - World Codes
   - [Battle Level](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Battle-Level)
   - [Party Composition](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party-Composition)

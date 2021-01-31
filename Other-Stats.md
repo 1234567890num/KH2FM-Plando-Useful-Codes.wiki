@@ -21,11 +21,11 @@ patch=1,EE,11D16F64,extended,0000XXXX //Item Boost
 
 # Settings
 
-It is a bitmask following the table below.
+```
+patch=1,EE,1032FCD4,extended,0000XXXX
+```
 
-```
-patch=1,EE,1032FCD4,extended,00000XXX
-```
+XXXX is a bitmask.
 
 | Category          | Value | Configuration  |
 |-------------------|------:|----------------|

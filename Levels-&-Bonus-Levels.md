@@ -174,7 +174,7 @@ Notes:
 - This is NOT the same as Event ID.
 - Values not listed above are all untested.
 
-# Change an Event's Fight ID
+## Change an Event's Fight ID
 
 ```
 patch=1,EE,E004RRWW,extended,0032BAE0 //Check for Room and World ID

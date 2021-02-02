@@ -55,7 +55,7 @@ patch=1,EE,2032DF74,extended,XXXXXXXX //Current Playtime in frames (60 frames pe
 patch=1,EE,20330560,extended,XXXXXXXX //Synthesis EXP (Moogle Rank 9 requires 1980 SEXP)
 
 //# of Times Saved by Mickey
-patch=1,EE,1032F8E0,extended,0000MMMM //Mickey points
+patch=1,EE,1032F8E0,extended,0000MMMM //Mickey points (determine chances of Mickey appearing)
 patch=1,EE,1032F8E2,extended,0000MMMM //Shown in final end screen
 
 //Ability to Pause (0=pause enabled, 1=paused, 2=pause disabled, 3=menu, 4=dying, 5=continue screen)

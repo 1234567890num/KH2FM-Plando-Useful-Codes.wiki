@@ -367,7 +367,7 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | 0165 | Storm Rider (Boss)                                                                | B_MU120                     |
 | 0166 | Illuminator (Boss)                                                                | B_CA000                     |
 | 0167 | Pete (Timeless River) (Boss)                                                      | N_EX760_BTL                 |
-| 0168 | Sora on Carpet                                                                    | N_AL010_BTL                 |
+| 0168 | Sora's Carpet                                                                     | N_AL010_BTL                 |
 | 0169 | Auron (K.O.)                                                                      | P_HE000_BTL                 |
 | 016A | Hercules (Ally)                                                                   | N_HE010_BTL                 |
 | 016B | Pegasus (Hydra Fight)                                                             | N_HE040_BTL                 |

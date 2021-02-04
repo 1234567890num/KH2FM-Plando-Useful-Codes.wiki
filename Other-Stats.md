@@ -45,6 +45,46 @@ Notes:
 - Configurations not listed have the value 0.
 - It's impossible to have Manual Field Camera and Command Menu Right Stick simultaneously.
 
+# Running Speed
+
+Values are in float. Default values are notated in parentheses.
+
+```
+patch=1,EE,21CE2FE4,extended,XXXXXXXX //Sora, Roxas, DW Roxas (8)
+patch=1,EE,21CE3018,extended,XXXXXXXX //Valor Form (12)
+patch=1,EE,21CE304C,extended,XXXXXXXX //Wisdom Form (12)
+patch=1,EE,21CE3080,extended,XXXXXXXX //Master Form (10)
+patch=1,EE,21CE30B4,extended,XXXXXXXX //Final Form (16)
+patch=1,EE,21CE30E8,extended,XXXXXXXX //Anti Form (16)
+patch=1,EE,21CE311C,extended,XXXXXXXX //Lion Sora (18)
+patch=1,EE,21CE3150,extended,XXXXXXXX //Mermaid Sora (7)
+patch=1,EE,21CE3184,extended,XXXXXXXX //Donald (8)
+patch=1,EE,21CE31B8,extended,XXXXXXXX //Bird Donald(18)
+patch=1,EE,21CE31EC,extended,XXXXXXXX //Goofy (8)
+patch=1,EE,21CE3220,extended,XXXXXXXX //Tortoise Goofy (18)
+patch=1,EE,21CE3254,extended,XXXXXXXX //Aladdin (8)
+patch=1,EE,21CE3288,extended,XXXXXXXX //Auron (8)
+patch=1,EE,21CE32BC,extended,XXXXXXXX //Mulan (8)
+patch=1,EE,21CE32F0,extended,XXXXXXXX //Ping (8)
+patch=1,EE,21CE3324,extended,XXXXXXXX //Tron (8)
+patch=1,EE,21CE3358,extended,XXXXXXXX //Mickey (8)
+patch=1,EE,21CE338C,extended,XXXXXXXX //Beast (8)
+patch=1,EE,21CE33C0,extended,XXXXXXXX //Jack Skellington (8)
+patch=1,EE,21CE33F4,extended,XXXXXXXX //Simba (18)
+patch=1,EE,21CE3428,extended,XXXXXXXX //Jack Sparrow (8)
+patch=1,EE,21CE345C,extended,XXXXXXXX //Riku (8)
+patch=1,EE,21CE3490,extended,XXXXXXXX //Sora on Carpet (20)
+patch=1,EE,21CE34C4,extended,XXXXXXXX //??? (50)
+patch=1,EE,21CE34F8,extended,XXXXXXXX //Dice (8)
+patch=1,EE,21CE352C,extended,XXXXXXXX //Card (8)
+patch=1,EE,21CE3560,extended,XXXXXXXX //??? (40)
+patch=1,EE,21CE3594,extended,XXXXXXXX //World Map (30)
+patch=1,EE,21CE35C8,extended,XXXXXXXX //??? (45)
+patch=1,EE,21CE35FC,extended,XXXXXXXX //??? (12)
+patch=1,EE,21CE3630,extended,XXXXXXXX //??? (20)
+patch=1,EE,21CE3664,extended,XXXXXXXX //Limit Form (8)
+```
+
 # Misc
 
 ```

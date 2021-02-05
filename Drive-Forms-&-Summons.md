@@ -253,16 +253,16 @@ Notes:
 |   34   | Short | Ability 23   |
 |   36   | Short | Ability 24   |
 
-| Address  | Form        |
-|----------|-------------|
-| 2032EE24 | Valor Form  |
-| 2032EE5C | Wisdom Form |
-| 2032EE94 | Limit Form  |
-| 2032EECC | Master Form |
-| 2032EF04 | Final Form  |
-| 2032EF3C | Anti Form   |
-| 2032EF74 | Lion Sora   |
-| 2032F01C | DW Roxas    |
+| Address | Form        |
+|---------|-------------|
+| 032EE24 | Valor Form  |
+| 032EE5C | Wisdom Form |
+| 032EE94 | Limit Form  |
+| 032EECC | Master Form |
+| 032EF04 | Final Form  |
+| 032EF3C | Anti Form   |
+| 032EF74 | Lion Sora   |
+| 032F01C | DW Roxas    |
 
 # Summon Stats
 

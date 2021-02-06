@@ -94,7 +94,7 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | 0056 | Sora (Wisdom Form)                                                                | P_EX100_MAGF                |
 | 0057 | Sora (Master Form)                                                                | P_EX100_TRIF                |
 | 0058 | Sora (Final Form)                                                                 | P_EX100_ULTF                |
-| 0059 | Sora (Anti-Form)                                                                  | P_EX100_HTLF                |
+| 0059 | Sora (Anti Form)                                                                  | P_EX100_HTLF                |
 | 005A | Roxas                                                                             | P_EX110                     |
 | 005B | Mickey (with Coat)                                                                | P_EX200                     |
 | 005C | Donald                                                                            | P_EX020                     |
@@ -358,6 +358,8 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | 015C | Jafar (Genie) (Boss)                                                              | B_AL020                     |
 | 015D | Hades (1st Visit - Hades' Chamber) (Boss)                                         | B_HE030_PART                |
 | 015E | Hades (2nd Visit & Hades Paradox Cup Battle) (Boss)                               | B_HE030                     |
+| \t   | 00 - 2nd Visit                                                                    |                             |
+| \t   | 01 - Hades Paradox Cup                                                            |                             |
 | 015F | Cerberus (Boss)                                                                   | B_HE020                     |
 | 0160 | Hydra (Boss)                                                                      | B_HE100                     |
 | 0161 | Thresholder (Boss)                                                                | B_BB100                     |
@@ -370,6 +372,9 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | 0168 | Sora's Carpet                                                                     | N_AL010_BTL                 |
 | 0169 | Auron (K.O.)                                                                      | P_HE000_BTL                 |
 | 016A | Hercules (Ally)                                                                   | N_HE010_BTL                 |
+| \t   | 00 - VS OC Pete (normal)                                                          |                             |
+| \t   | 01 - VS Hades (with Aura Sphere)                                                  |                             |
+| \t   | 63 - VS Heartless (no Aura Guard)                                                 |                             |
 | 016B | Pegasus (Hydra Fight)                                                             | N_HE040_BTL                 |
 | 016C | Phil (Hydra Fight)                                                                | N_HE020_BTL                 |
 | 016D | Megara (Hydra Fight)                                                              | N_HE030_BTL                 |
@@ -378,7 +383,7 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | 0170 | Gargoyle Warrior (Enemy)                                                          | M_BB010_AX                  |
 | 0171 | Boulder (Object)                                                                  | F_HE020_A1                  |
 | 0172 | Rock? (Object)                                                                    | F_HE020_B1                  |
-| 0173 | Buolder (Object)                                                                  | F_HE020_A2                  |
+| 0173 | Boulder (Object)                                                                  | F_HE020_A2                  |
 | 0174 | Rock? (Object)                                                                    | F_HE020_B2                  |
 | 0175 | Freeze                                                                            |                             |
 | 0176 | Freeze                                                                            |                             |
@@ -1666,7 +1671,6 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | 0676 | Fujin (T-Stance) (Dummy)                                                          | N_EX590                     |
 | 0677 | Nothing                                                                           | F_NM150                     |
 | 0678 | Seifer (Boss)                                                                     | N_EX570_BTL                 |
-| \t   | 00 - Normal but Unused?                                                           |                             |
 | \t   | 01 - Tutorial                                                                     |                             |
 | \t   | 02 - Day 1                                                                        |                             |
 | \t   | 03 - Day 4                                                                        |                             |
@@ -2088,7 +2092,7 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | 0816 | Skateboard Minigame Checkpoint (Object)                                           | F_TT070                     |
 | 0817 | Present (Object) (Dummy)                                                          | F_NM721_ISHIDA              |
 | 0818 | Present (Object) (Dummy)                                                          | F_NM741_ISHIDA              |
-| 0819 | Riku (Only Guest)                                                                 | P_EH000                     |
+| 0819 | Riku                                                                              | P_EH000                     |
 | 081A | Skateboard (Blue) (Object)                                                        | F_TT010_SORA                |
 | 081B | Carpet (NPC) (Dummy)                                                              | N_AL010_RTN                 |
 | 081C | Graveyard (Enemy)                                                                 | M_EX790                     |
@@ -2158,6 +2162,8 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | 085A | Bees (Twilight Town) (Enemy)                                                      | F_PO090_TT                  |
 | 085B | Bees (Bumble Buster) (Enemy)                                                      | F_PO090_ETC                 |
 | 085C | Armor Xemnas (Boss)                                                               | B_EX260                     |
+| \t   | 00 - Armor Xemnas II                                                              |                             |
+| \t   | 01 - Armor Xemnas I                                                               |                             |
 | 085D | Jack Skellington (Christmas Town Outfit) (NPC) (Dummy)                            | P_NM000_SANTA_RTN           |
 | 085E | Treasure Chest (Little) (Christmas Town) (Object)                                 | F_EX030_NM_XMAS             |
 | 085F | Treasure Chest (Big) (Christmas Town) (Object)                                    | F_EX040_NM_XMAS             |
@@ -2319,9 +2325,23 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | \t   | 00 - Olympus Coliseum                                                             |                             |
 | \t   | 01 - Normal                                                                       |                             |
 | 08F8 | Leon (Boss)                                                                       | N_HB530_BTL2                |
+| \t   | 01 - Pain & Panic Cup Round 10                                                    |                             |
+| \t   | 02 - Pain & Panic Paradox Cup Round 10                                            |                             |
+| \t   | 03 - Hadex Paradox Cup Round 40                                                   |                             |
+| \t   | 04 - Hades Paradox Cup Round 49                                                   |                             |
 | 08F9 | Cloud (Boss)                                                                      | N_HB550_BTL2                |
+| \t   | 01 - Hades Paradox Cup Round 25                                                   |                             |
+| \t   | 02 - Hades Paradox Cup Round 40                                                   |                             |
+| \t   | 03 - Hades Paradox Cup Round 49                                                   |                             |
 | 08FA | Tifa (Boss)                                                                       | N_HB570_BTL2                |
+| \t   | 01 - Hades Paradox Cup Round 10                                                   |                             |
+| \t   | 02 - Hades Paradox Cup Round 25                                                   |                             |
+| \t   | 03 - Hades Paradox Cup Round 49                                                   |                             |
 | 08FB | Yuffie (Boss)                                                                     | N_HB580_BTL2                |
+| \t   | 01 - Pain & Panic Cup Round 10                                                    |                             |
+| \t   | 02 - Pain & Panic Paradox Cup Round 10                                            |                             |
+| \t   | 03 - Hadex Paradox Cup Round 10                                                   |                             |
+| \t   | 04 - Hades Paradox Cup Round 49                                                   |                             |
 | 08FC | MCP (Dummy) (Freeze)                                                              | N_TR580_GM                  |
 | 08FD | Jack Sparrow (NPC) (Dummy)                                                        | P_CA000_KAJI_RTN            |
 | 08FE | Will Turner (NPC) (Dummy)                                                         | N_CA020_KAJI_RTN            |
@@ -2436,7 +2456,7 @@ Some UCM has several sub-objects. These are denoted with "\t".
 | 0957 | Sora (Wisdom Form) (Christmas Town)                                               | P_EX100_XM_MAGF             |
 | 0958 | Sora (Master Form) (Christmas Town)                                               | P_EX100_XM_TRIF             |
 | 0959 | Sora (Final Form) (Christmas Town)                                                | P_EX100_XM_ULTF             |
-| 095A | Sora (Anti-Form) (Christmas Town)                                                 | P_EX100_XM_HTLF             |
+| 095A | Sora (Anti Form) (Christmas Town)                                                 | P_EX100_XM_HTLF             |
 | 095B | Donald (Christmas Town)                                                           | P_EX020_XM                  |
 | 095C | Goofy (Christmas Town)                                                            | P_EX030_XM                  |
 | 095D | Sora (Limit Form)                                                                 | P_EX100_KH1F                |

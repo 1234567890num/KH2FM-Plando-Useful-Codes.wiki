@@ -1,28 +1,28 @@
 # Party Modifier
 
 ```
-patch=1,EE,2032F068,extended,DDCCBBAA //World of Darkness
-patch=1,EE,2032F06C,extended,DDCCBBAA //Twilight Town
-patch=1,EE,2032F070,extended,DDCCBBAA //Destiny Islands
-patch=1,EE,2032F074,extended,DDCCBBAA //Hollow Bastion/Radiant Garden
-patch=1,EE,2032F078,extended,DDCCBBAA //Beast's Castle
-patch=1,EE,2032F07C,extended,DDCCBBAA //Olympus Coliseum
-patch=1,EE,2032F080,extended,DDCCBBAA //Agrabah
-patch=1,EE,2032F084,extended,DDCCBBAA //The Land of Dragons
-patch=1,EE,2032F088,extended,DDCCBBAA //100 Acre Wood
-patch=1,EE,2032F08C,extended,DDCCBBAA //Pride Lands
-patch=1,EE,2032F090,extended,DDCCBBAA //Atlantica
-patch=1,EE,2032F094,extended,DDCCBBAA //Disney Castle
-patch=1,EE,2032F098,extended,DDCCBBAA //Timeless River
-patch=1,EE,2032F09C,extended,DDCCBBAA //Halloween Town
-patch=1,EE,2032F0A0,extended,DDCCBBAA //World Map (With Gummi Ship, not GoA)
-patch=1,EE,2032F0A4,extended,DDCCBBAA //Port Royal
-patch=1,EE,2032F0A8,extended,DDCCBBAA //Space Paranoids
-patch=1,EE,2032F0AC,extended,DDCCBBAA //The World That Never Was
+patch=1,EE,2032F068,extended,ZZYYXXWW //World of Darkness
+patch=1,EE,2032F06C,extended,ZZYYXXWW //Twilight Town
+patch=1,EE,2032F070,extended,ZZYYXXWW //Destiny Islands
+patch=1,EE,2032F074,extended,ZZYYXXWW //Hollow Bastion
+patch=1,EE,2032F078,extended,ZZYYXXWW //Beast's Castle
+patch=1,EE,2032F07C,extended,ZZYYXXWW //Olympus Coliseum
+patch=1,EE,2032F080,extended,ZZYYXXWW //Agrabah
+patch=1,EE,2032F084,extended,ZZYYXXWW //The Land of Dragons
+patch=1,EE,2032F088,extended,ZZYYXXWW //100 Acre Wood
+patch=1,EE,2032F08C,extended,ZZYYXXWW //Pride Lands
+patch=1,EE,2032F090,extended,ZZYYXXWW //Atlantica
+patch=1,EE,2032F094,extended,ZZYYXXWW //Disney Castle
+patch=1,EE,2032F098,extended,ZZYYXXWW //Timeless River
+patch=1,EE,2032F09C,extended,ZZYYXXWW //Halloween Town
+patch=1,EE,2032F0A0,extended,ZZYYXXWW //World Map
+patch=1,EE,2032F0A4,extended,ZZYYXXWW //Port Royal
+patch=1,EE,2032F0A8,extended,ZZYYXXWW //Space Paranoids
+patch=1,EE,2032F0AC,extended,ZZYYXXWW //The World That Never Was
 
 //Universal Modifier
 patch=1,EE,4032F068,extended,00120001
-patch=1,EE,DDCCBBAA,extended,00000000
+patch=1,EE,ZZYYXXWW,extended,00000000
 ```
 
 | Code | Party Member |

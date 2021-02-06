@@ -45,6 +45,32 @@ Notes:
 - Configurations not listed have the value 0.
 - It's impossible to have Manual Field Camera and Command Menu Right Stick simultaneously.
 
+# Playtime
+
+Values are in frames (60 frames per second).
+
+```
+patch=1,EE,2032DF74,extended,XXXXXXXX //Universal
+patch=1,EE,2032DF80,extended,XXXXXXXX //World of Darkness
+patch=1,EE,2032DF84,extended,XXXXXXXX //Twilight Town
+patch=1,EE,2032DF88,extended,XXXXXXXX //Destiny Islands
+patch=1,EE,2032DF8C,extended,XXXXXXXX //Hollow Bastion
+patch=1,EE,2032DF90,extended,XXXXXXXX //Beast's Castle
+patch=1,EE,2032DF94,extended,XXXXXXXX //Olympus Coliseum
+patch=1,EE,2032DF98,extended,XXXXXXXX //Agrabah
+patch=1,EE,2032DF9C,extended,XXXXXXXX //Land of Dragons
+patch=1,EE,2032DFA0,extended,XXXXXXXX //100 Acre Wood
+patch=1,EE,2032DFA4,extended,XXXXXXXX //Pride Lands
+patch=1,EE,2032DFA8,extended,XXXXXXXX //Atlantica
+patch=1,EE,2032DFAC,extended,XXXXXXXX //Disney Castle
+patch=1,EE,2032DFB0,extended,XXXXXXXX //Timeless River
+patch=1,EE,2032DFB4,extended,XXXXXXXX //Halloween Town
+patch=1,EE,2032DFB8,extended,XXXXXXXX //World Map
+patch=1,EE,2032DFBC,extended,XXXXXXXX //Port Royal
+patch=1,EE,2032DFC0,extended,XXXXXXXX //Space Paranoids
+patch=1,EE,2032DFC4,extended,XXXXXXXX //The World that Never Was
+```
+
 # Running Speed
 
 Values are in float. Default values are notated in parentheses.
@@ -91,7 +117,6 @@ patch=1,EE,21CE3664,extended,XXXXXXXX //Limit Form (8)
 patch=1,EE,0032DFC8,extended,000000XX //Difficulty (0=Beginner, 1=Standard, 2=Proud, 3=Critical)
 patch=1,EE,2032DF70,extended,XXXXXXXX //Current Munny
 patch=1,EE,2032F210,extended,XXXXXXXX //Current EXP (for everyone)
-patch=1,EE,2032DF74,extended,XXXXXXXX //Current Playtime in frames (60 frames per second)
 patch=1,EE,20330560,extended,XXXXXXXX //Synthesis EXP (Moogle Rank 9 requires 1980 SEXP)
 
 //# of Times Saved by Mickey

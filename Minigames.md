@@ -1,48 +1,57 @@
 # Mushrooms XIII
 ```
 // Mushroom I
-patch=1,EE,E0010312,extended,0032BAE0
+patch=1,EE,E0020312,extended,0032BAE0
+patch=1,EE,E0010003,extended,0032BAE6
 patch=1,EE,21D48EFC,extended,00000063
 // Mushroom II
-patch=1,EE,E001070E,extended,0032BAE0
+patch=1,EE,E002070E,extended,0032BAE0
+patch=1,EE,E0010001,extended,0032BAE6
 patch=1,EE,21D48EFC,extended,00000063
 // Mushroom III
-patch=1,EE,E0010D05,extended,0032BAE0
+patch=1,EE,E0020D05,extended,0032BAE0
+patch=1,EE,E001000A,extended,0032BAE6
 patch=1,EE,21D48EFC,extended,000001F4
 // Mushroom IV
-patch=1,EE,E0010908,extended,0032BAE0
+patch=1,EE,E0020908,extended,0032BAE0
+patch=1,EE,E0010001,extended,0032BAE6
 patch=1,EE,21D48EFC,extended,00000063
 // Mushroom V
-patch=1,EE,E0020A07,extended,0032BAE0
+patch=1,EE,E0030A07,extended,0032BAE0
+patch=1,EE,E0020002,extended,0032BAE6
 patch=1,EE,20349DE8,extended,000000B3
 patch=1,EE,20349DF0,extended,00000000
 // Mushroom VI
 patch=1,EE,E0031106,extended,0032BAE0
-patch=1,EE,E002007B,extended,1032BAE8 //Avoid conflict with Demyx's timer
+patch=1,EE,E0020002,extended,0032BAE6
 patch=1,EE,20349DE8,extended,00000743
 patch=1,EE,20349DF0,extended,00000000
 // Mushroom VII
-patch=1,EE,E0022402,extended,0032BAE0
+patch=1,EE,E0032402,extended,0032BAE0
+patch=1,EE,E0020001,extended,0032BAE6
 patch=1,EE,20349DE8,extended,000000B3
 patch=1,EE,20349DF0,extended,00000000
 // Mushroom VIII
-patch=1,EE,E0011902,extended,0032BAE0
+patch=1,EE,E0021902,extended,0032BAE0
+patch=1,EE,E0010007,extended,0032BAE6
 patch=1,EE,21D48EFC,extended,00000063
 // Mushroom IX
-patch=1,EE,E0030404,extended,0032BAE0
-patch=1,EE,E0020037,extended,1032BAE8 //Avoid conflict with Demyx's clones
-patch=1,EE,E0010072,extended,1032BAE8 //It'll get stuck at 99 otherwise
+patch=1,EE,E0020404,extended,0032BAE0
+patch=1,EE,E0010001,extended,0032BAE6
 patch=1,EE,21D48EFC,extended,00000063
 // Mushroom X
-patch=1,EE,E0020D10,extended,0032BAE0
+patch=1,EE,E0030D10,extended,0032BAE0
+patch=1,EE,E002000A,extended,0032BAE6
 patch=1,EE,20349DE8,extended,0000086F
 patch=1,EE,20349DF0,extended,00000000
 // Mushroom XI
-patch=1,EE,E002020D,extended,0032BAE0
+patch=1,EE,E003020D,extended,0032BAE0
+patch=1,EE,E002000A,extended,0032BAE6
 patch=1,EE,20349DE8,extended,00000383
 patch=1,EE,20349DF0,extended,00000000
 // Mushroom XII
-patch=1,EE,E0010E02,extended,0032BAE0
+patch=1,EE,E0020E02,extended,0032BAE0
+patch=1,EE,E0010002,extended,0032BAE6
 patch=1,EE,21D48EFC,extended,00000032
 ```
 

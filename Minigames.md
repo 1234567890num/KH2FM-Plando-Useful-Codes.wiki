@@ -331,11 +331,12 @@ patch=1,EE,21F8039C,extended,00989680
   - Time Elapsed is the value at 0349DE8 subtracted by value at 0349DF0. Not sure why 2 addresses are needed.
 - Score:
   - Score 1 is at 1D48EFC. All score-based values are integers.
-  - Score 2 is at 1D48F34. It's used mostly in High-Scores, but also used on Struggle Opponent's score and Lexaeus' Power.
+  - Score 2 is at 1D48F34. It's used mostly in High Scores, but also used on Struggle Opponent's Score and Lexaeus' Power.
   - Max Score is at 1D48EE8. Affects both scores and also marks the required kills for 1000 Heartless.
 - Gauges:
   - Gauge 1 is at 1D48FA4. All gauge-based values are floats. Max gauge is usually 100 but some minigames use 35 instead.
-  - Gauge 2 is at 1D48FD8. It's used as Luxord's Time but I don't know any other place that uses it.
+  - Gauge 2 is at 1D48FD8. It's used as Luxord's Time and Left Cylinder's HP.
+  - Gauge 3 is at 1D4900C. It's used as the Cylinders' Energy.
 - Changing shown time directly works for mushroom V,VII,XI but not the rest of the minigames.
 - Grandstander & SB Freestyle uses combo counter instead of normal points.
 - Atlantica and Gummi use a different set of addresses.

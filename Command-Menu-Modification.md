@@ -101,18 +101,18 @@ patch=1,EE,21C5FF20,extended,0XXXXXXX //Submenu 2 (Only seen when using items/Cu
 patch=1,EE,21C5FF24,extended,0XXXXXXX //Submenu 3 (Unused probably)
 ```
 
-| XXXXXXX | Menu |
-| ------- | ---- |
-| 1C5F554 | Main I (Attack, Magic, Item, Drive) |
-| 1C5F5C8 | Magic |
-| 1C5F63C | Item |
-| 1C5F6B0 | Transform (Drive) |
-| 1C5F724 | Party (Item/Cure Recipient) |
-| 1C5F798 | Shortcut |
+| XXXXXXX | Menu                                   |
+|---------|----------------------------------------|
+| 1C5F554 | Main I (Attack, Magic, Item, Drive)    |
+| 1C5F5C8 | Magic                                  |
+| 1C5F63C | Item                                   |
+| 1C5F6B0 | Transform (Drive)                      |
+| 1C5F724 | Party (Item/Cure Recipient)            |
+| 1C5F798 | Shortcut                               |
 | 1C5F80C | Main II (Attack, Summon, Party, Limit) |
-| 1C5F880 | Summon |
-| 1C5F8F4 | Friend (Party) |
-| 1C5F968 | Combination (Limit) |
+| 1C5F880 | Summon                                 |
+| 1C5F8F4 | Friend (Party)                         |
+| 1C5F968 | Combination (Limit)                    |
 
 Notes:
 - No conditionals are needed for this to work properly.
@@ -140,12 +140,12 @@ Note: If the value you entered isn't in the menu's slots, the code will do nothi
 patch=1,EE,01C5F5C0,extended,000000??
 ```
 
-|Slot| Action |
-|----| ------ |
-| 00 | Attack |
-| 01 | Magic/Limit |
-| 02 | Item |
-| 03 | Drive/Revert |
+| Slot | Action       |
+|------|--------------|
+| 00   | Attack       |
+| 01   | Magic/Limit  |
+| 02   | Item         |
+| 03   | Drive/Revert |
 
 ## Magic
 
@@ -153,14 +153,26 @@ patch=1,EE,01C5F5C0,extended,000000??
 patch=1,EE,11C5F638,extended,0000????
 ```
 
-| ID | Action |
-|----| ------ |
-| 0078 | Firaga |
+| ID   | Action   |
+|------|----------|
+| 0031 | Fire     |
+| 0033 | Blizzard |
+| 0032 | Thunder  |
+| 0034 | Cure     |
+| 00AE | Magnet   |
+| 00B1 | Reflect  |
+| 0077 | Fira     |
+| 0079 | Blizzara |
+| 007B | Thundara |
+| 007D | Cura     |
+| 00AF | Magnera  |
+| 00B2 | Reflera  |
+| 0078 | Firaga   |
 | 007A | Blizzaga |
 | 007C | Thundaga |
-| 007E | Curaga |
-| 00B0 | Magnega |
-| 00B3 | Reflega |
+| 007E | Curaga   |
+| 00B0 | Magnega  |
+| 00B3 | Reflega  |
 
 ## Items
 
@@ -168,15 +180,15 @@ patch=1,EE,11C5F638,extended,0000????
 patch=1,EE,11C5F6AC,extended,0000????
 ```
 
-| ID | Action |
-|----| ------ |
-| 0017 | Potion |
-| 0014 | Hi-Potion |
-| 0015 | Ether |
-| 0016 | Elixir |
+| ID   | Action      |
+|------|-------------|
+| 0017 | Potion      |
+| 0014 | Hi-Potion   |
+| 0015 | Ether       |
+| 0016 | Elixir      |
 | 00F2 | Mega-Potion |
-| 00F3 | Mega-Ether |
-| 00F4 | Megalixir |
+| 00F3 | Mega-Ether  |
+| 00F4 | Megalixir   |
 
 ## Party (Item/Cure Recipient)
 
@@ -184,21 +196,21 @@ patch=1,EE,11C5F6AC,extended,0000????
 patch=1,EE,11C5F794,extended,0000????
 ```
 
-| ID | Action |
-|----| ------ |
-| 002A | Sora |
-| 002B | Donald |
-| 002C | Goofy |
-| 003A | Auron |
-| 003B | Ping |
-| 003C | Mulan |
-| 0073 | Aladdin |
-| 003E | Jack (Sparrow) |
-| 003F | Beast |
+| ID   | Action             |
+|------|--------------------|
+| 002A | Sora               |
+| 002B | Donald             |
+| 002C | Goofy              |
+| 003A | Auron              |
+| 003B | Ping               |
+| 003C | Mulan              |
+| 0073 | Aladdin            |
+| 003E | Jack (Sparrow)     |
+| 003F | Beast              |
 | 0040 | Jack (Skellington) |
-| 0041 | Simba |
-| 0042 | Tron |
-| 00B5 | Riku |
+| 0041 | Simba              |
+| 0042 | Tron               |
+| 00B5 | Riku               |
 
 ## Drive
 
@@ -207,17 +219,17 @@ patch=1,EE,11C5F720,extended,0000????
 
 ```
 
-| ID | Action |
-|----| ------ |
-| 0006 | Valor Form |
-| 0007 | Wisdom Form |
-| 02A1 | Limit Form |
-| 000B | Master Form |
-| 000C | Wisdom Form |
-| 0217 | "Valor" Genie |
+| ID   | Action         |
+|------|----------------|
+| 0006 | Valor Form     |
+| 0007 | Wisdom Form    |
+| 02A1 | Limit Form     |
+| 000B | Master Form    |
+| 000C | Wisdom Form    |
+| 0217 | "Valor" Genie  |
 | 0218 | "Wisdom" Genie |
 | 0219 | "Master" Genie |
-| 021A | "Final" Genie |
+| 021A | "Final" Genie  |
 
 ## Main II
 
@@ -225,12 +237,12 @@ patch=1,EE,11C5F720,extended,0000????
 patch=1,EE,11C5F878,extended,0000????
 ```
 
-|Slot| Action |
-|----| ------ |
-| 00 | Attack |
-| 01 | Summon/Dismiss |
-| 02 | Party/Drive? |
-| 03 | Limit/FPS Mode/Sonic/Strike/Arcana/Ragnarok/Ohana!/Never Land |
+| Slot | Action                                                        |
+|------|---------------------------------------------------------------|
+| 00   | Attack                                                        |
+| 01   | Summon/Dismiss                                                |
+| 02   | Party/Drive?                                                  |
+| 03   | Limit/FPS Mode/Sonic/Strike/Arcana/Ragnarok/Ohana!/Never Land |
 
 ## Summon
 
@@ -238,12 +250,12 @@ patch=1,EE,11C5F878,extended,0000????
 patch=1,EE,11C5F8F0,extended,0000????
 ```
 
-| ID | Action |
-|----| ------ |
+| ID   | Action         |
+|------|----------------|
 | 01BF | Chicken Little |
-| 0059 | Genie |
-| 0058 | Stitch |
-| 0132 | Peter Pan |
+| 0059 | Genie          |
+| 0058 | Stitch         |
+| 0132 | Peter Pan      |
 
 
 ## Friend (Party)
@@ -252,20 +264,20 @@ patch=1,EE,11C5F8F0,extended,0000????
 patch=1,EE,11C5F964,extended,0000????
 ```
 
-| ID | Action |
-|----| ------ |
-| 005C | Donald |
-| 005D | Goofy |
-| 005E | Auron |
-| 005F | Ping |
-| 0060 | Mulan |
-| 0072 | Aladdin |
-| 0062 | Jack (Sparrow) |
-| 0063 | Beast |
+| ID   | Action             |
+|------|--------------------|
+| 005C | Donald             |
+| 005D | Goofy              |
+| 005E | Auron              |
+| 005F | Ping               |
+| 0060 | Mulan              |
+| 0072 | Aladdin            |
+| 0062 | Jack (Sparrow)     |
+| 0063 | Beast              |
 | 0064 | Jack (Skellington) |
-| 0065 | Simba |
-| 0066 | Tron |
-| 00B4 | Riku |
+| 0065 | Simba              |
+| 0066 | Tron               |
+| 00B4 | Riku               |
 
 ## Combination (Limit)
 
@@ -273,23 +285,23 @@ patch=1,EE,11C5F964,extended,0000????
 patch=1,EE,11C5F9D8,extended,0000????
 ```
 
-| ID | Action |
-|----| ------ |
-| 00FF | Whirli-Goof |
-| 0152 | Knocksmash |
-| 011A | Comet |
-| 0158 | Duck Flare |
-| 01E4 | Trinity |
+| ID   | Action         |
+|------|----------------|
+| 00FF | Whirli-Goof    |
+| 0152 | Knocksmash     |
+| 011A | Comet          |
+| 0158 | Duck Flare     |
+| 01E4 | Trinity        |
 | 026C | Trinity (Solo) |
-| 0052 | Bushido |
-| 008B | Red Rocket |
-| 015F | Speedster |
-| 0165 | Bluff |
-| 004A | Twin Howl |
-| 0195 | Dance Call |
-| 0178 | Wildcat |
-| 019F | Setup |
-| 0239 | Session |
+| 0052 | Bushido        |
+| 008B | Red Rocket     |
+| 015F | Speedster      |
+| 0165 | Bluff          |
+| 004A | Twin Howl      |
+| 0195 | Dance Call     |
+| 0178 | Wildcat        |
+| 019F | Setup          |
+| 0239 | Session        |
 
 ## Limit (Limit Form)
 
@@ -297,9 +309,9 @@ patch=1,EE,11C5F9D8,extended,0000????
 patch=1,EE,11C5FB34,extended,0000????
 ```
 
-| ID | Action |
-|----| ------ |
+| ID   | Action      |
+|------|-------------|
 | 02BA | Sonic Blade |
 | 02BD | Ars Arcanum |
 | 02C0 | Strike Raid |
-| 02AB | Ragnarok |
+| 02AB | Ragnarok    |

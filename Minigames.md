@@ -332,6 +332,7 @@ patch=1,EE,21F8039C,extended,00989680
 - Score:
   - Score 1 is at 1D48EFC. All score-based values are integers.
   - Score 2 is at 1D48F34. It's used mostly in High Scores, but also used on Struggle Opponent's Score and Lexaeus' Power.
+  - Score 3 is at 1D48F6C. It's used in Grim Reaper 2 but can't be edited.
   - Max Score is at 1D48EE8. Affects both scores and also marks the required kills for 1000 Heartless.
 - Gauges:
   - Gauge 1 is at 1D48FA4. All gauge-based values are floats. Max gauge is usually 100 but some minigames use 35 instead.

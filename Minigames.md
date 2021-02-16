@@ -164,9 +164,14 @@ patch=1,EE,E002003B,extended,0032BAE8
 patch=1,EE,E0010000,extended,01D48EFC
 patch=1,EE,21D48EFC,extended,00000009
 //The Expotition (Story)
-patch=1,EE,E0020909,extended,0032BAE0
-patch=1,EE,E001003D,extended,0032BAE8
+patch=1,EE,E0030909,extended,0032BAE0
+patch=1,EE,E002003D,extended,0032BAE8
 patch=1,EE,20349DE8,extended,00000000
+patch=1,EE,21D48FA4,extended,42C80000
+//The Hunny Pot (Story)
+patch=1,EE,E0020109,extended,0032BAE0
+patch=1,EE,E0010034,extended,0032BAE8
+patch=1,EE,21D48FA4,extended,42C80000
 //A Blustery Rescue (Minigame)
 patch=1,EE,E0020609,extended,0032BAE0
 patch=1,EE,E0010045,extended,0032BAE8
@@ -180,10 +185,11 @@ patch=1,EE,E0020809,extended,0032BAE0
 patch=1,EE,E0010047,extended,0032BAE8
 patch=1,EE,21D48EFC,extended,000007D0
 //The Expotition (Minigame)
-patch=1,EE,E0030909,extended,0032BAE0
-patch=1,EE,E0020048,extended,0032BAE8
+patch=1,EE,E0040909,extended,0032BAE0
+patch=1,EE,E0030048,extended,0032BAE8
 patch=1,EE,20349DE8,extended,00001517
 patch=1,EE,20349DF0,extended,00000000
+patch=1,EE,21D48FA4,extended,42C80000
 //The Hunny Pot (Minigame)
 patch=1,EE,E0020109,extended,0032BAE0
 patch=1,EE,E0010049,extended,0032BAE8
@@ -321,6 +327,8 @@ patch=1,EE,11F80856,extended,0000028A
 //High Score
 patch=1,EE,21F8039C,extended,00989680
 ```
+
+Note: Make sure to use the conditional for World Map to avoid breaking things elsewhere.
 
 # Notes
 

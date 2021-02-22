@@ -46,7 +46,7 @@ Notes:
 
 # Story Flags
 
-Disabling the flags allow you to replay one-time events (boss fights, minigames, etc). However, this won't automatically move you to the correct Event IDs, so you'll have to edit those manually too.
+Disabling the flags allow you to replay one-time events (boss fights, minigames, etc). However, this won't automatically move you to the Event ID that lets you do those events in the first place, so you'll have to edit those manually too.
 
 | Address | Value | Flag                                           |
 |---------|------:|------------------------------------------------|

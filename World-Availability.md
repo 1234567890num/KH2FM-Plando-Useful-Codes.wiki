@@ -48,6 +48,8 @@ Notes:
 
 Disabling the flags allow you to replay one-time events (boss fights, minigames, etc). However, this won't automatically move you to the Event ID that lets you do those events in the first place, so you'll have to edit those manually too.
 
+These are all very advanced and honestly I'm not sure how they work myself. What I do know is that Final Form Forcing Flag is also part of this.
+
 | Address | Value | Flag                                           |
 |---------|------:|------------------------------------------------|
 | 032D7C0 |     1 | ZZ_START                                       |

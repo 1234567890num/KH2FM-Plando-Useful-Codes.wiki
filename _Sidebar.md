@@ -3,10 +3,11 @@
     - [Conditionals](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Conditionals)
 - Item Modification
   - [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID)
-  - [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID)
   - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Modification)
+    - [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID)
   - [Inventory](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Inventory)
   - [Chests](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Chests)
+  - [Shop Offers & Prices](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Shop-Offers-&-Prices)
 - Stats
   - [Levels & Bonus Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels-&-Bonus-Levels)
   - [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats)
@@ -26,6 +27,5 @@
   - [Minigames](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Minigames)
 - Miscellaneous
   - [BGM Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/BGM-Modification)
-  - [Action ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Action-ID)
   - [Command Menu Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Command-Menu-Modification)
-  - [Shop Offers & Prices](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Shop-Offers-&-Prices)
+    - [Action ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Action-ID)

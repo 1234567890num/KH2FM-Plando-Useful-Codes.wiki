@@ -1,14 +1,9 @@
 - Coding
   - [Pnach Basics](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Pnach-Basics)
     - [Conditionals](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Conditionals)
-- ID
-  - [UCM Digits Pastebin](https://pastebin.com/0dBmBnTz)
-  - [UCM Digits](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/UCM-Digits-(Very-WIP))
-  - [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID)
-  - [World, Room, and Event ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World,-Room,-and-Event-ID)
-  - [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID)
-  - [Action ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Action-ID)
 - Item Modification
+  - [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID)
+  - [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID)
   - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Modification)
   - [Inventory](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Inventory)
   - [Chests](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Chests)
@@ -20,12 +15,17 @@
   - [Unit Stat Slots](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Unit-Stat-Slots)
   - [Other Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Other-Stats)
 - World Codes
+  - [UCM Digits Pastebin](https://pastebin.com/0dBmBnTz)
+  - [UCM Digits](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/UCM-Digits-(Very-WIP))
+  - [World, Room, and Event ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World,-Room,-and-Event-ID)
+  - [Forced Battles' UCM Addresses](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Forced-Battles'-UCM-Addresses)
   - [Battle Level](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Battle-Level)
   - [Party Composition](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party-Composition)
   - [World Availability](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World-Availability)
-  - [Forced Battles' UCM Addresses](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Forced-Battles'-UCM-Addresses)
+    - [Progress Flags](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Progress-Flags)
   - [Minigames](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Minigames)
 - Miscellaneous
   - [BGM Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/BGM-Modification)
+  - [Action ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Action-ID)
   - [Command Menu Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Command-Menu-Modification)
   - [Shop Offers & Prices](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Shop-Offers-&-Prices)

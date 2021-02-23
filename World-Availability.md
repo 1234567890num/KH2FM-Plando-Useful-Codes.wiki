@@ -46,7 +46,27 @@ Notes:
 
 # Story Flags
 
-Disabling the flags allow you to replay one-time events (boss fights, minigames, etc). However, this won't automatically move you to the Event ID that lets you do those events in the first place, so you'll have to edit those manually too.
+Disabling the flags allow you to replay one-time events (boss fights, minigames, etc). However, this won't automatically move you to the Event IDs that lets you do those events in the first place, so you'll have to edit those manually too.
 
-These are all very advanced and honestly I'm not sure how they work myself. Use with caution.
+The table below lists only the important events such as flags that prompt the world to show up in Jiminy's Journal (you can't check out that world's status otherwise) and the flag that enables Final Form Forcing. Full list can be found [here](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Progress-Flags).
+
+| Address | Value | Flag                  |
+|---------|------:|-----------------------|
+| 032D806 |     2 | TT_203_END_L          |
+| 032D840 |     4 | HB_102_END            |
+| 032D860 |     4 | BB_102_END            |
+| 032D886 |     8 | HE_HE_EVENT_102       |
+| 032D8A4 |    10 | AL_103_END            |
+| 032D8C0 |     2 | MU_102_END            |
+| 032D8E0 |     2 | PO_001_END            |
+| 032D900 |     8 | LK_103_END            |
+| 032D920 |     4 | LM_102_END            |
+| 032D940 |     4 | DC_102_END            |
+| 032D960 |     2 | WI_101_END            |
+| 032D980 |     4 | NM_102_END            |
+| 032D9C0 |    10 | CA_101_END            |
+| 032D9E0 |     2 | TR_101_END            |
+| 032DA00 |    20 | EH_eh_event_101       |
+| 032DA06 |    80 | EH_JIMMNY_FULL_OPEN   |
+| 032DA08 |     4 | EH_FINAL_CHANCE_START |
 

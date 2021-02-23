@@ -1219,7 +1219,7 @@
 | 032D9E7 |     4 | TR_HB05_HIDDEN_OFF                             |
 | 032D9E7 |     8 | TR_FRAG_OFF                                    |
 
-# The World that Never Was (???)
+# The World that Never Was
 
 | Address | Value | Flag                                           |
 |---------|------:|------------------------------------------------|

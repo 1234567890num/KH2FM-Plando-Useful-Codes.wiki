@@ -1294,4 +1294,4 @@
 | 032DA0A |     1 | EH_FM_SAI_RE_CLEAR                             |
 | 032DA0A |     2 | EH_FM_LUX_RE_CLEAR                             |
 | 032DA0A |     4 | EH_FM_XEM_RE_CLEAR                             |
-| 032DA0A |     8 | EH_FM_KINOKO_ZEM_PLAYE                         |
+| 032DA0A |     8 | EH_FM_KINOKO_ZEM_PLAYED                        |

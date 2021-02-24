@@ -7,7 +7,8 @@
 |      3 | Byte  | Special Property?   |
 |      4 | Byte  | Type-Specific?      |
 |      5 | Byte  | Material Rank       |
-|      6 | Short | Status ID           |
+|      6 | Byte  | Status ID           |
+|      7 | Byte  | AP Cost             |
 |      8 | Short | Name Text ID        |
 |      A | Short | Description Text ID |
 |      C | Short | Shop Buy Price      |

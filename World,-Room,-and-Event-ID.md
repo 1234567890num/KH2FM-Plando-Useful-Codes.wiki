@@ -883,7 +883,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **01.** Danger Approaches the Summit
 - **47.** Hurry to the Mountain Summit!
 
-## 08.04. Village (Destroyed)
+## 08.04. Village (Intact)
 
 ## 08.05. Village Cave
 - **01.** Checking in the Cave
@@ -929,7 +929,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **0B.** The Highest Reward
 - **40.** Captain Shang's Been Defeated
 
-## 08.0C. Village (Intact)
+## 08.0C. Village (Destroyed)
 - **01.** Annihilated Army
 - **0A.** The Village With No-One In It
 

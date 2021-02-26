@@ -106,69 +106,70 @@ Notes:
 
 ## Fight ID
 
-| ID | Fight                                 |
-|----|---------------------------------------|
-| 02 | Possessor                             |
-| 03 | Dark Thorn                            |
-| 04 | Xaldin                                |
-| 05 | Cerberus                              |
-| 06 | Pete I                                |
-| 07 | Hydra                                 |
-| 08 | Hades                                 |
-| 09 | Shan-Yu                               |
-| 0A | Storm Rider                           |
-| 0B | Atlantica                             |
-| 0C | Beast                                 |
-| 0F | Bailey Nobodies                       |
-| 10 | Boat Pete                             |
-| 11 | Pete II                               |
-| 12 | Prison Keeper                         |
-| 13 | Oogie Boogie                          |
-| 14 | The Experiment                        |
-| 15 | Captain Barbossa                      |
-| 16 | Grim Reaper II                        |
-| 17 | Xigbar                                |
-| 18 | Luxord                                |
-| 19 | Saïx                                  |
-| 1A | Xemnas I                              |
-| 1C | Demyx II                              |
-| 1D | Scar                                  |
-| 1E | Groundshaker                          |
-| 1F | Hostile Program                       |
-| 20 | MCP                                   |
-| 21 | Twilight Thorn                        |
-| 22 | Axel II                               |
-| 23 | Sephiroth                             |
-| 25 | Blizzard Lord & Volcanic Lord         |
-| 26 | Queen Minnie Escort                   |
-| 27 | The Interceptor Barrels               |
-| 28 | Lock, Shock & Barrel                  |
-| 2A | Abu Escort                            |
-| 2B | Village Cave Heartless                |
-| 2D | Dataspace Monitors                    |
-| 2E | Treasure Room Heartless               |
-| 2F | Genie Jafar                           |
-| 31 | Hyenas I                              |
-| 32 | Hyenas II                             |
-| 36 | Station of Awakening Nobodies         |
-| 38 | Old Mansion Nobodies                  |
-| 39 | Phil's Training                       |
-| 3A | Demyx I                               |
-| 3B | Grim Reaper I                         |
-| 3C | 1000 Heartless                        |
-| 3D | Solar Sailor Heartless                |
-| 3E | The Interceptor Pirates               |
-| 3F | Betwixt and Between Nobodies          |
-| 40 | Vexen AS                              |
-| 41 | Lexaeus AS                            |
-| 42 | Zexion AS                             |
-| 43 | Marluxia AS                           |
-| 44 | Larxene AS                            |
-| 45 | Roxas                                 |
-| 46 | Lingering Will                        |
-| 47 | Xemnas II                             |
-| 48 | Transport to Remembrance Nobodies III |
-| 49 | Axel I                                |
+The address and value listed here is the bitmask flag for obtained status since normally each Fight ID only give the reward once.
+
+| Address | Value | ID | Fight                                 |
+|---------|------:|----|---------------------------------------|
+| 032F234 |     4 | 02 | Thresholder                           |
+| 032F234 |     8 | 03 | Dark Thorn                            |
+| 032F234 |    10 | 04 | Xaldin                                |
+| 032F234 |    20 | 05 | Cerberus                              |
+| 032F234 |    40 | 06 | Pete I                                |
+| 032F234 |    80 | 07 | Hydra                                 |
+| 032F235 |     1 | 08 | Hades                                 |
+| 032F235 |     2 | 09 | Shan Yu                               |
+| 032F235 |     4 | 0A | Storm Rider                           |
+| 032F235 |    10 | 0B | Beast                                 |
+| 032F235 |    80 | 0F | Genie Jafar                           |
+| 032F236 |     1 | 10 | Boat Pete                             |
+| 032F236 |     2 | 11 | Pete II                               |
+| 032F236 |     4 | 12 | Prison Keeper                         |
+| 032F236 |     8 | 13 | Oogie Boogie                          |
+| 032F236 |    10 | 14 | The Experiment                        |
+| 032F236 |    20 | 15 | Barbossa                              |
+| 032F236 |    40 | 16 | Grim Reaper II                        |
+| 032F236 |    80 | 17 | Xigbar                                |
+| 032F237 |     1 | 18 | Luxord                                |
+| 032F237 |     2 | 19 | Saïx                                  |
+| 032F237 |     4 | 1A | Xemnas I                              |
+| 032F237 |    10 | 1C | Demyx II                              |
+| 032F237 |    20 | 1D | Scar                                  |
+| 032F237 |    40 | 1E | Groundshaker                          |
+| 032F237 |    80 | 1F | Hostile Program                       |
+| 032F238 |     1 | 20 | MCP                                   |
+| 032F238 |     2 | 21 | Twilight Thorn                        |
+| 032F238 |     4 | 22 | Axel II                               |
+| 032F238 |     8 | 23 | Sephiroth                             |
+| 032F238 |    20 | 25 | Volcanic Lord & Blizzard Lord         |
+| 032F238 |    40 | 26 | Queen Minnie Escort                   |
+| 032F238 |    80 | 27 | The Interceptor Barrels               |
+| 032F239 |     1 | 28 | Lock, Shock & Barrel                  |
+| 032F239 |     4 | 2A | Abu Escort                            |
+| 032F239 |     8 | 2B | Village Cave Heartless                |
+| 032F239 |    20 | 2D | Dataspace Monitors                    |
+| 032F239 |    40 | 2E | Treasure Room Heartless               |
+| 032F239 |    80 | 2F | Bailey Nobodies                       |
+| 032F23A |     2 | 31 | Hyenas I                              |
+| 032F23A |     4 | 32 | Hyenas II                             |
+| 032F23A |    40 | 36 | Station of Serenity Nobodies          |
+| 032F23B |     1 | 38 | The Old Mansion Nobodies              |
+| 032F23B |     2 | 39 | Phil's Training                       |
+| 032F23B |     4 | 3A | Demyx I                               |
+| 032F23B |     8 | 3B | Grim Reaper I                         |
+| 032F23B |    10 | 3C | 1000 Heartless                        |
+| 032F23B |    20 | 3D | Solar Sailer Heartless                |
+| 032F23B |    40 | 3E | The Interceptor Pirates               |
+| 032F23B |    80 | 3F | Betwixt and Between Nobodies          |
+| 032F23C |     1 | 40 | Vexen                                 |
+| 032F23C |     2 | 41 | Lexaeus                               |
+| 032F23C |     4 | 42 | Zexion                                |
+| 032F23C |     8 | 43 | Marluxia                              |
+| 032F23C |    10 | 44 | Larxene                               |
+| 032F23C |    20 | 45 | Roxas                                 |
+| 032F23C |    40 | 46 | Lingering Will                        |
+| 032F23C |    80 | 47 | Xemnas II                             |
+| 032F23D |     1 | 48 | Transport to Remembrance Nobodies III |
+| 032F23D |     2 | 49 | Axel I                                |
 
 Notes:
 - This is NOT the same as Event ID.

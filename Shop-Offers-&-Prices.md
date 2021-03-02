@@ -1,33 +1,59 @@
+# Shop Seen Flags
+
+Used for Hollow Bastion and Twilight Town expanded offers.
+
+| Address | Value | Shop                                                     |
+|---------|------:|----------------------------------------------------------|
+| 032DEC5 |     2 | Wallace's Item Shop (Twilight Town)                      |
+| 032DEC5 |     4 | Biggs' Armor Shop (Twilight Town)                        |
+| 032DEC5 |     8 | Jessie's Accessory Shop (Twilight Town)                  |
+| 032DEC5 |    10 | Wantz's Item Shop (Twilight Town)                        |
+| 032DEC5 |    20 | Elmina's Workshop (Twilight Town)                        |
+| 032DEC5 |    40 | Huey, Dewey, and Louie's Weapon Shop (Hollow Bastion)    |
+| 032DEC5 |    80 | Wedge's Armor Slot (Hollow Bastion)                      |
+| 032DEC6 |     1 | Huey, Dewey, and Louie's Accessory Shop (Hollow Bastion) |
+| 032DEC6 |     2 | Huey, Dewey, and Louie's Item Shop (Hollow Bastion)      |
+| 032DEC6 |     4 | Kupo's Moogle Shop (The Land of Dragons)                 |
+| 032DEC6 |     8 | Monty's Moogle Shop (Beast's Castle)                     |
+| 032DEC6 |    10 | Mosh's Moogle Shop (Olympus Coliseum)                    |
+| 032DEC6 |    20 | Mogjiro's Moogle Shop (Disney Castle)                    |
+| 032DEC6 |    40 | Morlock's Moogle Shop (Port Royal)                       |
+| 032DEC6 |    80 | Mojito's Moogle Shop (Agrabah)                           |
+| 032DEC7 |     1 | Gumo's Moogle Shop (Halloween Town)                      |
+| 032DEC7 |    80 | Kumop's Moogle Shop (Pride Lands)                        |
+| 032DEC8 |     2 | Mogtaro's Moogle Shop (Timeless River)                   |
+| 032DEC8 |     4 | Stiltzkin's Moogle Shop (The World that Never Was)       |
+
 # Shop Offers
 
-## Wallace's Weapon Shop (Hollow Bastion/Radiant Garden)
+## Wallace's Weapon Shop (Twilight Town)
 
 ```
 patch=1,EE,11CE2240,extended,0000???? //Hammer Staff
 patch=1,EE,11CE2242,extended,0000???? //Adamant Shield
 ```
 
-## Bigg's Armor Shop (Hollow Bastion/Radiant Garden)
+## Bigg's Armor Shop (Twilight Town)
 
 ```
 patch=1,EE,11CE2244,extended,0000???? //Elven Bandanna
 patch=1,EE,11CE2246,extended,0000???? //Shadow Anklet
 ```
 
-## Jessie's Accessory Shop (Hollow Bastion/Radiant Garden)
+## Jessie's Accessory Shop (Twilight Town)
 
 ```
 patch=1,EE,11CE2248,extended,0000???? //Ability Ring
 ```
 
-## Wantz's Item Shop (Hollow Bastion/Radiant Garden)
+## Wantz's Item Shop (Twilight Town)
 
 ```
 patch=1,EE,11CE224A,extended,0000???? //Potion
 patch=1,EE,11CE224C,extended,0000???? //Tent
 ```
 
-## Elmina's Workshop (Hollow Bastion/Radiant Garden)
+## Elmina's Workshop (Twilight Town)
 
 ```
 patch=1,EE,11CE224E,extended,0000???? //Blazing Shard
@@ -56,27 +82,27 @@ patch=1,EE,11CE227A,extended,0000???? //Twilight Stone
 patch=1,EE,11CE227C,extended,0000???? //Twilight Gem
 ```
 
-## Huey, Dewey, and Louie's Weapon Shop (Hollow Bastion/Radiant Garden)
+## Huey, Dewey, and Louie's Weapon Shop (Hollow Bastion)
 
 ```
 patch=1,EE,11CE227E,extended,0000???? //Hammer Staff
 patch=1,EE,11CE2280,extended,0000???? //Adamant Shield
 ```
 
-## Wedge's Armor Shop (Hollow Bastion/Radiant Garden)
+## Wedge's Armor Shop (Hollow Bastion)
 
 ```
 patch=1,EE,11CE2282,extended,0000???? //Elven Bandanna
 patch=1,EE,11CE2284,extended,0000???? //Shadow Anklet
 ```
 
-## Huey, Dewey, and Louie's Accessory Shop (Hollow Bastion/Radiant Garden)
+## Huey, Dewey, and Louie's Accessory Shop (Hollow Bastion)
 
 ```
 patch=1,EE,11CE2286,extended,0000???? //Ability Ring
 ```
 
-## Huey, Dewey, and Louie's Item Shop (Hollow Bastion/Radiant Garden)
+## Huey, Dewey, and Louie's Item Shop (Hollow Bastion)
 
 ```
 patch=1,EE,11CE2288,extended,0000???? //Potion
@@ -84,7 +110,7 @@ patch=1,EE,11CE228A,extended,0000???? //Ether
 patch=1,EE,11CE228C,extended,0000???? //Tent
 ```
 
-## Mog's Workshop (Hollow Bastion/Radiant Garden)
+## Mog's Workshop (Hollow Bastion)
 
 ```
 patch=1,EE,11CE228E,extended,0000???? //Blazing Shard
@@ -474,7 +500,7 @@ patch=1,EE,11CE2528,extended,0000???? //Twilight Stone
 patch=1,EE,11CE252A,extended,0000???? //Twilight Gem
 ```
 
-## Stiltzkin's Moogle Shop (The World That Never Was)
+## Stiltzkin's Moogle Shop (The World that Never Was)
 
 ```
 patch=1,EE,11CE252C,extended,0000???? //Wisdom Wand
@@ -511,10 +537,7 @@ patch=1,EE,11CE2566,extended,0000???? //Twilight Gem
 
 # Shop Prices
 
-
-
 ```
-//Items with * are not buyable.
 //XXXX = Buy Price
 //YYYY = Sell Price
 ```
@@ -536,84 +559,6 @@ patch=1,EE,21CDBC80,extended,YYYYXXXX //Power Boost
 patch=1,EE,21CDBC98,extended,YYYYXXXX //Magic Boost
 patch=1,EE,21CDBCB0,extended,YYYYXXXX //Defense Boost
 patch=1,EE,21CDBCC8,extended,YYYYXXXX //AP Boost
-```
-
-## Key Items
-
-```
-patch=1,EE,21CDBCE0,extended,YYYYXXXX //Torn Pages*
-patch=1,EE,21CDBCF8,extended,YYYYXXXX //Mega Recipe*
-patch=1,EE,21CDBD10,extended,YYYYXXXX //Star Recipe*
-patch=1,EE,21CDBD28,extended,YYYYXXXX //Recovery Recipe*
-patch=1,EE,21CDBD40,extended,YYYYXXXX //Skill Recipe*
-patch=1,EE,21CDBD58,extended,YYYYXXXX //Guard Recipe*
-patch=1,EE,21CDBD70,extended,YYYYXXXX //Dummy 6*
-patch=1,EE,21CDBD88,extended,YYYYXXXX //Dummy 7*
-patch=1,EE,21CDBDA0,extended,YYYYXXXX //Dummy 8*
-patch=1,EE,21CDBDB8,extended,YYYYXXXX //Dummy 9*
-patch=1,EE,21CDBDD0,extended,YYYYXXXX //Dummy 10*
-patch=1,EE,21CDBDE8,extended,YYYYXXXX //Dummy 11*
-patch=1,EE,21CDBE00,extended,YYYYXXXX //Dummy 12*
-patch=1,EE,21CDBE18,extended,YYYYXXXX //Dummy 13*
-patch=1,EE,21CDBE30,extended,YYYYXXXX //Dummy 14*
-patch=1,EE,21CDBE48,extended,YYYYXXXX //Dummy 15*
-patch=1,EE,21CDBE60,extended,YYYYXXXX //Dummy 16*
-patch=1,EE,21CDBE78,extended,YYYYXXXX //Book of Shadows*
-patch=1,EE,21CDBE90,extended,YYYYXXXX //Cloaked Thunder*
-patch=1,EE,21CDBEA8,extended,YYYYXXXX //Strength Beyond Strength*
-patch=1,EE,21CDBEC0,extended,YYYYXXXX //Road of Discovery*
-patch=1,EE,21CDBED8,extended,YYYYXXXX //Eternal Blossom*
-patch=1,EE,21CDBEF0,extended,YYYYXXXX //Rare Document*
-patch=1,EE,21CDBF08,extended,YYYYXXXX //Dummy 23*
-patch=1,EE,21CDBF20,extended,YYYYXXXX //Dummy 24*
-patch=1,EE,21CDBF38,extended,YYYYXXXX //Dummy 25*
-patch=1,EE,21CDBF50,extended,YYYYXXXX //Dummy 26*
-patch=1,EE,21CDBF68,extended,YYYYXXXX //Dummy 27*
-patch=1,EE,21CDBF80,extended,YYYYXXXX //Style Recipe*
-patch=1,EE,21CDBF98,extended,YYYYXXXX //Moon Recipe*
-patch=1,EE,21CDBFB0,extended,YYYYXXXX //Queen Recipe*
-patch=1,EE,21CDBFC8,extended,YYYYXXXX //King Recipe*
-patch=1,EE,21CDBFE0,extended,YYYYXXXX //Ultimate Recipe*
-patch=1,EE,21CDBFF8,extended,YYYYXXXX //Proof of Connection*
-patch=1,EE,21CDC010,extended,YYYYXXXX //Proof of Nonexistence*
-patch=1,EE,21CDC028,extended,YYYYXXXX //Proof of Peace*
-patch=1,EE,21CDC040,extended,YYYYXXXX //Munny Pouch (From Olette)*
-patch=1,EE,21CDC058,extended,YYYYXXXX //Munny Pouch (From Mickey)*
-patch=1,EE,21CDC070,extended,YYYYXXXX //Crystal Orb*
-patch=1,EE,21CDC088,extended,YYYYXXXX //"The Struggle" Trophy*
-patch=1,EE,21CDC0A0,extended,YYYYXXXX //Seifer's Trophy*
-patch=1,EE,21CDC0B8,extended,YYYYXXXX //Tournament Poster*
-patch=1,EE,21CDC0D0,extended,YYYYXXXX //Poster*
-patch=1,EE,21CDC0E8,extended,YYYYXXXX //Letter*
-patch=1,EE,21CDC100,extended,YYYYXXXX //Namine's Sketches*
-patch=1,EE,21CDC118,extended,YYYYXXXX //Membership Card*
-patch=1,EE,21CDC130,extended,YYYYXXXX //Olympus Stone*
-patch=1,EE,21CDC148,extended,YYYYXXXX //Auron's Statue*
-patch=1,EE,21CDC160,extended,YYYYXXXX //Cursed Medallion*
-patch=1,EE,21CDC178,extended,YYYYXXXX //Present*
-patch=1,EE,21CDC190,extended,YYYYXXXX //Decoy Presents*
-patch=1,EE,21CDC1A8,extended,YYYYXXXX //Ice Cream*
-patch=1,EE,21CDC1C0,extended,YYYYXXXX //Picture*
-patch=1,EE,21CDC1D8,extended,YYYYXXXX //Promise Charm*
-patch=1,EE,21CDC1F0,extended,YYYYXXXX //Hades Cup Trophy*
-```
-
-## Reports
-
-```
-patch=1,EE,21CDC208,extended,YYYYXXXX //Secret Ansem's Report 1*
-patch=1,EE,21CDC220,extended,YYYYXXXX //Secret Ansem's Report 2*
-patch=1,EE,21CDC238,extended,YYYYXXXX //Secret Ansem's Report 3*
-patch=1,EE,21CDC250,extended,YYYYXXXX //Secret Ansem's Report 4*
-patch=1,EE,21CDC268,extended,YYYYXXXX //Secret Ansem's Report 5*
-patch=1,EE,21CDC280,extended,YYYYXXXX //Secret Ansem's Report 6*
-patch=1,EE,21CDC298,extended,YYYYXXXX //Secret Ansem's Report 7*
-patch=1,EE,21CDC2B0,extended,YYYYXXXX //Secret Ansem's Report 8*
-patch=1,EE,21CDC2C8,extended,YYYYXXXX //Secret Ansem's Report 9*
-patch=1,EE,21CDC2E0,extended,YYYYXXXX //Secret Ansem's Report 10*
-patch=1,EE,21CDC2F8,extended,YYYYXXXX //Secret Ansem's Report 11*
-patch=1,EE,21CDC310,extended,YYYYXXXX //Secret Ansem's Report 12*
-patch=1,EE,21CDC328,extended,YYYYXXXX //Secret Ansem's Report 13*
 ```
 
 ## Synthesis Materials
@@ -679,203 +624,6 @@ patch=1,EE,21CDC880,extended,YYYYXXXX //Manifest Illusion
 patch=1,EE,21CDC898,extended,YYYYXXXX //Lost Illusion
 patch=1,EE,21CDC8B0,extended,YYYYXXXX //Orichalcum
 patch=1,EE,21CDC8C8,extended,YYYYXXXX //Orichalcum+
-```
-
-## Magic and Drives
-
-```
-patch=1,EE,21CDC8E0,extended,YYYYXXXX //Fire Element*
-patch=1,EE,21CDC8F8,extended,YYYYXXXX //Blizzard Element*
-patch=1,EE,21CDC910,extended,YYYYXXXX //Thunder Element*
-patch=1,EE,21CDC928,extended,YYYYXXXX //Cure Element*
-patch=1,EE,21CDC940,extended,YYYYXXXX //Magnet Element*
-patch=1,EE,21CDC958,extended,YYYYXXXX //Reflect Element*
-patch=1,EE,21CDC970,extended,YYYYXXXX //Baseball Charm*
-patch=1,EE,21CDC988,extended,YYYYXXXX //Lamp Charm*
-patch=1,EE,21CDC9A0,extended,YYYYXXXX //Ukulele Charm*
-patch=1,EE,21CDC9B8,extended,YYYYXXXX //Feather Charm*
-patch=1,EE,21CDC9D0,extended,YYYYXXXX //Valor Form*
-patch=1,EE,21CDC9E8,extended,YYYYXXXX //Wisdom Form*
-patch=1,EE,21CDCA00,extended,YYYYXXXX //Limit Form*
-patch=1,EE,21CDCA18,extended,YYYYXXXX //Master Form*
-patch=1,EE,21CDCA30,extended,YYYYXXXX //Final Form*
-patch=1,EE,21CDCA48,extended,YYYYXXXX //Anti-Form*
-```
-
-## Abilities
-
-```
-patch=1,EE,21CDCA60,extended,YYYYXXXX //High Jump LV1*
-patch=1,EE,21CDCA78,extended,YYYYXXXX //High Jump LV2*
-patch=1,EE,21CDCA90,extended,YYYYXXXX //High Jump LV3*
-patch=1,EE,21CDCAA8,extended,YYYYXXXX //High Jump MAX*
-patch=1,EE,21CDCAC0,extended,YYYYXXXX //Quick Run LV1*
-patch=1,EE,21CDCAD8,extended,YYYYXXXX //Quick Run LV2*
-patch=1,EE,21CDCAF0,extended,YYYYXXXX //Quick Run LV3*
-patch=1,EE,21CDCB08,extended,YYYYXXXX //Quick Run MAX*
-patch=1,EE,21CDCB20,extended,YYYYXXXX //Dodge Roll LV1*
-patch=1,EE,21CDCB38,extended,YYYYXXXX //Dodge Roll LV2*
-patch=1,EE,21CDCB50,extended,YYYYXXXX //Dodge Roll LV3*
-patch=1,EE,21CDCB68,extended,YYYYXXXX //Dodge Roll MAX*
-patch=1,EE,21CDCB80,extended,YYYYXXXX //Aerial Dodge LV1*
-patch=1,EE,21CDCB98,extended,YYYYXXXX //Aerial Dodge LV2*
-patch=1,EE,21CDCBB0,extended,YYYYXXXX //Aerial Dodge LV3*
-patch=1,EE,21CDCBC8,extended,YYYYXXXX //Aerial Dodge MAX*
-patch=1,EE,21CDCBE0,extended,YYYYXXXX //Glide LV1*
-patch=1,EE,21CDCBF8,extended,YYYYXXXX //Glide LV2*
-patch=1,EE,21CDCC10,extended,YYYYXXXX //Glide LV3*
-patch=1,EE,21CDCC28,extended,YYYYXXXX //Glide MAX*
-patch=1,EE,21CDCC40,extended,YYYYXXXX //Sonic Rave*
-patch=1,EE,21CDCC58,extended,YYYYXXXX //Last Arcanum*
-patch=1,EE,21CDCC70,extended,YYYYXXXX //Strike Raid*
-patch=1,EE,21CDCC88,extended,YYYYXXXX //Infinity*
-patch=1,EE,21CDCCA0,extended,YYYYXXXX //Zantetsuken*
-patch=1,EE,21CDCCB8,extended,YYYYXXXX //Ripple Drive*
-patch=1,EE,21CDCCD0,extended,YYYYXXXX //Hurricane Period*
-patch=1,EE,21CDCCE8,extended,YYYYXXXX //Zantetsu Counter*
-patch=1,EE,21CDCD00,extended,YYYYXXXX //Reflect Combo*
-patch=1,EE,21CDCD18,extended,YYYYXXXX //HP Gain*
-patch=1,EE,21CDCD30,extended,YYYYXXXX //Final Arcana*
-patch=1,EE,21CDCD48,extended,YYYYXXXX //Final Strike*
-patch=1,EE,21CDCD60,extended,YYYYXXXX //Final Arts*
-patch=1,EE,21CDCD78,extended,YYYYXXXX //Auto Assault*
-patch=1,EE,21CDCD90,extended,YYYYXXXX //Crime & Punishment*
-patch=1,EE,21CDCDA8,extended,YYYYXXXX //Brave Shot*
-patch=1,EE,21CDCDC0,extended,YYYYXXXX //Brave Beat*
-patch=1,EE,21CDCDD8,extended,YYYYXXXX //Sonic Strike*
-patch=1,EE,21CDCDF0,extended,YYYYXXXX //Sonic End*
-patch=1,EE,21CDCE08,extended,YYYYXXXX //Over the Horizon*
-patch=1,EE,21CDCE20,extended,YYYYXXXX //Omega Finale*
-patch=1,EE,21CDCE38,extended,YYYYXXXX //Synch Blade*
-patch=1,EE,21CDCE50,extended,YYYYXXXX //Wisdom Shot*
-patch=1,EE,21CDCE68,extended,YYYYXXXX //Mobile Action*
-patch=1,EE,21CDCE80,extended,YYYYXXXX //Magic Haste*
-patch=1,EE,21CDCE98,extended,YYYYXXXX //Magic Spice*
-patch=1,EE,21CDCEB0,extended,YYYYXXXX //Master Strike*
-patch=1,EE,21CDCEC8,extended,YYYYXXXX //Disaster*
-patch=1,EE,21CDCEE0,extended,YYYYXXXX //Master Magic*
-patch=1,EE,21CDCEF8,extended,YYYYXXXX //Endless Magic*
-patch=1,EE,21CDCF10,extended,YYYYXXXX //Reflect Dummy*
-patch=1,EE,21CDCF28,extended,YYYYXXXX //Upper Dummy*
-patch=1,EE,21CDCF40,extended,YYYYXXXX //Combo Upper*
-patch=1,EE,21CDCF58,extended,YYYYXXXX //Aerial Impulse*
-patch=1,EE,21CDCF70,extended,YYYYXXXX //Finishing Blast*
-patch=1,EE,21CDCF88,extended,YYYYXXXX //Retaliating Smash*
-patch=1,EE,21CDCFA0,extended,YYYYXXXX //Running Tackle*
-patch=1,EE,21CDCFB8,extended,YYYYXXXX //Dash*
-patch=1,EE,21CDCFD0,extended,YYYYXXXX //Guard*
-patch=1,EE,21CDCFE8,extended,YYYYXXXX //Upper Slash*
-patch=1,EE,21CDD000,extended,YYYYXXXX //Horizontal Slash*
-patch=1,EE,21CDD018,extended,YYYYXXXX //Finishing Leap*
-patch=1,EE,21CDD030,extended,YYYYXXXX //Retaliating Slash*
-patch=1,EE,21CDD048,extended,YYYYXXXX //Slapshot*
-patch=1,EE,21CDD060,extended,YYYYXXXX //Dodge Slash*
-patch=1,EE,21CDD078,extended,YYYYXXXX //Flash Step*
-patch=1,EE,21CDD090,extended,YYYYXXXX //Slide Dash*
-patch=1,EE,21CDD0A8,extended,YYYYXXXX //Vicinity Break*
-patch=1,EE,21CDD0C0,extended,YYYYXXXX //Guard Break*
-patch=1,EE,21CDD0D8,extended,YYYYXXXX //Explosion*
-patch=1,EE,21CDD0F0,extended,YYYYXXXX //Aerial Sweep*
-patch=1,EE,21CDD108,extended,YYYYXXXX //Aerial Dive*
-patch=1,EE,21CDD120,extended,YYYYXXXX //Aerial Spiral*
-patch=1,EE,21CDD138,extended,YYYYXXXX //Aerial Finish*
-patch=1,EE,21CDD150,extended,YYYYXXXX //Magnet Burst*
-patch=1,EE,21CDD168,extended,YYYYXXXX //Counterguard*
-patch=1,EE,21CDD180,extended,YYYYXXXX //Auto Valor*
-patch=1,EE,21CDD198,extended,YYYYXXXX //Auto Wisdom*
-patch=1,EE,21CDD1B0,extended,YYYYXXXX //Auto Limit*
-patch=1,EE,21CDD1C8,extended,YYYYXXXX //Auto Master*
-patch=1,EE,21CDD1E0,extended,YYYYXXXX //Auto Final*
-patch=1,EE,21CDD1F8,extended,YYYYXXXX //Auto Summon*
-patch=1,EE,21CDD210,extended,YYYYXXXX //Donald Fire*
-patch=1,EE,21CDD228,extended,YYYYXXXX //Donald Blizzard*
-patch=1,EE,21CDD240,extended,YYYYXXXX //Donald Thunder*
-patch=1,EE,21CDD258,extended,YYYYXXXX //Donald Cure*
-patch=1,EE,21CDD270,extended,YYYYXXXX //Goofy Tornado*
-patch=1,EE,21CDD288,extended,YYYYXXXX //Goofy Bash*
-patch=1,EE,21CDD2A0,extended,YYYYXXXX //Goofy Turbo*
-patch=1,EE,21CDD2B8,extended,YYYYXXXX //Slash Frenzy*
-patch=1,EE,21CDD2D0,extended,YYYYXXXX //Quickplay*
-patch=1,EE,21CDD2E8,extended,YYYYXXXX //Divider*
-patch=1,EE,21CDD300,extended,YYYYXXXX //Healing Water*
-patch=1,EE,21CDD318,extended,YYYYXXXX //Furious Shout*
-patch=1,EE,21CDD330,extended,YYYYXXXX //Ferocious Rush*
-patch=1,EE,21CDD348,extended,YYYYXXXX //Blazing Fury*
-patch=1,EE,21CDD360,extended,YYYYXXXX //Icy Terror*
-patch=1,EE,21CDD378,extended,YYYYXXXX //Bolts of Sorrow*
-patch=1,EE,21CDD390,extended,YYYYXXXX //Mushu Fire*
-patch=1,EE,21CDD3A8,extended,YYYYXXXX //Flametongue*
-patch=1,EE,21CDD3C0,extended,YYYYXXXX //Dark Aura*
-patch=1,EE,21CDD3D8,extended,YYYYXXXX //Dark Shield*
-patch=1,EE,21CDD3F0,extended,YYYYXXXX //Cure Potion*
-patch=1,EE,21CDD408,extended,YYYYXXXX //Fierce Claw*
-patch=1,EE,21CDD420,extended,YYYYXXXX //Groundshaker*
-patch=1,EE,21CDD438,extended,YYYYXXXX //Healing Herb*
-patch=1,EE,21CDD450,extended,YYYYXXXX //No Mercy*
-patch=1,EE,21CDD468,extended,YYYYXXXX //Rain Storm*
-patch=1,EE,21CDD480,extended,YYYYXXXX //Bone Smash*
-patch=1,EE,21CDD498,extended,YYYYXXXX //Scouting Disk*
-patch=1,EE,21CDD4B0,extended,YYYYXXXX //Slow 2*
-patch=1,EE,21CDD4C8,extended,YYYYXXXX //Slow 3*
-patch=1,EE,21CDD4E0,extended,YYYYXXXX //Pulsing Thunder*
-patch=1,EE,21CDD4F8,extended,YYYYXXXX //Trinity Limit*
-patch=1,EE,21CDD510,extended,YYYYXXXX //Fantasia (Comet)*
-patch=1,EE,21CDD528,extended,YYYYXXXX //Flare Force (Duck Flare)*
-patch=1,EE,21CDD540,extended,YYYYXXXX //Tornado Fusion (Whirli-Goof)*
-patch=1,EE,21CDD558,extended,YYYYXXXX //Teamwork (Knocksmash)*
-patch=1,EE,21CDD570,extended,YYYYXXXX //Trick Fantasy (Speedster)*
-patch=1,EE,21CDD588,extended,YYYYXXXX //Overdrive (Bushido)*
-patch=1,EE,21CDD5A0,extended,YYYYXXXX //Howling Moon (Twin Howl)*
-patch=1,EE,21CDD5B8,extended,YYYYXXXX //Applause, Applause (Dance Call)*
-patch=1,EE,21CDD5D0,extended,YYYYXXXX //Dragonblaze (Red Rocket)*
-patch=1,EE,21CDD5E8,extended,YYYYXXXX //Eternal Session (Session)*
-patch=1,EE,21CDD600,extended,YYYYXXXX //King's Pride (Wildcat)*
-patch=1,EE,21CDD618,extended,YYYYXXXX //Treasure Isle (Bluff)*
-patch=1,EE,21CDD630,extended,YYYYXXXX //Complete Compilement (Setup)*
-patch=1,EE,21CDD648,extended,YYYYXXXX //Scan*
-patch=1,EE,21CDD660,extended,YYYYXXXX //Aerial Recovery*
-patch=1,EE,21CDD678,extended,YYYYXXXX //Combo Master*
-patch=1,EE,21CDD690,extended,YYYYXXXX //Combo Plus*
-patch=1,EE,21CDD6A8,extended,YYYYXXXX //Air Combo Plus*
-patch=1,EE,21CDD6C0,extended,YYYYXXXX //Combo Boost*
-patch=1,EE,21CDD6D8,extended,YYYYXXXX //Air Combo Boost*
-patch=1,EE,21CDD6F0,extended,YYYYXXXX //Reaction Boost*
-patch=1,EE,21CDD708,extended,YYYYXXXX //Finishing Plus*
-patch=1,EE,21CDD720,extended,YYYYXXXX //Negative Combo*
-patch=1,EE,21CDD738,extended,YYYYXXXX //Berserk Charge*
-patch=1,EE,21CDD750,extended,YYYYXXXX //Damage Drive*
-patch=1,EE,21CDD768,extended,YYYYXXXX //Drive Boost*
-patch=1,EE,21CDD780,extended,YYYYXXXX //Form Boost*
-patch=1,EE,21CDD798,extended,YYYYXXXX //Summon Boost*
-patch=1,EE,21CDD7B0,extended,YYYYXXXX //Combination Boost*
-patch=1,EE,21CDD7C8,extended,YYYYXXXX //Experience Boost*
-patch=1,EE,21CDD7E0,extended,YYYYXXXX //Leaf Bracer*
-patch=1,EE,21CDD7F8,extended,YYYYXXXX //Magic Lock-On*
-patch=1,EE,21CDD810,extended,YYYYXXXX //Light & Darkness*
-patch=1,EE,21CDD828,extended,YYYYXXXX //Draw*
-patch=1,EE,21CDD840,extended,YYYYXXXX //Jackpot*
-patch=1,EE,21CDD858,extended,YYYYXXXX //Lucky Lucky*
-patch=1,EE,21CDD870,extended,YYYYXXXX //Drive Converter*
-patch=1,EE,21CDD888,extended,YYYYXXXX //Fire Boost*
-patch=1,EE,21CDD8A0,extended,YYYYXXXX //Blizzard Boost*
-patch=1,EE,21CDD8B8,extended,YYYYXXXX //Thunder Boost*
-patch=1,EE,21CDD8D0,extended,YYYYXXXX //Item Boost*
-patch=1,EE,21CDD8E8,extended,YYYYXXXX //MP Rage*
-patch=1,EE,21CDD900,extended,YYYYXXXX //MP Haste*
-patch=1,EE,21CDD918,extended,YYYYXXXX //MP Hastera*
-patch=1,EE,21CDD930,extended,YYYYXXXX //MP Hastega*
-patch=1,EE,21CDD948,extended,YYYYXXXX //Defender*
-patch=1,EE,21CDD960,extended,YYYYXXXX //Damage Control*
-patch=1,EE,21CDD978,extended,YYYYXXXX //Second Chance*
-patch=1,EE,21CDD990,extended,YYYYXXXX //Once More*
-patch=1,EE,21CDD9A8,extended,YYYYXXXX //No Experience*
-patch=1,EE,21CDD9C0,extended,YYYYXXXX //Auto Limit*
-patch=1,EE,21CDD9D8,extended,YYYYXXXX //Auto Change*
-patch=1,EE,21CDD9F0,extended,YYYYXXXX //Hyper Healing*
-patch=1,EE,21CDDA08,extended,YYYYXXXX //Auto Healing*
-patch=1,EE,21CDDA20,extended,YYYYXXXX //Protect*
-patch=1,EE,21CDDA38,extended,YYYYXXXX //Protectra*
-patch=1,EE,21CDDA50,extended,YYYYXXXX //Protectga*
 ```
 
 ## Armors
@@ -954,66 +702,6 @@ patch=1,EE,21CDE050,extended,YYYYXXXX //Full Bloom
 patch=1,EE,21CDE068,extended,YYYYXXXX //Full Bloom+
 patch=1,EE,21CDE080,extended,YYYYXXXX //Draw Ring
 patch=1,EE,21CDE098,extended,YYYYXXXX //Lucky Ring
-```
-
-## Maps
-
-```
-patch=1,EE,21CDE0B0,extended,YYYYXXXX //Navigational Map*
-patch=1,EE,21CDE0C8,extended,YYYYXXXX //Castle Map*
-patch=1,EE,21CDE0E0,extended,YYYYXXXX //Basement Map*
-patch=1,EE,21CDE0F8,extended,YYYYXXXX //Castle Walls Map*
-patch=1,EE,21CDE110,extended,YYYYXXXX //Coliseum Map*
-patch=1,EE,21CDE128,extended,YYYYXXXX //Underworld Map*
-patch=1,EE,21CDE140,extended,YYYYXXXX //Caverns Map*
-patch=1,EE,21CDE158,extended,YYYYXXXX //Palace Map*
-patch=1,EE,21CDE170,extended,YYYYXXXX //Encampment Area Map*
-patch=1,EE,21CDE188,extended,YYYYXXXX //Village Area Map*
-patch=1,EE,21CDE1A0,extended,YYYYXXXX //Cornerstone Hill Map*
-patch=1,EE,21CDE1B8,extended,YYYYXXXX //Window of Time Map 1*
-patch=1,EE,21CDE1D0,extended,YYYYXXXX //Window of Time Map 2*
-patch=1,EE,21CDE1E8,extended,YYYYXXXX //Lilliput Map*
-patch=1,EE,21CDE200,extended,YYYYXXXX //Building Site Map*
-patch=1,EE,21CDE218,extended,YYYYXXXX //Mickey's House Map*
-patch=1,EE,21CDE230,extended,YYYYXXXX //Disney Castle Map*
-patch=1,EE,21CDE248,extended,YYYYXXXX //Halloween Town Map*
-patch=1,EE,21CDE260,extended,YYYYXXXX //Christmas Town Map*
-patch=1,EE,21CDE278,extended,YYYYXXXX //Curly Hill Map*
-patch=1,EE,21CDE290,extended,YYYYXXXX //Agrabah Map*
-patch=1,EE,21CDE2A8,extended,YYYYXXXX //Cave of Wonders Map*
-patch=1,EE,21CDE2C0,extended,YYYYXXXX //Ruins Map*
-patch=1,EE,21CDE2D8,extended,YYYYXXXX //Naval Map*
-patch=1,EE,21CDE2F0,extended,YYYYXXXX //The Interceptor Map*
-patch=1,EE,21CDE308,extended,YYYYXXXX //The Black Pearl Map*
-patch=1,EE,21CDE320,extended,YYYYXXXX //Isla de Muerta Map*
-patch=1,EE,21CDE338,extended,YYYYXXXX //Ship Graveyard Map*
-patch=1,EE,21CDE350,extended,YYYYXXXX //Pride Rock Map*
-patch=1,EE,21CDE368,extended,YYYYXXXX //Oasis Map*
-patch=1,EE,21CDE380,extended,YYYYXXXX //Savannah Map*
-patch=1,EE,21CDE398,extended,YYYYXXXX //Undersea Kingdom Map*
-patch=1,EE,21CDE3B0,extended,YYYYXXXX //Starry Hill Map*
-patch=1,EE,21CDE3C8,extended,YYYYXXXX //100 Acre Wood Map*
-patch=1,EE,21CDE3E0,extended,YYYYXXXX //Rabbit's Howse Map*
-patch=1,EE,21CDE3F8,extended,YYYYXXXX //Piglet's Howse Map*
-patch=1,EE,21CDE410,extended,YYYYXXXX //Kanga's Howse Map*
-patch=1,EE,21CDE428,extended,YYYYXXXX //Spooky Cave Map*
-patch=1,EE,21CDE440,extended,YYYYXXXX //Marketplace Map*
-patch=1,EE,21CDE458,extended,YYYYXXXX //Castle Perimeter Map*
-patch=1,EE,21CDE470,extended,YYYYXXXX //The Great Maw Map*
-patch=1,EE,21CDE488,extended,YYYYXXXX //Depths of Remembrance Map*
-patch=1,EE,21CDE4A0,extended,YYYYXXXX //Dark Remembrance Map*
-patch=1,EE,21CDE4B8,extended,YYYYXXXX //Garden of Assemblage Map*
-patch=1,EE,21CDE4D0,extended,YYYYXXXX //Pit Cell Area Map*
-patch=1,EE,21CDE4E8,extended,YYYYXXXX //I/O Tower Map*
-patch=1,EE,21CDE500,extended,YYYYXXXX //Central Computer Core Map*
-patch=1,EE,21CDE518,extended,YYYYXXXX //Solar Sailer Simulator Map*
-patch=1,EE,21CDE530,extended,YYYYXXXX //Twilight Town Map*
-patch=1,EE,21CDE548,extended,YYYYXXXX //Sunset Hill Map*
-patch=1,EE,21CDE560,extended,YYYYXXXX //Mansion Map*
-patch=1,EE,21CDE578,extended,YYYYXXXX //DH Map*
-patch=1,EE,21CDE590,extended,YYYYXXXX //Tower Map*
-patch=1,EE,21CDE5A8,extended,YYYYXXXX //Dark City Map*
-patch=1,EE,21CDE5C0,extended,YYYYXXXX //Castle That Never Was Map*
 ```
 
 ## Keyblades

@@ -4,7 +4,7 @@ Used for Hollow Bastion and Twilight Town expanded offers.
 
 | Address | Value | Shop                                                     |
 |---------|------:|----------------------------------------------------------|
-| 032DEC5 |     2 | Wallace's Item Shop (Twilight Town)                      |
+| 032DEC5 |     2 | Wallace's Weapon Shop (Twilight Town)                    |
 | 032DEC5 |     4 | Biggs' Armor Shop (Twilight Town)                        |
 | 032DEC5 |     8 | Jessie's Accessory Shop (Twilight Town)                  |
 | 032DEC5 |    10 | Wantz's Item Shop (Twilight Town)                        |

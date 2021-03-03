@@ -34,10 +34,12 @@ AAAA is a bitmask.
 |    8  | Titan                |
 |   10  | Goddess of Fate      |
 |   20  | Pain & Panic Paradox |
+|   40  | ??? (Default)        |
 |   80  | Titan Paradox        |
 |  100  | Hades Paradox        |
 |  200  | Cerberus             |
 |  400  | Cerberus Paradox     |
+|  800  | ??? (Default)        |
 
 Notes:
 - Entering a menu without any available options crashes the game.

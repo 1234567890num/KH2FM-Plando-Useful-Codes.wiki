@@ -40,6 +40,10 @@ AAAA is a bitmask.
 |  200  | Cerberus             |
 |  400  | Cerberus Paradox     |
 |  800  | ??? (Default)        |
+| 1000  | ??? (Default)        |
+| 2000  | ??? (Default)        |
+| 4000  | ??? (Default)        |
+| 8000  | ??? (Default)        |
 
 Notes:
 - Entering a menu without any available options crashes the game.

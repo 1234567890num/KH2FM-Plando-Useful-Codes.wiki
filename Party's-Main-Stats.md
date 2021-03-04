@@ -120,3 +120,5 @@ Note: Sora and Mickey's AI shouldn't affect anything. Ally Mickey's AI should be
 | 1D177D0 | Lion Sora           |
 | 1D17850 | Dual-Wield Roxas    |
 | 1D17DD0 | Sora (Critical)     |
+
+Note: Starting stuff will be equipped if it's a battle consumable and put into inventory otherwise. Abilities will be equipped if the value 0x8000 is added (see above note).

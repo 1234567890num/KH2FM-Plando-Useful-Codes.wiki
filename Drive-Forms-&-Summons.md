@@ -222,13 +222,13 @@ Notes:
 
 # Drive Forms' Stats
 
-| Offset | Type      | Content       |
-|:------:|-----------|---------------|
-|    0   | Short     | 2nd Keyblade  |
-|    2   | Byte      | Form Level    |
-|    3   | Byte      | ???           |
-|    4   | Int       | Form EXP      |
-|    8   | Short[24] | Ability Slots |
+| Offset | Type      | Content      |
+|:------:|-----------|--------------|
+|    0   | Short     | 2nd Keyblade |
+|    2   | Byte      | Form Level   |
+|    3   | Byte      | ???          |
+|    4   | Int       | Form EXP     |
+|    8   | Short[24] | Abilities    |
 
 | Address | Form        |
 |---------|-------------|

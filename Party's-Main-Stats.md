@@ -79,6 +79,8 @@ Notes:
 
 Note: Sora and Mickey's AI shouldn't affect anything. Ally Mickey's AI should be completely separate Playable Mickey's.
 
+---
+
 # Starting Stats
 
 | Offset | Type      | Content         |

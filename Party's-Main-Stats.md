@@ -103,13 +103,13 @@ Note: Sora and Mickey's AI shouldn't affect anything. Ally Mickey's AI should be
 | 1D16F50 | Goofy               |
 | 1D16FD0 | Mickey              |
 | 1D17050 | Auron               |
-| 1D170D0 | Mulan (Initial)     |
+| 1D170D0 | Mulan               |
 | 1D17150 | Aladdin             |
 | 1D171D0 | Jack Sparrow        |
 | 1D17250 | Beast               |
 | 1D172D0 | Jack Skellington    |
 | 1D17350 | Simba               |
-| 1D173D0 | Tron (Initial)      |
+| 1D173D0 | Tron                |
 | 1D17450 | Riku                |
 | 1D174D0 | Valor Form          |
 | 1D17550 | Wisdom Form         |

@@ -1351,7 +1351,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **3A.** Undead Pirates Battle (Protect the Medallion)
 - **51.** The True Form of the Blood Pact
 
-## 10.08. Isla de Muerta: Rock Face
+## 10.08. Isla de Muerta: Rock Face (1st Visit with The Interceptor)
 - **03.** To the Island of Death
 - **04.** Each to His Own World
 
@@ -1381,7 +1381,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 
 ## 10.0F. Ship Graveyard: Seadrift Row
 
-## 10.10. Isla de Muerta: Rock Face
+## 10.10. Isla de Muerta: Rock Face (2nd Visit)
 
 ## 10.11. Isla de Muerta: Treasure Heap
 - **01.** What Happened On the Island?
@@ -1411,7 +1411,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **52.** Showdown With the Grim Reaper
 - **54.** The Legendary Pirate, Jack Sparrow
 
-## 10.19. Isla de Muerta: Rock Face
+## 10.19. Isla de Muerta: Rock Face (1st Visit with The Black Pearl)
 - **53.** The Plan to Rescue Elizabeth
 
 # 11. Space Paranoids

@@ -1,24 +1,3 @@
-# Starting Abilities
-
-```
-//Sora's Critical Starting Abilities
-patch=1,EE,11D18DDC,extended,0000XXXX //Finishing Plus
-patch=1,EE,11D18DDE,extended,0000XXXX //Reaction Boost
-patch=1,EE,11D18DE0,extended,0000XXXX //MP Hastera
-patch=1,EE,11D18DE2,extended,0000XXXX //No Experience
-patch=1,EE,11D18DE4,extended,0000XXXX //Lucky Lucky
-patch=1,EE,11D18DE6,extended,0000XXXX //Lucky Lucky
-patch=1,EE,11D18DE8,extended,0000XXXX //Draw
-
-//Donald's Starting Abilities
-patch=1,EE,11D16EE0,extended,0000XXXX //Donald Thunder
-patch=1,EE,11D16EE2,extended,0000XXXX //Donald Cure
-
-//Goofy's Starting Abilities
-patch=1,EE,11D16F62,extended,0000XXXX //Goofy Bash
-patch=1,EE,11D16F64,extended,0000XXXX //Item Boost
-```
-
 # Settings
 
 ```

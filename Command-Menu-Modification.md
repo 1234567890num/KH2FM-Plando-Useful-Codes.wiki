@@ -92,6 +92,8 @@ Notes:
 - Changing a Limit's value into another Limit's will change the name but still do the same action.
 - Editing the values for items causes party members, Chicken Little, and Genie to be unable to use them. Might also affect party's restorative skills too.
 
+---
+
 # Command Menu Page Modifier
 
 ```
@@ -127,6 +129,8 @@ patch=1,EE,01C5FFD4,extended,0000000Y //0 for Page 1, 6 for Page 2
 ```
 
 Note: Technically it is possible to fix other menus into the main menu this way, but it's too buggy.
+
+---
 
 # Force Cursor in a Slot
 

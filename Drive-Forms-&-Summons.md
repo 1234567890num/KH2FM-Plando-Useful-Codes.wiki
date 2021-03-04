@@ -222,36 +222,13 @@ Notes:
 
 # Drive Forms' Stats
 
-| Offset | Type  | Content      |
-|:------:|-------|--------------|
-|    0   | Short | 2nd Keyblade |
-|    2   | Byte  | Form Level   |
-|    3   | Byte  | ???          |
-|    4   | Int   | Form EXP     |
-|    8   | Short | Ability 1    |
-|    A   | Short | Ability 2    |
-|    C   | Short | Ability 3    |
-|    E   | Short | Ability 4    |
-|   10   | Short | Ability 5    |
-|   12   | Short | Ability 6    |
-|   14   | Short | Ability 7    |
-|   16   | Short | Ability 8    |
-|   18   | Short | Ability 9    |
-|   1A   | Short | Ability 10   |
-|   1C   | Short | Ability 11   |
-|   1E   | Short | Ability 12   |
-|   20   | Short | Ability 13   |
-|   22   | Short | Ability 14   |
-|   24   | Short | Ability 15   |
-|   26   | Short | Ability 16   |
-|   28   | Short | Ability 17   |
-|   2A   | Short | Ability 18   |
-|   2C   | Short | Ability 19   |
-|   2E   | Short | Ability 20   |
-|   30   | Short | Ability 21   |
-|   32   | Short | Ability 22   |
-|   34   | Short | Ability 23   |
-|   36   | Short | Ability 24   |
+| Offset | Type      | Content       |
+|:------:|-----------|---------------|
+|    0   | Short     | 2nd Keyblade  |
+|    2   | Byte      | Form Level    |
+|    3   | Byte      | ???           |
+|    4   | Int       | Form EXP      |
+|    8   | Short[24] | Ability Slots |
 
 | Address | Form        |
 |---------|-------------|

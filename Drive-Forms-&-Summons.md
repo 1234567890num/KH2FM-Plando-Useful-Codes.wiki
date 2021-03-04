@@ -331,7 +331,7 @@ patch=1,EE,1032EF18,extended,0000XXXX //Skill 7 (Final Arts)
 patch=1,EE,1032EF1A,extended,0000XXXX //Skill 8 (Crime & Punishment)
 patch=1,EE,1032EF1C,extended,0000XXXX //Skill 9 (MP Haste)
 
-//Anti-Form
+//Anti Form
 patch=1,EE,1032EF44,extended,0000XXXX //Skill 1 (Anti Glide?)
 patch=1,EE,1032EF46,extended,0000XXXX //Skill 2 (Side Spin?)
 patch=1,EE,1032EF48,extended,0000XXXX //Skill 3 (No Experience)
@@ -346,7 +346,7 @@ patch=1,EE,1032EF86,extended,0000XXXX //Skill 6 (Combo Upper)
 patch=1,EE,1032EF88,extended,0000XXXX //Skill 7 (Aerial Impulse)
 patch=1,EE,1032EF8C,extended,0000XXXX //Skill 8 (Retaliating Smash)
 
-//Dual Wielding Roxas
+//Dual-Wield Roxas
 patch=1,EE,1032F024,extended,0000XXXX //Skill 1 (Scan)
 patch=1,EE,1032F026,extended,0000XXXX //Skill 2 (Item Boost)
 patch=1,EE,1032F028,extended,0000XXXX //Skill 3 (Defender)

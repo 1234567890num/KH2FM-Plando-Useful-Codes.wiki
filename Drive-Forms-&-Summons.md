@@ -193,24 +193,24 @@ patch=1,EE,01D1A34D,extended,000000FF // Rank 3 Anti Form Chance (%) (Default 0%
 
 Note: The "Remove Growth Ability Rewards" code uses the immediate unused ability slot.
 
-| Slot | Valor Form        | Wisdom Form       | Limit Form       | Master Form    | Final Form         | Anti Form     | Lion Sora         | Dual-Wield Roxas |
-|:----:|-------------------|-------------------|------------------|----------------|--------------------|---------------|-------------------|------------------|
-|   1  | High Jump         | Quick Run         | Dodge Roll       | Aerial Dodge   | Glide              | Anti Glide?   | Combo Plus        | Scan             |
-|   2  | Brave Shot        | Wisdom Shot       | Sonic Rave       | Master Srike   | Auto Assault       | Side Spin?    | Combo Plus        | Item Boost       |
-|   3  | Brave Beat        | Mobile Action     | Ars Arcanum      | Disaster       | Mobile Action      | No Experience | Air Combo Plus    | Defender         |
-|   4  | Sonic Strike      | Magic Haste       | Strike Raid      | Master Magic   | Synch Blade        |               | Air Combo Plus    | Second Chance    |
-|   5  | Sonic End         | Magic Spice       | Ragnarok         | Synch Blade    | Final Arcana       |               | Finishing Blast   | Once More        |
-|   6  | Over the Horizon  | Retaliating Slash | Zantetsuken      | Endless Magic  | Final Strike       |               | Combo Upper       | Damage Control   |
-|   7  | Omega Finale      | MP Hastega        | Ripple Drive     | MP Hastera     | Final Arts         |               | Aerial Impulse    | Damage Control   |
-|   8  | Retaliating Slash | MP Hastega        | Hurricane Period | Air Combo Plus | Crime & Punishment |               | Retaliating Smash |                  |
-|   9  | Synch Blade       |                   | Zantetsu Counter | Air Combo Plus | MP Haste           |               |                   |                  |
-|  10  | Combo Plus        |                   | Reflect Combo    | Draw           |                    |               |                   |                  |
-|  11  | Air Combo Plus    |                   | HP Gain          | Draw           |                    |               |                   |                  |
-|  12  |                   |                   | Guard            |                |                    |               |                   |                  |
-|  13  |                   |                   | Slapshot         |                |                    |               |                   |                  |
-|  14  |                   |                   | Slide Dash       |                |                    |               |                   |                  |
-|  15  |                   |                   | Aerial Sweep     |                |                    |               |                   |                  |
-|  16  |                   |                   | MP Rage          |                |                    |               |                   |                  |
-|  17  |                   |                   | Draw             |                |                    |               |                   |                  |
-|  18  |                   |                   | Lucky Lucky      |                |                    |               |                   |                  |
-|  19  |                   |                   | MP Haste         |                |                    |               |                   |                  |
+| Slot | Valor Form        | Wisdom Form       | Limit Form       | Master Form    | Final Form         | Anti Form      | Lion Sora         | Dual-Wield Roxas |
+|:----:|-------------------|-------------------|------------------|----------------|--------------------|----------------|-------------------|------------------|
+|   1  | High Jump         | Quick Run         | Dodge Roll       | Aerial Dodge   | Glide              | Anti Glide?    | Combo Plus        | Scan             |
+|   2  | Brave Shot        | Wisdom Shot       | Sonic Rave       | Master Srike   | Auto Assault       | Side Spin?     | Combo Plus        | Item Boost       |
+|   3  | Brave Beat        | Mobile Action     | Ars Arcanum      | Disaster       | Mobile Action      | No Experience  | Air Combo Plus    | Defender         |
+|   4  | Sonic Strike      | Magic Haste       | Strike Raid      | Master Magic   | Synch Blade        |                | Air Combo Plus    | Second Chance    |
+|   5  | Sonic End         | Magic Spice       | Ragnarok         | Synch Blade    | Final Arcana       | <b>Mickey</b>  | Finishing Blast   | Once More        |
+|   6  | Over the Horizon  | Retaliating Slash | Zantetsuken      | Endless Magic  | Final Strike       | Air Combo Plus | Combo Upper       | Damage Control   |
+|   7  | Omega Finale      | MP Hastega        | Ripple Drive     | MP Hastera     | Final Arts         | Scan           | Aerial Impulse    | Damage Control   |
+|   8  | Retaliating Slash | MP Hastega        | Hurricane Period | Air Combo Plus | Crime & Punishment |                | Retaliating Smash |                  |
+|   9  | Synch Blade       |                   | Zantetsu Counter | Air Combo Plus | MP Haste           |                |                   |                  |
+|  10  | Combo Plus        |                   | Reflect Combo    | Draw           |                    |                |                   |                  |
+|  11  | Air Combo Plus    |                   | HP Gain          | Draw           |                    |                |                   |                  |
+|  12  |                   |                   | Guard            |                |                    |                |                   |                  |
+|  13  |                   |                   | Slapshot         |                |                    |                |                   |                  |
+|  14  |                   |                   | Slide Dash       |                |                    |                |                   |                  |
+|  15  |                   |                   | Aerial Sweep     |                |                    |                |                   |                  |
+|  16  |                   |                   | MP Rage          |                |                    |                |                   |                  |
+|  17  |                   |                   | Draw             |                |                    |                |                   |                  |
+|  18  |                   |                   | Lucky Lucky      |                |                    |                |                   |                  |
+|  19  |                   |                   | MP Haste         |                |                    |                |                   |                  |

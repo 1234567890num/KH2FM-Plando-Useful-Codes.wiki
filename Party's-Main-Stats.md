@@ -121,7 +121,7 @@ Note: Sora and Mickey's AI shouldn't affect anything. Ally Mickey's AI should be
 | 1D17750 | Anti Form           |
 | 1D177D0 | Lion Sora           |
 | 1D17850 | Dual-Wield Roxas    |
-| 1D17DD0 | Sora (Critical)     |
+| 1D18DD0 | Sora (Critical)     |
 
 Notes:
 - Enable Flag = 0 if enabled, 1 if disabled, 7 if Critical only.

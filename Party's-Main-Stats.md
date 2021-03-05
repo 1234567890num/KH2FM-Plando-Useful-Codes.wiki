@@ -83,20 +83,20 @@ Note: Sora and Mickey's AI shouldn't affect anything. Ally Mickey's AI should be
 
 # Starting Stats
 
-| Offset | Type      | Content         |
-|:------:|-----------|-----------------|
-|    0   | Short     | Enable Flag     |
-|    2   | Byte      | Character ID    |
-|    3   | Byte      | HP              |
-|    4   | Byte      | MP              |
-|    5   | Byte      | AP Boosts       |
-|    6   | Byte      | Power Boosts    |
-|    7   | Byte      | Magic Boosts    |
-|    8   | Byte      | Defense Boosts  |
-|    9   | Byte      | Armor Slots     |
-|    A   | Byte      | Accessory Slots |
-|    B   | Byte      | Item Slots      |
-|    C   | Short[32] | Starting Stuff  |
+| Offset | Type      | Content                    |
+|:------:|-----------|----------------------------|
+|    0   | Short     | Enable Flag                |
+|    2   | Byte      | Character ID               |
+|    3   | Byte      | HP                         |
+|    4   | Byte      | MP                         |
+|    5   | Byte      | AP Boosts                  |
+|    6   | Byte      | Power Boosts               |
+|    7   | Byte      | Magic Boosts               |
+|    8   | Byte      | Defense Boosts             |
+|    9   | Byte      | Armor Slots                |
+|    A   | Byte      | Accessory Slots            |
+|    B   | Byte      | Item Slots                 |
+|    C   | Short[32] | Starting Items & Abilities |
 
 | Address | Character           |
 |---------|---------------------|

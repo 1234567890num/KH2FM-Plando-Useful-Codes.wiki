@@ -199,7 +199,7 @@ Note: The "Remove Growth Ability Rewards" code uses the immediate unused ability
 |   2  | Brave Shot        | Wisdom Shot       | Sonic Rave       | Master Srike   | Auto Assault       | Side Spin?     | Combo Plus        | Item Boost       |
 |   3  | Brave Beat        | Mobile Action     | Ars Arcanum      | Disaster       | Mobile Action      | No Experience  | Air Combo Plus    | Defender         |
 |   4  | Sonic Strike      | Magic Haste       | Strike Raid      | Master Magic   | Synch Blade        |                | Air Combo Plus    | Second Chance    |
-|   5  | Sonic End         | Magic Spice       | Ragnarok         | Synch Blade    | Final Arcana       | <b>Mickey</b>  | Finishing Blast   | Once More        |
+|   5  | Sonic End         | Magic Spice       | Ragnarok         | Synch Blade    | Final Arcana       | **Mickey**     | Finishing Blast   | Once More        |
 |   6  | Over the Horizon  | Retaliating Slash | Zantetsuken      | Endless Magic  | Final Strike       | Air Combo Plus | Combo Upper       | Damage Control   |
 |   7  | Omega Finale      | MP Hastega        | Ripple Drive     | MP Hastera     | Final Arts         | Scan           | Aerial Impulse    | Damage Control   |
 |   8  | Retaliating Slash | MP Hastega        | Hurricane Period | Air Combo Plus | Crime & Punishment |                | Retaliating Smash |                  |

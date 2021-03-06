@@ -52,7 +52,7 @@ Note: Value above 2 are untested but doesn't appear in the game.
 
 # Image ID
 
-Those with stars are added by GoA and are not in vanilla.
+Italicized entries are added by GoA and are not in vanilla.
 
 | ID   | Image                 |
 |------|-----------------------|

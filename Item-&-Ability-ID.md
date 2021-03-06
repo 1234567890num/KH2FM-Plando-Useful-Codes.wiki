@@ -179,9 +179,9 @@
 | 1CDCC04 | 006C | Glide LV3                   | Ability                   |
 | 1CDCC1C | 006D | Glide MAX                   | Ability                   |
 | 1CDCC34 | 0239 | Sonic Rave                  | Ability                   |
-| 1CDCC4C | 023A | Last Arcanum                | Ability                   |
+| 1CDCC4C | 023A | Ars Arcanum                 | Ability                   |
 | 1CDCC64 | 023B | Strike Raid                 | Ability                   |
-| 1CDCC7C | 023C | Infinity                    | Ability                   |
+| 1CDCC7C | 023C | Ragnarok                    | Ability                   |
 | 1CDCC94 | 023D | Zantetsuken                 | Ability                   |
 | 1CDCCAC | 023E | Ripple Drive                | Ability                   |
 | 1CDCCC4 | 023F | Hurricane Period            | Ability                   |

@@ -56,7 +56,7 @@ Italicized entries are added by GoA and are not in vanilla.
 
 | ID   | Image                 |
 |------|-----------------------|
-| 0000 | *Ability & FAKE*      |
+| 0000 | *Default*             |
 | 0001 | Potion                |
 | 0002 | Hi-Potion             |
 | 0003 | Mega-Potion           |

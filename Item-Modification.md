@@ -268,9 +268,9 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0117 | Serenity Crystal      |
 | 0118 | Orichalcum            |
 | 0119 | Orichalcum+           |
-| 0129 | *FAKE*                |
-| 012A | *Detection Saber*     |
-| 012B | *Frontier of Ultima*  |
+| 0129 | *Detection Saber*     |
+| 012A | *Frontier of Ultima*  |
+| 012B | *FAKE*                |
 | 012C | Two Become One        |
 | 012D | Winner's Proof        |
 | 012E | Save the Queen+       |

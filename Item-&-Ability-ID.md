@@ -157,7 +157,7 @@
 | 1CDC9F4 | 0233 | Limit Form                  | Form                      |
 | 1CDCA0C | 001F | Master Form                 | Form                      |
 | 1CDCA24 | 001D | Final Form                  | Form                      |
-| 1CDCA3C | 001E | Antiform                    | Form                      |
+| 1CDCA3C | 001E | Anti Form                   | Form                      |
 | 1CDCA54 | 005E | High Jump LV1               | Ability                   |
 | 1CDCA6C | 005F | High Jump LV2               | Ability                   |
 | 1CDCA84 | 0060 | High Jump LV3               | Ability                   |

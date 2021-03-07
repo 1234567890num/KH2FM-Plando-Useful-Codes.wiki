@@ -67,7 +67,15 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0009 | Drive Recovery        |
 | 000A | High Drive Recovery   |
 | 000B | Map                   |
-| 000C | Winner's Proof        |
+| 000C | *Action Ability*      |
+| 000D | *Growth Ability*      |
+| 000E | *Support Ability*     |
+| 000F | *DUMMY 23 (HP Up)*    |
+| 0010 | *DUMMY 24 (MP Up)*    |
+| 0011 | *DUMMY 25 (Drive Up)* |
+| 0012 | *DUMMY 26 (Armor Up)* |
+| 0013 | *DUMMY 27 (Acc Up)*   |
+| 0014 | *DUMMY 16 (Item Up)*  |
 | 0015 | Torn Pages            |
 | 0021 | Tent                  |
 | 0022 | Power Boost           |
@@ -309,9 +317,6 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0156 | Full Bloom            |
 | 0157 | Full Bloom+           |
 | 0158 | Executive's Ring      |
-| 015B | *Action Ability*      |
-| 015C | *Growth Ability*      |
-| 015D | *Support Ability*     |
 | 015E | Remembrance Shard     |
 | 015F | Remembrance Stone     |
 | 0160 | Remembrance Gem       |

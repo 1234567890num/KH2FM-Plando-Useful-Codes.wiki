@@ -255,7 +255,9 @@ Italicized entries are added by GoA and are not in vanilla.
 | 010A | Valor Form            |
 | 010B | Wisdom Form           |
 | 010C | Master Form           |
+| 010D | *Final Form*          |
 | 010E | Magic                 |
+| 010F | *Anti Form*           |
 | 0110 | Energy Shard          |
 | 0111 | Energy Stone          |
 | 0112 | Energy Gem            |
@@ -266,6 +268,9 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0117 | Serenity Crystal      |
 | 0118 | Orichalcum            |
 | 0119 | Orichalcum+           |
+| 0129 | *FAKE*                |
+| 012A | *Detection Saber*     |
+| 012B | *Frontier of Ultima*  |
 | 012C | Two Become One        |
 | 012D | Winner's Proof        |
 | 012E | Save the Queen+       |
@@ -290,6 +295,12 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0141 | Proof of Connection   |
 | 0142 | Proof of Nonexistence |
 | 0143 | Proof of Peace        |
+| 0144 | *Fire*                |
+| 0145 | *Blizzard*            |
+| 0146 | *Thunder*             |
+| 0147 | *Cure*                |
+| 0148 | *Magnet*              |
+| 0149 | *Reflect*             |
 | 014A | Shock Charm           |
 | 014B | Shock Charm+          |
 | 014C | Grand Ribbon          |
@@ -298,8 +309,6 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0156 | Full Bloom            |
 | 0157 | Full Bloom+           |
 | 0158 | Executive's Ring      |
-| 0159 | *Frontier of Ultima*  |
-| 015A | *Detection Saber*     |
 | 015B | *Action Ability*      |
 | 015C | *Growth Ability*      |
 | 015D | *Support Ability*     |
@@ -313,14 +322,6 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0165 | Tranquility Crystal   |
 | 0166 | Manifest Illusion     |
 | 0167 | Lost Illusion         |
-| 0168 | *Fire*                |
-| 0169 | *Blizzard*            |
-| 016A | *Thunder*             |
-| 016B | *Cure*                |
-| 016C | *Magnet*              |
-| 016D | *Reflect*             |
-| 0190 | *Final Form*          |
-| 0191 | *Anti Form*           |
 
 Note: Values not listed are either unused duplicate addresses or glitchy images.
 

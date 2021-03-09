@@ -21,7 +21,7 @@
 | 032D7C2 |     1 | ZZ_NEW_MICKEY_COME                             |
 | 032D7C2 |     2 | ZZ_ALL_WORLD_LV60                              |
 
-# World of Darkness
+# World of Darkness (End of Sea)
 
 | Address | Value | Flag                                           |
 |---------|------:|------------------------------------------------|
@@ -269,7 +269,7 @@
 | 032D81F |    40 | TT_FAKE_TT_FREE                                |
 | 032D81F |    80 | TT_MISTERY_C_OUT                               |
 
-# Destiny Islands
+# Destiny Island
 
 | Address | Value | Flag                                           |
 |---------|------:|------------------------------------------------|
@@ -729,7 +729,7 @@
 | 032D8CA |    80 | MU_113_OUT                                     |
 | 032D8CB |     1 | MU_FM_KINOKO_VEX_PLAYED                        |
 
-# 100 Acre Woods (Winnie the Pooh)
+# 100 Acre Wood (Winnie the Pooh)
 
 | Address | Value | Flag                                           |
 |---------|------:|------------------------------------------------|

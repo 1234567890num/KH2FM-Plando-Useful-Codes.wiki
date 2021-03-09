@@ -3,7 +3,7 @@
 ## Structure
 
 | Offset | Type  | Content          |
-|--------|-------|------------------|
+|:------:|-------|------------------|
 | 0      | Int   | EXP to Level Up  |
 | 4      | Byte  | Strength         |
 | 5      | Byte  | Magic            |
@@ -71,7 +71,7 @@ Begins at 1D10750 with 179 entries. Can be edited through GhosttheBoo's plandomi
 ## Structure
 
 | Offset | Type  | Content        |
-|--------|-------|----------------|
+|:------:|-------|----------------|
 | 0      | Byte  | Fight ID       |
 | 1      | Byte  | Character ID   |
 | 2      | Byte  | HP             |

@@ -315,7 +315,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 
 ## 02.21. Station of Calling
 
-## 02.22. Station of Awakening
+## 02.22. Station of Awakening (Twilight Thorn)
 - **01.** The Giant Foe
 - **9D.** Twilight Thorn Battle
 - **10C.** Roxas's Victory
@@ -596,13 +596,13 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **45.** Beast Battle
 - **6E.** Beast Comes Too
 
-## 05.04. Ballroom (Normal)
+## 05.04. Ballroom (Light)
 - **01.** Showdown in the Ballroom
 - **0A.** Uninvited Guests
 - **4A.** Nobody Wave Battle
 - **77.** What I Hold Dear
 
-## 05.05. Ballroom (Darkness)
+## 05.05. Ballroom (Dark)
 - **4E.** Shadow Stalker Battle
 - **4F.** Dark Thorn Battle
 - **71.** Dark Thorn
@@ -1155,13 +1155,13 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 ## 0C.03. Courtyard
 - **01.** Welcome to Disney Castle
 
-## 0C.04. The Hall of the Cornerstone (Darkness)
+## 0C.04. The Hall of the Cornerstone (Dark)
 - **01.** The Cornerstone of Light
 - **02.** The Mysterious Door
 - **03.** Into the Door
 - **36.** The Queen's Wish
 
-## 0C.05. The Hall of the Cornerstone (Normal)
+## 0C.05. The Hall of the Cornerstone (Light)
 - **01.** The Castle is Now Protected From the Peace
 - **02.** The Appearance of a Dark Portal
 
@@ -1552,7 +1552,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **86.** The Chamber of Repose (Theater Mode - Japanese)
 - **104.** The Chamber of Repose
 
-## 12.0A. Hall of Empty Melodies (Bottom Part)
+## 12.0A. Hall of Empty Melodies (Lower Level)
 - **01.** Together Again
 - **02.** Xigbar
 - **39.** Xigbar Battle (Normal)
@@ -1566,7 +1566,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **E7.** Xigbar (Theater Mode - Japanese)
 - **E8.** On Our Way (Theater Mode - Japanese)
 
-## 12.0B. Hall of Empty Melodies (Top Part)
+## 12.0B. Hall of Empty Melodies (Upper Level)
 - **01.** It's You!
 - **C1.** It's You! (Theater Mode - English)
 - **EA.** It's You! (Theater Mode - Japanese)
@@ -1654,7 +1654,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **F9.** A Grand Battle (Theater Mode - Japanese)
 - **FA.** Kairi's Voice (Theater Mode - Japanese)
 
-## 12.14. The World of Nothing
+## 12.14. The World of Nothing (Xemnas II)
 - **4A.** Xemnas II Battle (Normal)
 - **55.** The Final Battle
 - **62.** Xemnas II Battle (Data)
@@ -1665,7 +1665,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **102.** The Final Battle (Theater Mode - Japanese)
 - **103.** The Edge of Oblivion (Theater Mode - Japanese)
 
-## 12.15. Station of Awakening (Roxas Battle Area)
+## 12.15. Station of Awakening (Roxas)
 - **01.** Why Sora Was Chosen
 - **41.** Roxas Battle (Normal)
 - **63.** Roxas Battle (Data)
@@ -1677,34 +1677,34 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **DD.** Why Sora Was Chosen (Theater Mode - Japanese)
 - **DE.** Time to Sleep (Theater Mode - Japanese)
 
-## 12.16. The World of Nothing (Dragon Xemnas Battle Area)
+## 12.16. The World of Nothing (Dragon Xemnas)
 - **48.** Xemnas (Dragon Form) Battle
 
-## 12.17. The World of Nothing
+## 12.17. The World of Nothing (Armor Xemnas II)
 - **49.** Armor Xemnas II Battle
 - **54.** To End It All
 - **D8.** To End It All (Theater Mode - English)
 - **101.** To End It All (Theater Mode - Japanese)
 
-## 12.18. The World of Nothing
+## 12.18. The World of Nothing (Armor Xemnas I)
 - **47.** Armor Xemnas I Battle
 - **57.** Xemnas's Throne
 - **D5.** Xemnas's Throne (Theater Mode - English)
 - **FE.** Xemnas's Throne (Theater Mode - Japanese)
 
-## 12.19. The World of Nothing
+## 12.19. The World of Nothing (Core)
 - **46.** Energy Core Battle
 
-## 12.1A. The World of Nothing
+## 12.1A. The World of Nothing (Cylinders)
 - **45.** Cylinder Lasers Battle
 
-## 12.1B. The World of Nothing
+## 12.1B. The World of Nothing (Part I)
 - **4B.** Final Battle (Part I)
 - **5E.** In the City's Darkness
 - **D4.** In the City's Darkness (Theater Mode - English)
 - **FD.** In the City's Darkness (Theater Mode - Japanese)
 
-## 12.1C. The World of Nothing
+## 12.1C. The World of Nothing (Part II)
 - **44.** Final Battle (Part II)
 
 ## 12.1D. Altar of Naught (No Kingdom Hearts Moon)

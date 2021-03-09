@@ -342,7 +342,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **16E.** Axel's Atonement (Theater Mode) 
 - **16F.** His Last Words (Theater Mode)
 
-## 02.29. The Old Mansion (The Old Mansion Nobodies)
+## 02.29. The Old Mansion (Nobodies Fight)
 - **BA.** Nobody Waves Battle (With Mickey)
 
 # 03. Destiny Islands
@@ -501,7 +501,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **54.** "Everyone, Hang in There!"
 - **C4.** Hurry to the Castle Gate!
 
-## 04.14. Corridors (Corridors Enemies)
+## 04.14. Corridors (Heartless & Nobodies Fight)
 - **56.** Heartless and Nobody Waves Battle
 
 ## 04.15. Cavern of Remembrance: Depths

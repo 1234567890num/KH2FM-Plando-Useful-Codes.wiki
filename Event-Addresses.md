@@ -107,7 +107,7 @@ These values are updated when an event happens and the corresponding [story flag
 | 05       | 0F      | 032C31A | Bridge (Xaldin)                                            | Beast's Castle           |
 | 06       | 00      | 032C440 | The Coliseum                                               | Olympus Coliseum         |
 | 06       | 01      | 032C446 | Coliseum Gates (Intact)                                    | Olympus Coliseum         |
-| 06       | 02      | 032C44C | Coliseum Gates (Destroyed)                                 | Olympus Coliseum         |
+| 06       | 02      | 032C44C | Coliseum Gates (Destroyed) (Day)                           | Olympus Coliseum         |
 | 06       | 03      | 032C452 | Underworld Entrance                                        | Olympus Coliseum         |
 | 06       | 04      | 032C458 | Coliseum Foyer                                             | Olympus Coliseum         |
 | 06       | 05      | 032C45E | Valley of the Dead                                         | Olympus Coliseum         |
@@ -119,12 +119,12 @@ These values are updated when an event happens and the corresponding [story flag
 | 06       | 0B      | 032C482 | Underworld Caverns: Entrance                               | Olympus Coliseum         |
 | 06       | 0C      | 032C488 | The Lock                                                   | Olympus Coliseum         |
 | 06       | 0D      | 032C48E | The Underdrome                                             | Olympus Coliseum         |
-| 06       | 0E      | 032C494 | Coliseum Gates                                             | Olympus Coliseum         |
+| 06       | 0E      | 032C494 | Coliseum Gates (Destroyed) (Night)                         | Olympus Coliseum         |
 | 06       | 0F      | 032C49A | Cave of the Dead: Passage                                  | Olympus Coliseum         |
 | 06       | 10      | 032C4A0 | Underworld Caverns: The Lost Road                          | Olympus Coliseum         |
 | 06       | 11      | 032C4A6 | Underworld Caverns: Atrium                                 | Olympus Coliseum         |
-| 06       | 12      | 032C4AC | Coliseum Gates                                             | Olympus Coliseum         |
-| 06       | 13      | 032C4B2 | The Underdrome                                             | Olympus Coliseum         |
+| 06       | 12      | 032C4AC | Coliseum Gates (Hydra)                                     | Olympus Coliseum         |
+| 06       | 13      | 032C4B2 | The Underdrome (Hades)                                     | Olympus Coliseum         |
 | 07       | 00      | 032C5C0 | Agrabah                                                    | Agrabah                  |
 | 07       | 01      | 032C5C6 | Bazaar                                                     | Agrabah                  |
 | 07       | 02      | 032C5CC | The Peddler´s Shop                                         | Agrabah                  |

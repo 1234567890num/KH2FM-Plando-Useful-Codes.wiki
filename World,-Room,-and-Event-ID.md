@@ -239,7 +239,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **141.** Axel's Wrath
 - **16C.** The Entrance to Darkness
 
-## 02.14. Mansion: Basement Hall (In the Fire Wall)
+## 02.14. Mansion: Basement Hall (Axel II)
 - **89.** Axel II Battle (Normal)
 - **D3.** Data Axel Appears
 - **D4.** Data Axel Disappears
@@ -305,7 +305,7 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **99.** Heartless Waves Battle
 - **155.** The Worlds Remain Unchanged
 
-## 02.1F. Tower: Wayward Stairs I
+## 02.1F. Tower: Wayward Stairs (Lower Level)
 
 ## 02.20. Station of Serenity
 - **01.** Select Your Level Up Setup
@@ -328,9 +328,9 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 
 ## 02.25. Underground Concourse
 
-## 02.26. Tower: Wayward Stairs II
+## 02.26. Tower: Wayward Stairs (Middle Level)
 
-## 02.27. Tower: Wayward Stairs III
+## 02.27. Tower: Wayward Stairs (Upper Level)
 
 ## 02.28. Betwixt and Between
 - **01.** Ambushed

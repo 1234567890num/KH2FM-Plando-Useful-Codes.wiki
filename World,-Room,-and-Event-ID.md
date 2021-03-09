@@ -762,11 +762,11 @@ All you need to know is in most cases all 3 event IDs have the same value, which
 - **7B.** Demyx's Water Clones Battle
 - **103.** Regained Power
 
-## 06.12. Coliseum Gates (Hydra Battle Area)
+## 06.12. Coliseum Gates (Hydra)
 - **AB.** Hydra Battle
 - **F3.** Spoils of Battle
 
-## 06.13. Underdrome (Hades Battle Area)
+## 06.13. Underdrome (Hades)
 - **C9.** Hades Battle (Part I)
 - **CA.** Hades Battle (Part II)
 

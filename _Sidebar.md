@@ -24,6 +24,7 @@
   - [Party Composition](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party-Composition)
   - [World Availability](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World-Availability)
     - [Progress Flags](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Progress-Flags)
+    - [Event Addresses](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Event-Addresses)
   - [Minigames](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Minigames)
 - Miscellaneous
   - [BGM Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/BGM-Modification)

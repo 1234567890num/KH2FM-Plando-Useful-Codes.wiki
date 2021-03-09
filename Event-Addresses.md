@@ -1,4 +1,6 @@
-These are the addresses that saves the MAP, BTL, and EVT IDs. These are the values that will be used the next time you go into the room. These are also the values used for GoA loading.
+These are the addresses that saves the MAP, BTL, and EVT IDs. These are the values that will be used the next time you go into the room. These are also the values used as conditionals for GoA mod.
+
+These values are updated when an event happens and the corresponding [story flag](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Progress-Flags) is off. Hard to understand, but can be powerful if you do. ~~You can even force people to do Day 5 of STT or HB before SP2~~
 
 | Offset | Type  | Content    |
 |:------:|-------|------------|

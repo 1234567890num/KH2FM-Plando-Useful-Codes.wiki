@@ -1,4 +1,4 @@
-The world, room, map, battle, and event ID are written at 032BAE0, 032BAE1, 032BAE4, 032BAE6, and 032BAE8 respectively. Usually map, battle, and event IDs are all the same, in which case only 1 number will be listed. Otherwise all 3 would be listed.
+The World, Room, Map, Battle, and Event ID are written at 032BAE0, 032BAE1, 032BAE4, 032BAE6, and 032BAE8 respectively. Usually Map, Battle, and Event IDs are all the same, in which case only 1 number will be listed. Otherwise all 3 would be listed.
 
 # 01. World of Darkness
 ## 01.00. The Dark Margin

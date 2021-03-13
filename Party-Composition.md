@@ -84,7 +84,7 @@ These codes can be used to modify what the values above refers to by inputting n
 | Address | Party                                                  |
 |---------|--------------------------------------------------------|
 | 1CE0B68 | Default (Hooded Mickey)                                |
-| 1CE0B7C | Default (Normal Mickey)                                |
+| 1CE0B9C | Default (Normal Mickey)                                |
 | 1CE0BD0 | Default (Normal Mickey Again?)                         |
 | 1CE0C04 | Simulated Twilight Town                                |
 | 1CE0C38 | Simulated Twilight Town (DW Roxas)                     |

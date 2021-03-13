@@ -1,8 +1,4 @@
-The world ID is used at 032BAE0 and the room ID is used at 032BAE1. 032BAE2's value shows which door you came into the room from.
-
-Three event ID are used at 032BAE4, 032BAE6, and 032BAE8. They are taken from the MAP, BTL, and EVT subfile of the .ard files. They determine the spawning of party/barriers, enemies/bosses, and NPC/cutscenes respectively.
-
-All you need to know is in most cases all 3 event IDs have the same value, which is what's listed here.
+The world, room, map, battle, and event ID are written at 032BAE0, 032BAE1, 032BAE4, 032BAE6, and 032BAE8 respectively. Usually map, battle, and event IDs are all the same, in which case only 1 number will be listed. Otherwise all 3 would be listed.
 
 # 01. World of Darkness
 ## 01.00. The Dark Margin

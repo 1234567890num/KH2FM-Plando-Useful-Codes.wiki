@@ -1,3 +1,5 @@
+Note: Make sure to put a conditional for world and room IDs (spawn ID optional)
+
 ```
 //Seifer (Tutorial)
 patch=1,EE,11C36D8C,extended,0000????

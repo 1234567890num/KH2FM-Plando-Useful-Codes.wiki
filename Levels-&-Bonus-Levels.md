@@ -86,7 +86,7 @@ Begins at 1D10750 with 179 entries. Can be edited through GhosttheBoo's plandomi
 
 Notes:
 - Don't input more than 2 bonuses from each block.
-- Fight ID is different to Event ID.
+- Fight ID is different to Battle ID.
 
 ## Character ID
 
@@ -174,14 +174,14 @@ The address and value listed here is the bitmask flag for obtained status since 
 | 032F23D |     2 | 49 | Axel I                                |
 
 Notes:
-- This is NOT the same as Event ID.
+- This is NOT the same as Battle ID.
 - Values not listed above are all untested.
 
 ## Change an Event's Fight ID
 
 ```
 patch=1,EE,E004RRWW,extended,0032BAE0 //Check for Room and World ID
-patch=1,EE,E00300EE,extended,0032BAE6 //Check for Event ID
+patch=1,EE,E00300EE,extended,0032BAE6 //Check for Battle ID
 patch=1,EE,E0020000,extended,01D48DB8 //Check for Controllable Sora (ensure the MSN File is fully loaded)
 patch=1,EE,604FA458,extended,000000XX //Insert New Fight ID Here
 patch=1,EE,00000000,extended,0000000D //Constant (no need to mess with this)

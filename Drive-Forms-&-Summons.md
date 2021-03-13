@@ -58,53 +58,50 @@ patch=1,EE,01CD17A0,extended,000000XX //Auto Master
 patch=1,EE,01CD17D0,extended,000000XX //Auto Final
 ```
 
+# Anti Form Codes
+
+```
+// Current Anti Points (aka Anti Form EXP)
+patch=1,EE,2032EF40,extended,AAAAAAAA
+
+// Anti Points' Effect
+patch=1,EE,01D1A33D,extended,000000BB // Rank 1 Anti Form Chance (%) (Default 25%)
+patch=1,EE,21D1A340,extended,CCCCCCCC // Rank 1 Points Threshold (Default 10)
+patch=1,EE,01D1A345,extended,000000DD // Rank 2 Anti Form Chance (%) (Default 10%)
+patch=1,EE,21D1A348,extended,EEEEEEEE // Rank 2 Points Threshold (Default 5)
+patch=1,EE,01D1A34D,extended,000000FF // Rank 3 Anti Form Chance (%) (Default 0%)
+```
+
 # General Drive Gauge Codes
 
 ```
-// Drive Bar Percentage Filled
-patch=1,EE,01C6C900,extended,000000XX
-```
+//During Gameplay
+patch=1,EE,01C6C900,extended,000000XX //Drive Bar Percentage Filled
+patch=1,EE,01C6C901,extended,000000XX //Current Drive Gauge
+patch=1,EE,01C6C902,extended,000000XX //Max Drive Gauge
+patch=1,EE,01C6C903,extended,000000XX //Max Form/Summon Duration Gauge (Cosmetic Only)
+patch=1,EE,21C6C904,extended,XXXXXXXX //Remaining Form/Summon Time
+patch=1,EE,21C6C908,extended,XXXXXXXX //Max Form/Summon Time
 
-Note: Values more than 100 will carry over to the next gauge(s).
-
-```
-// Current Drive Gauge
-patch=1,EE,01C6C901,extended,000000XX
+//During Transition
+patch=1,EE,0032F058,extended,000000XX //Drive Bar Percentage Filled
+patch=1,EE,0032F059,extended,000000XX //Current Drive Gauge
+patch=1,EE,0032F05A,extended,000000XX //Max Drive Gauge
+patch=1,EE,0032F05B,extended,000000XX //Max Form/Summon Duration Gauge (Cosmetic Only)
+patch=1,EE,0032F05C,extended,XXXXXXXX //Remaining Form/Summon Time
+patch=1,EE,0032F060,extended,XXXXXXXX //Max Form/Summon Time
 ```
 
 Notes:
-- Putting a value above max will work just fine, but the game won't let you increase it normally (hitting, getting hit, drive recoveries).
-- Also the game will restore it to normal max when it normally recovers all drive (going to world map, etc).
-- Values above 9 will cause graphical glitches but are functionally fine.
+- The game will only let you have a max of 9 Drive Gauges normally. Going above it will cause graphical glitches but is functionally fine.
+- Times are in float.
+- The max duration gauge shown and the actual max duration are independent. Having them be different will make the gauge visibly drain faster/slower.
+
+# Current Form & Summon
 
 ```
-// Max Drive Gauge
-patch=1,EE,01C6C902,extended,000000XX
-```
-
-Note: Causes graphical glitches for values above 9.
-
-```
-// Remaining Form/Summon Time
-patch=1,EE,21C6C904,extended,XXXXXXXX
-// Max Form/Summon Time
-patch=1,EE,21C6C908,extended,XXXXXXXX
-```
-
-Note: Both of these are floats. They're counted in frames where 1 gauge = 600 frames = 10 seconds.
-
-```
-// Maximum Form/Summon Gauge
-patch=1,EE,0032F05B,extended,000000XX
-```
-
-Note: Purely cosmetic. Independent of Form/Summon Duration
-
-# Current Form/Summon
-
-```
-// Current Form and Summon
-patch=1,EE,1032F054,extended,0000SSFF
+patch=1,EE,1032F054,extended,0000SSFF //Current Form & Summon
+patch=1,EE,0032F057,extended,000000FF //Genie's Form
 ```
 
 | FF | Form        | SS | Summon         |
@@ -120,21 +117,11 @@ patch=1,EE,1032F054,extended,0000SSFF
 
 Notes:
 - Takes effect in room transitions. Requires the current & max time codes to work properly.
-- Does not need actually obtain the respective form or charm.
 - Trying to summon while a SS=00 code is active causes a softlock.
 - Setting higher values for forms or summons causes glitches or softlocks.
 - Mickey can't use pearl or his usual RC.
-- Otherwise all forms and summons work as intended (including Anti Form's limitations).
 - Driving and Summoning simultaneously eats up a large part of the memory, causing t-poses or softlocks.
 - It'll also cause problems when reverting, though there's no problem if you revert them both simultaneously using another code.
-
-```
-// Genie's Form
-patch=1,EE,0032F057,extended,000000FF // 
-```
-
-Notes:
-- Takes effect in room transitions.
 
 # Summon's Stats
 
@@ -144,9 +131,8 @@ patch=1,EE,1032F214,extended,0000XXXX //Current Summon Level's EXP
 ```
 
 Notes:
-- Level can go up to 255, but putting it above 7 will cause graphical glitches. Functionally it'll still work as intended.
+- Increasing level above 7 will cause graphical glitches but is functionally fine.
 - EXP can carry over to the next level if you put too many. However, it won't bring you past whatever the normal level caps are at that moment.
-- If the level were already above the cap, the EXP will be turned to 0 by the game.
 
 # Drive Forms' Stats
 
@@ -173,21 +159,6 @@ Notes:
 - See notes from Summon's Stats above
 - The abilities are all set to 0 AP, which means they can't be toggled.
 - Don't have more than 80 abilities including all equipped Keyblades' and Base Sora's Passive abilities.
--
-
-# Anti Form Codes
-
-```
-// Current Anti Points (aka Anti Form EXP)
-patch=1,EE,2032EF40,extended,AAAAAAAA
-
-// Anti Points' Effect
-patch=1,EE,01D1A33D,extended,000000BB // Rank 1 Anti Form Chance (%) (Default 25%)
-patch=1,EE,21D1A340,extended,CCCCCCCC // Rank 1 Points Threshold (Default 10)
-patch=1,EE,01D1A345,extended,000000DD // Rank 2 Anti Form Chance (%) (Default 10%)
-patch=1,EE,21D1A348,extended,EEEEEEEE // Rank 2 Points Threshold (Default 5)
-patch=1,EE,01D1A34D,extended,000000FF // Rank 3 Anti Form Chance (%) (Default 0%)
-```
 
 # Default Form Abilities
 

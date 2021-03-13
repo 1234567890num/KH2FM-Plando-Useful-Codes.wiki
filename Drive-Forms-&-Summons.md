@@ -79,7 +79,7 @@ patch=1,EE,01D1A34D,extended,000000FF // Rank 3 Anti Form Chance (%) (Default 0%
 patch=1,EE,01C6C900,extended,000000XX //Drive Bar Percentage Filled
 patch=1,EE,01C6C901,extended,000000XX //Current Drive Gauge
 patch=1,EE,01C6C902,extended,000000XX //Max Drive Gauge
-patch=1,EE,01C6C903,extended,000000XX //Max Form/Summon Duration Gauge (Cosmetic Only)
+patch=1,EE,01C6C903,extended,000000XX //Max Form/Summon Duration Gauge Shown
 patch=1,EE,21C6C904,extended,XXXXXXXX //Remaining Form/Summon Time
 patch=1,EE,21C6C908,extended,XXXXXXXX //Max Form/Summon Time
 
@@ -87,7 +87,7 @@ patch=1,EE,21C6C908,extended,XXXXXXXX //Max Form/Summon Time
 patch=1,EE,0032F058,extended,000000XX //Drive Bar Percentage Filled
 patch=1,EE,0032F059,extended,000000XX //Current Drive Gauge
 patch=1,EE,0032F05A,extended,000000XX //Max Drive Gauge
-patch=1,EE,0032F05B,extended,000000XX //Max Form/Summon Duration Gauge (Cosmetic Only)
+patch=1,EE,0032F05B,extended,000000XX //Max Form/Summon Duration Gauge Shown
 patch=1,EE,0032F05C,extended,XXXXXXXX //Remaining Form/Summon Time
 patch=1,EE,0032F060,extended,XXXXXXXX //Max Form/Summon Time
 ```
@@ -95,7 +95,7 @@ patch=1,EE,0032F060,extended,XXXXXXXX //Max Form/Summon Time
 Notes:
 - The game will only let you have a max of 9 Drive Gauges normally. Going above it will cause graphical glitches but is functionally fine.
 - Times are in float.
-- The max duration gauge shown and the actual max duration are independent. Having them be different will make the gauge visibly drain faster/slower.
+- The max duration gauge shown and the actual max duration are independent. Having them be different will make the gauge visibly drain faster/slower (affects Summon grinding).
 
 # Current Form & Summon
 

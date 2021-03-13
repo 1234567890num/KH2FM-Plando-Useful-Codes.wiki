@@ -43,9 +43,9 @@ patch=1,EE,E001XX00,extended,0032BADF
 
 ```
 patch=1,EE,E004YYXX,extended,0032BAE0 //XX is world ID, YY is room ID
-patch=1,EE,E00300AA,extended,0032BAE4 //The others are event ID
-patch=1,EE,E00200BB,extended,0032BAE6
-patch=1,EE,E00100CC,extended,0032BAE8
+patch=1,EE,E00300AA,extended,0032BAE4 //Map ID
+patch=1,EE,E00200BB,extended,0032BAE6 //Battle ID
+patch=1,EE,E00100CC,extended,0032BAE8 //Event ID
 ```
 
 Note: Generally AA=BB=CC, thus you can use just one of the three lines.

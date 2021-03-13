@@ -1,12 +1,12 @@
 # Music Mod
 
 ```
-//Field
+//Field or Boss
 patch=1,EE,00347D30,extended,000000XX 
-//Boss
 patch=1,EE,00347D34,extended,000000XX 
 //Battle
 patch=1,EE,00347D40,extended,000000XX
+patch=1,EE,00347D44,extended,000000XX 
 ```
 
 # Music ID

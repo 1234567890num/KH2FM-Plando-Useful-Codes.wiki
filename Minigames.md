@@ -150,10 +150,10 @@ patch=1,EE,21D48EFC,extended,00003A98
 # 100 Acre Wood Minigames
 
 ```
-//A Blustery Rescue (Story)
+//A Blustery Rescue (Story) (Might conflict with GoA's speed-up code)
 patch=1,EE,E0020609,extended,0032BAE0
 patch=1,EE,E0010037,extended,0032BAE8
-patch=1,EE,20349DE8,extended,00000001 //Prevent conflict with GoA Speed-up code.
+patch=1,EE,20349DE8,extended,00000000
 //Hunny Slider (Story)
 patch=1,EE,E0020709,extended,0032BAE0
 patch=1,EE,E0010039,extended,0032BAE8

@@ -18,7 +18,7 @@
 - World Codes
   - [UCM Digits Pastebin](https://pastebin.com/0dBmBnTz)
   - [UCM Digits](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/UCM-Digits-(Very-WIP))
-  - [World, Room, and Event ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World,-Room,-and-Event-ID)
+  - [World, Room, and Spawn ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World,-Room,-and-Spawn-ID)
   - [Forced Battles' UCM Addresses](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Forced-Battles'-UCM-Addresses)
   - [Battle Level](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Battle-Level)
   - [Party Composition](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party-Composition)

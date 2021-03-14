@@ -212,7 +212,7 @@ patch=1,EE,0032F17D,extended,000000XX //Frost Stone
 patch=1,EE,0032F17E,extended,000000XX //Frost Gem
 patch=1,EE,0032F17F,extended,000000XX //Frost Crystal
 patch=1,EE,0032F180,extended,000000XX //Mega-Recipe
-patch=1,EE,0032F181,extended,000000XX //NULL
+patch=1,EE,0032F181,extended,000000XX //Struggle Sword
 patch=1,EE,0032F182,extended,000000XX //Star Recipe
 patch=1,EE,0032F183,extended,000000XX //Recovery Recipe
 patch=1,EE,0032F184,extended,000000XX //Skill Recipe
@@ -275,8 +275,8 @@ patch=1,EE,0032F1BC,extended,000000XX //Fatal Crest
 patch=1,EE,0032F1BD,extended,000000XX //Bond of Flame
 patch=1,EE,0032F1BE,extended,000000XX //Fenrir
 patch=1,EE,0032F1BF,extended,000000XX //Ultima Weapon
-patch=1,EE,0032F1C0,extended,000000XX //NULL
-patch=1,EE,0032F1C1,extended,000000XX //NULL
+patch=1,EE,0032F1C0,extended,000000XX //Struggle Wand
+patch=1,EE,0032F1C1,extended,000000XX //Struggle Hammer
 patch=1,EE,0032F1C2,extended,000000XX //Save the Queen+
 patch=1,EE,0032F1C3,extended,000000XX //Save the King+
 patch=1,EE,0032F1C4,extended,000000XX //Promise Charm
@@ -325,7 +325,9 @@ patch=1,EE,0032F1EE,extended,000000XX //NULL
 patch=1,EE,0032F1EF,extended,000000XX //NULL
 ```
 
-Note: NULLs may or may not be used by the game in some way.
+Notes:
+- Struggle weapons require the value at 032DECE to have the bitmask 0x80 OFF in order to show up in inventory.
+- NULLs may or may not be used by the game in some way.
 
 # Bitmasks
 

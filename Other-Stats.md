@@ -114,13 +114,13 @@ patch=1,EE,1032DECE,extended,0000XXXX
 
 XXXX is a bitmask.
 
-| Value | Configuration                   |
-|------:|---------------------------------|
-|     1 | Items                           |
-|     2 | Party                           |
-|     4 | Customize                       |
-|     8 | Show Full Jiminy's Journal      |
-|    10 | ???                             |
-|    20 | ???                             |
-|    40 | Phil's Training?                |
-|    80 | Hide Struggle Bats in Inventory |
+| Value | Configuration                    |
+|------:|----------------------------------|
+|     1 | Items                            |
+|     2 | Party                            |
+|     4 | Customize                        |
+|     8 | Show Full Jiminy's Journal       |
+|    10 | "NEXT" in PR Map: Town           |
+|    20 | "NEXT" in PR Map: Isla de Muerta |
+|    40 | Phil's Training?                 |
+|    80 | Hide Struggle Bats in Inventory  |

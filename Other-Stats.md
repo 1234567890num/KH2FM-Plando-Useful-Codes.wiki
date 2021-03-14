@@ -105,3 +105,22 @@ patch=1,EE,1032F8E2,extended,0000MMMM //Shown in final end screen
 //Ability to Pause (0=pause enabled, 1=paused, 2=pause disabled, 3=menu, 4=dying, 5=continue screen)
 patch=1,EE,00347E08,extended,0000000P
 ```
+
+# Menu
+
+```
+patch=1,EE,1032DECE,extended,0000XXXX
+```
+
+XXXX is a bitmask.
+
+| Value | Configuration                   |
+|------:|---------------------------------|
+|     1 | Items                           |
+|     2 | Party                           |
+|     4 | Customize                       |
+|     8 | Show Full Jiminy's Journal      |
+|    10 | ???                             |
+|    20 | ???                             |
+|    40 | Phil's Training?                |
+|    80 | Hide Struggle Bats in Inventory |

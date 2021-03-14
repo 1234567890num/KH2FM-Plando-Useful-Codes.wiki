@@ -16,8 +16,7 @@
   - [Unit Stat Slots](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Unit-Stat-Slots)
   - [Other Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Other-Stats)
 - World Codes
-  - [UCM Digits Pastebin](https://pastebin.com/0dBmBnTz)
-  - [UCM Digits](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/UCM-Digits-(Very-WIP))
+  - [UCM Digits](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/UCM-Digits)
   - [World, Room, and Spawn ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World,-Room,-and-Spawn-ID)
   - [Forced Battles' UCM Addresses](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Forced-Battles'-UCM-Addresses)
   - [Battle Level](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Battle-Level)

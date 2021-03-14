@@ -1823,7 +1823,7 @@ Notes:
 | 94F | (Weapon) Frozen Pride (Timeless River)                | W_EX030_B0_WI               |
 | 950 | (Weapon) Joyous Mushroom (Timeless River)             | W_EX030_C0_WI               |
 | 951 | (Boss) Roxas                                          | B_EX390                     |
-|     | <ul><ul><li>00 - Absent Silhouette                    |                             |
+|     | <ul><ul><li>00 - Normal                               |                             |
 |     | <ul><ul><li>01 - Data                                 |                             |
 | 952 | (Game Object) ???                                     | W_EX010_ROXAS_LIGHT         |
 | 953 | (Game Object) ???                                     | W_EX010_ROXAS_DARK          |

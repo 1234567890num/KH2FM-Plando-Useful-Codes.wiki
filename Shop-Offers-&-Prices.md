@@ -26,6 +26,8 @@ Used for Hollow Bastion and Twilight Town expanded offers.
 
 # Shop Offers
 
+Notes: Twilight Town and Hollow Bastion shops also sell stuff from other worlds.
+
 ## Wallace's Weapon Shop (Twilight Town)
 
 ```

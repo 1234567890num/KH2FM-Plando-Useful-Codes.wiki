@@ -1,5 +1,7 @@
 The World, Room, Map, Battle, and Event ID are written at 032BAE0, 032BAE1, 032BAE4, 032BAE6, and 032BAE8 respectively. Usually Map, Battle, and Event IDs are all the same, in which case only 1 number will be listed. Otherwise all 3 would be listed.
 
+Note that this is NOT a comprehensive list. If there's any wrong or incomplete entries, feedbacks are welcome.
+
 # 01. World of Darkness
 ## 01.00. The Dark Margin
 - **33.** The Letter

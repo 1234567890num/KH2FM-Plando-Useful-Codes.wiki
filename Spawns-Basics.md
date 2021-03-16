@@ -60,16 +60,11 @@ Failure to update these might result in repeated/broken cutscenes, enemies appea
 Progress flags are bitmasks that control different aspects of the game.
 Their addresses and values can be seen [here](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Progress-Flags).
 
-/*
-
-This is sorta jank sounding
-
-Most progress flags updated the spawn ID in the save file when tripped by the game.
-This means that if they are already set, those spawn IDs won't be updated, which will break some stuff.
+Progress Flags are directly connected to spawn IDs and are attached to the save data of the game.
+Spawn IDs are updated at the same time that a progress flag is set.
+If a progress flag is already set, the game believes the event already occurred, so the spawn ID will never update even if manually edited.
 These progression-based flags will also affect Jiminy's Journal.
 Non-progression-based flags can affect party members or GoA portal colors.
-
-*/
 
 Some cutscenes won't work properly if the respective progression flags have been set.
 These flags are honestly very weird, so it's not recommended to mess with them too much.

@@ -57,13 +57,14 @@ Disabling the flags allow you to replay one-time events (boss fights, minigames,
 The table below lists only the important events. Full list can be found [here](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Progress-Flags).
 
 | Address | Value | Flag                  | Importance                                                  |
-|---------|-------|-----------------------|-------------------------------------------------------------|
+|---------|------:|-----------------------|-------------------------------------------------------------|
 | 032D806 | 2     | TT_203_END_L          | Twilight Town in Journal                                    |
 | 032D819 | 4     | TT_013_END            | Enable Data Axel Portal                                     |
 | 032D81B | 10    | TT_FM_AXE_RE_CLEAR    | Pink Data Axel Portal                                       |
 | 032D840 | 4     | HB_102_END            | Hollow Bastion in Journal                                   |
 | 032D845 | 8     | HB_418_END            | Enable Data Demyx Portal                                    |
-| 032D851 | 8     | HB_hb_event_507       | Hollow Bastion to Radiant Garden                            |
+| 032D847 | 8     | HB_905_END            | Enable Torn Page Detection for 100 Acre Wood                |
+| 032D851 | 8     | HB_hb_event_507       | Hollow Bastion renamed into Radiant Garden                  |
 | 032D853 | 8     | HB_FM_COM_VEX_END     | Enable Data Vexen Portal                                    |
 | 032D853 | 10    | HB_FM_COM_LEX_END     | Enable Data Lexaeus Portal                                  |
 | 032D853 | 20    | HB_FM_COM_LAR_END     | Enable Data Larxene Portal                                  |

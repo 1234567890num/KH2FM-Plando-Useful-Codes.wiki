@@ -58,13 +58,13 @@ The table below lists only the important events. Full list can be found [here](h
 
 | Address | Value | Flag                  | Importance                                                  |
 |---------|------:|-----------------------|-------------------------------------------------------------|
-| 032D806 | 2     | TT_203_END_L          | Twilight Town in Journal                                    |
+| 032D806 | 2     | TT_203_END_L          | Show Twilight Town in Journal                               |
 | 032D819 | 4     | TT_013_END            | Enable Data Axel Portal                                     |
 | 032D81B | 10    | TT_FM_AXE_RE_CLEAR    | Pink Data Axel Portal                                       |
-| 032D840 | 4     | HB_102_END            | Hollow Bastion in Journal                                   |
+| 032D840 | 4     | HB_102_END            | Show Hollow Bastion in Journal                              |
 | 032D845 | 8     | HB_418_END            | Enable Data Demyx Portal                                    |
 | 032D847 | 8     | HB_905_END            | Enable Torn Page Detection for 100 Acre Wood                |
-| 032D851 | 8     | HB_hb_event_507       | Hollow Bastion renamed into Radiant Garden                  |
+| 032D851 | 8     | HB_hb_event_507       | Rename Hollow Bastion into Radiant Garden                   |
 | 032D853 | 8     | HB_FM_COM_VEX_END     | Enable Data Vexen Portal                                    |
 | 032D853 | 10    | HB_FM_COM_LEX_END     | Enable Data Lexaeus Portal                                  |
 | 032D853 | 20    | HB_FM_COM_LAR_END     | Enable Data Larxene Portal                                  |
@@ -76,21 +76,21 @@ The table below lists only the important events. Full list can be found [here](h
 | 032D856 | 20    | HB_FM_DEM_RE_CLEAR    | Pink Data Demyx Portal                                      |
 | 032D856 | 80    | HB_FM_MAR_RE_CLEAR    | Pink Data Marluxia Portal                                   |
 | 032D857 | 1     | HB_FM_LAR_RE_CLEAR    | Pink Data Larxene Portal                                    |
-| 032D860 | 4     | BB_102_END            | Beast's Castle in Journal                                   |
+| 032D860 | 4     | BB_102_END            | Show Beast's Castle in Journal                              |
 | 032D864 | 80    | BB_FM_XAL_RE_CLEAR    | Pink Data Xaldin Portal                                     |
 | 032D865 | 1     | BB_216_END            | Enable Data Xaldin Portal                                   |
-| 032D886 | 8     | HE_HE_EVENT_102       | Olympus Coliseum in Journal                                 |
-| 032D8A4 | 10    | AL_103_END            | Agrabah in Journal                                          |
-| 032D8C0 | 2     | MU_102_END            | Land of Dragons in Journal                                  |
-| 032D8E0 | 2     | PO_001_END            | 100 Acre Wood in Journal                                    |
-| 032D900 | 8     | LK_103_END            | Pride Lands in Journal                                      |
-| 032D920 | 4     | LM_102_END            | Atlantica in Journal                                        |
-| 032D940 | 4     | DC_102_END            | Disney Castle in Journal                                    |
-| 032D960 | 2     | WI_101_END            | Timeless River in Journal                                   |
-| 032D980 | 4     | NM_102_END            | Halloween Town in Journal                                   |
-| 032D9C0 | 10    | CA_101_END            | Port Royal in Journal                                       |
-| 032D9E0 | 2     | TR_101_END            | Space Paranoids in Journal                                  |
-| 032DA00 | 20    | EH_eh_event_101       | The World that Never Was in Journal                         |
+| 032D886 | 8     | HE_HE_EVENT_102       | Show Olympus Coliseum in Journal                            |
+| 032D8A4 | 10    | AL_103_END            | Show Agrabah in Journal                                     |
+| 032D8C0 | 2     | MU_102_END            | Show Land of Dragons in Journal                             |
+| 032D8E0 | 2     | PO_001_END            | Show 100 Acre Wood in Journal                               |
+| 032D900 | 8     | LK_103_END            | Show Pride Lands in Journal                                 |
+| 032D920 | 4     | LM_102_END            | Show Atlantica in Journal                                   |
+| 032D940 | 4     | DC_102_END            | Show Disney Castle in Journal                               |
+| 032D960 | 2     | WI_101_END            | Show Timeless River in Journal                              |
+| 032D980 | 4     | NM_102_END            | Show Halloween Town in Journal                              |
+| 032D9C0 | 10    | CA_101_END            | Show Port Royal in Journal                                  |
+| 032D9E0 | 2     | TR_101_END            | Show Space Paranoids in Journal                             |
+| 032DA00 | 20    | EH_eh_event_101       | Show The World that Never Was in Journal                    |
 | 032DA06 | 80    | EH_JIMMNY_FULL_OPEN   | Jiminy Journal in Postgame State                            |
 | 032DA08 | 4     | EH_FINAL_CHANCE_START | Enable Final Form Forcing                                   |
 | 032DA09 | 1     | EH_GAME_COMPLETE      | Enable Data Xemnas, Xigbar, Saix, Luxord, and Roxas Portals |

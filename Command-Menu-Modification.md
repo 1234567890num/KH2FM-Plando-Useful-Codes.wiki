@@ -59,10 +59,10 @@ patch=1,EE,1035124C,extended,0000???? //Strike Raid
 patch=1,EE,1035124E,extended,0000???? //Ragnarok
 
 //Limit Form's Shortcut Modifier
-patch=1,EE,1036DC88,extended,0000???? //Sonic Blade
-patch=1,EE,1036DC8A,extended,0000???? //Ars Arcanum
-patch=1,EE,1036DC8C,extended,0000???? //Strike Raid
-patch=1,EE,1036DC8E,extended,0000???? //Ragnarok
+patch=1,EE,1036DC88,extended,0000???? //◯
+patch=1,EE,1036DC8A,extended,0000???? //△
+patch=1,EE,1036DC8C,extended,0000???? //▢
+patch=1,EE,1036DC8E,extended,0000???? //✕
 
 //Limit Modifier
 patch=1,EE,11D18E80,extended,0000???? //Bushido

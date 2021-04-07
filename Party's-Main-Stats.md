@@ -12,7 +12,7 @@
 |    9   | Byte      | Power Boosts      |
 |    A   | Byte      | Magic Boosts      |
 |    B   | Byte      | Defense Boosts    |
-|    C   | Byte      | ???               |
+|    C   | Byte      | Dream Weapon      |
 |    D   | Byte      | ???               |
 |    E   | Byte      | ???               |
 |    F   | Byte      | Level             |

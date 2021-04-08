@@ -163,22 +163,22 @@ These values are updated when an event happens and the corresponding [story flag
 |    09    |    07   | 032C8EA | The Honey Hunt                                             | 100 Acre Wood            |
 |    09    |    08   | 032C8F0 | Blossom Valley                                             | 100 Acre Wood            |
 |    09    |    09   | 032C8F6 | The Spooky Cave                                            | 100 Acre Wood            |
-| 0A       | 01      | 032CA80 | Pride Rock                                                 | Pride Lands              |
-| 0A       | 02      | 032CA86 | Stone Hollow                                               | Pride Lands              |
-| 0A       | 03      | 032CA8C | The King's Den                                             | Pride Lands              |
-| 0A       | 04      | 032CA92 | Wildebeest Valley (Present)                                | Pride Lands              |
-| 0A       | 05      | 032CA98 | The Savannah                                               | Pride Lands              |
-| 0A       | 06      | 032CA9E | Elephant Graveyard                                         | Pride Lands              |
-| 0A       | 07      | 032CAA4 | Gorge                                                      | Pride Lands              |
-| 0A       | 08      | 032CAAA | Jungle                                                     | Pride Lands              |
-| 0A       | 09      | 032CAB0 | Oasis (Day)                                                | Pride Lands              |
-| 0A       | 0A      | 032CAB6 | Pride Rock (Lush)                                          | Pride Lands              |
-| 0A       | 0B      | 032CABC | Oasis (Night)                                              | Pride Lands              |
-| 0A       | 0C      | 032CAC2 | Overlook                                                   | Pride Lands              |
-| 0A       | 0D      | 032CAC8 | Peak                                                       | Pride Lands              |
-| 0A       | 0E      | 032CACE | Scar's Darkness                                            | Pride Lands              |
-| 0A       | 0F      | 032CAD4 | The Savannah (Groundshaker)                                | Pride Lands              |
-| 0A       | 10      | 032CADA | Wildebeest Valley (Past)                                   | Pride Lands              |
+|    0A    |    01   | 032CA40 | Pride Rock                                                 | Pride Lands              |
+|    0A    |    02   | 032CA46 | Stone Hollow                                               | Pride Lands              |
+|    0A    |    03   | 032CA4C | The King's Den                                             | Pride Lands              |
+|    0A    |    04   | 032CA52 | Wildebeest Valley (Present)                                | Pride Lands              |
+|    0A    |    05   | 032CA58 | The Savannah                                               | Pride Lands              |
+|    0A    |    06   | 032CA5E | Elephant Graveyard                                         | Pride Lands              |
+|    0A    |    07   | 032CA64 | Gorge                                                      | Pride Lands              |
+|    0A    |    08   | 032CA6A | Jungle                                                     | Pride Lands              |
+|    0A    |    09   | 032CA70 | Oasis (Day)                                                | Pride Lands              |
+|    0A    |    0A   | 032CA76 | Pride Rock (Lush)                                          | Pride Lands              |
+|    0A    |    0B   | 032CA7C | Oasis (Night)                                              | Pride Lands              |
+|    0A    |    0C   | 032CA82 | Overlook                                                   | Pride Lands              |
+|    0A    |    0D   | 032CA88 | Peak                                                       | Pride Lands              |
+|    0A    |    0E   | 032CA8E | Scar's Darkness                                            | Pride Lands              |
+|    0A    |    0F   | 032CA94 | The Savannah (Groundshaker)                                | Pride Lands              |
+|    0A    |    10   | 032CA9A | Wildebeest Valley (Past)                                   | Pride Lands              |
 |    0B    |    00   | 032CBC0 | Triton's Throne                                            | Atlantica                |
 |    0B    |    01   | 032CBC6 | Ariel´s Grotto                                             | Atlantica                |
 |    0B    |    02   | 032CBCC | Undersea Courtyard (Day)                                   | Atlantica                |

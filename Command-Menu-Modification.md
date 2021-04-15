@@ -31,20 +31,21 @@ patch=1,EE,11C5FF7C,extended,0000???? //Magnet
 patch=1,EE,11C5FF7E,extended,0000???? //Reflect
 
 //Item Slot Modifier
-patch=1,EE,21CDBB94,extended,0000???? //Potion
-patch=1,EE,21CDBBAC,extended,0000???? //Hi-Potion
-patch=1,EE,21CDBBC4,extended,0000???? //Ether
-patch=1,EE,21CDBBDC,extended,0000???? //Elixir
-patch=1,EE,21CDBBF4,extended,0000???? //Mega-Potion
-patch=1,EE,21CDBC0C,extended,0000???? //Mega-Ether
-patch=1,EE,21CDBC24,extended,0000???? //Megalixir
+patch=1,EE,11CDBB94,extended,0000???? //Potion
+patch=1,EE,11CDBBAC,extended,0000???? //Hi-Potion
+patch=1,EE,11CDBBC4,extended,0000???? //Ether
+patch=1,EE,11CDBBDC,extended,0000???? //Elixir
+patch=1,EE,11CDBBF4,extended,0000???? //Mega-Potion
+patch=1,EE,11CDBC0C,extended,0000???? //Mega-Ether
+patch=1,EE,11CDBC24,extended,0000???? //Megalixir
 
 //Drive Slot Modifier
-patch=1,EE,21CDC9D4,extended,0000???? //Valor Form
-patch=1,EE,21CDC9EC,extended,0000???? //Wisdom Form
-patch=1,EE,21CDCA04,extended,0000???? //Limit Form
-patch=1,EE,21CDCA1C,extended,0000???? //Master Form
-patch=1,EE,21CDCA34,extended,0000???? //Final Form
+patch=1,EE,11CDC9D4,extended,0000???? //Valor Form
+patch=1,EE,11CDC9EC,extended,0000???? //Wisdom Form
+patch=1,EE,11CDCA04,extended,0000???? //Limit Form
+patch=1,EE,11CDCA1C,extended,0000???? //Master Form
+patch=1,EE,11CDCA34,extended,0000???? //Final Form
+patch=1,EE,11CDCA4C,extended,0000???? //Anti Form
 
 //Summon Slot Modifier
 patch=1,EE,11C5FF82,extended,0000???? //Chicken Little

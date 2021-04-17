@@ -26,6 +26,9 @@
 |    1B8 | Float | Max Drive Time         |
 |    1BC | Float | Current MP Charge Time |
 |    1C0 | Float | Max MP Charge Time     |
+|    244 | Int   | Party Stat Pointer     |
+|    248 | Int   | Form Stat Pointer      |
+|    264 | Int   | Enemy Stat Pointer     |
 
 # Addresses
 

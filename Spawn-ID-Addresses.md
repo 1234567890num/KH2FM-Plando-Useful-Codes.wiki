@@ -133,13 +133,13 @@ These values are updated when an event happens and the corresponding [story flag
 |    07    |    05   | 032C5DE | Above Agrabah                                              | Agrabah                  |
 |    07    |    06   | 032C5E4 | Palace Walls                                               | Agrabah                  |
 |    07    |    07   | 032C5EA | The Cave of Wonders: Entrance                              | Agrabah                  |
-|    07    |    09   | 032C5F0 | The Cave of Wonders: Stone Guardians                       | Agrabah                  |
-|    07    |    0A   | 032C5F6 | The Cave of Wonders: Treasure Room                         | Agrabah                  |
-|    07    |    0B   | 032C5FC | Ruined Chamber                                             | Agrabah                  |
-|    07    |    0C   | 032C602 | The Cave of Wonders: Valley of Stone                       | Agrabah                  |
-|    07    |    0D   | 032C608 | The Cave of Wonders: Chasm of Challenges                   | Agrabah                  |
-|    07    |    0E   | 032C60E | Sandswept Ruins                                            | Agrabah                  |
-|    07    |    0F   | 032C614 | The Peddler´s Shop (Rich)                                  | Agrabah                  |
+|    07    |    09   | 032C5F6 | The Cave of Wonders: Stone Guardians                       | Agrabah                  |
+|    07    |    0A   | 032C5FC | The Cave of Wonders: Treasure Room                         | Agrabah                  |
+|    07    |    0B   | 032C602 | Ruined Chamber                                             | Agrabah                  |
+|    07    |    0C   | 032C608 | The Cave of Wonders: Valley of Stone                       | Agrabah                  |
+|    07    |    0D   | 032C60E | The Cave of Wonders: Chasm of Challenges                   | Agrabah                  |
+|    07    |    0E   | 032C614 | Sandswept Ruins                                            | Agrabah                  |
+|    07    |    0F   | 032C61A | The Peddler´s Shop (Rich)                                  | Agrabah                  |
 |    08    |    00   | 032C740 | Bamboo Grove                                               | Land of Dragons          |
 |    08    |    01   | 032C746 | Encampment                                                 | Land of Dragons          |
 |    08    |    02   | 032C74C | Checkpoint                                                 | Land of Dragons          |

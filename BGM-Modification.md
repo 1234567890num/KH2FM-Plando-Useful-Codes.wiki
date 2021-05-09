@@ -1,13 +1,9 @@
-# Music Mod
+# Music Address
 
-```
-//Field or Boss
-patch=1,EE,00347D30,extended,000000XX 
-patch=1,EE,00347D34,extended,000000XX 
-//Battle
-patch=1,EE,00347D40,extended,000000XX
-patch=1,EE,00347D44,extended,000000XX 
-```
+| Type          | PS2 Address | PC Address |
+|---------------|:-----------:|:----------:|
+| Field or Boss |   0347D34   |   0AB8504  |
+| Fight         |   0347D44   |   0AB8504  |
 
 # Music ID
 
@@ -116,6 +112,10 @@ Note: (*) indicates that digit is exclusive to Kingdom Hearts 2 Final Mix+ only
 |  BC  | One Winged Angel |
 |  BD  | Monochrome Dreams |
 |  BE  | Old Friends, Old Rivals |
+
+Notes:
+- The game will initially try to load the original music. This means that times when the music would sometimes restart instead of continuing to the next scene.
+- All KH I music are removed from 2.5 version.
 
 # Unknown Jingles
 

@@ -35,21 +35,21 @@
 |   FB   | Byte      | AI Megalixir      |
 |   FC   | Byte[4]   | AI Abilities      |
 
-| Address | Character        |
-|---------|------------------|
-| 032E020 | Sora             |
-| 032E134 | Donald           |
-| 032E248 | Goofy            |
-| 032E35C | Mickey           |
-| 032E470 | Auron            |
-| 032E584 | Mulan            |
-| 032E698 | Aladdin          |
-| 032E7AC | Jack Sparrow     |
-| 032E8C0 | Beast            |
-| 032E9D4 | Jack Skellington |
-| 032EAE8 | Simba            |
-| 032EBFC | Tron             |
-| 032ED10 | Riku             |
+| PS2 Address | PC Address |   Anchor  | Character        |
+|:-----------:|:----------:|:---------:|------------------|
+|   032E020   |   09A9560  | Save+24F0 | Sora             |
+|   032E134   |   09A9674  | Save+2604 | Donald           |
+|   032E248   |   09A9788  | Save+2718 | Goofy            |
+|   032E35C   |   09A989C  | Save+282C | Mickey           |
+|   032E470   |   09A99B0  | Save+2940 | Auron            |
+|   032E584   |   09A9AC4  | Save+2A54 | Mulan            |
+|   032E698   |   09A9BD8  | Save+2B68 | Aladdin          |
+|   032E7AC   |   09A9CEC  | Save+2C7C | Jack Sparrow     |
+|   032E8C0   |   09A9E00  | Save+2D90 | Beast            |
+|   032E9D4   |   09A9F14  | Save+2EA4 | Jack Skellington |
+|   032EAE8   |   09AA028  | Save+2FB8 | Simba            |
+|   032EBFC   |   09AA13C  | Save+30CC | Tron             |
+|   032ED10   |   09AA250  | Save+31E0 | Riku             |
 
 Notes:
 - Ability slots 70-74 are used by GoA for growth abilities and slot 75 for Trinity Limit
@@ -98,30 +98,30 @@ Note: Sora and Mickey's AI shouldn't affect anything. Ally Mickey's AI should be
 |    B   | Byte      | Item Slots                 |
 |    C   | Short[32] | Starting Items & Abilities |
 
-| Address | Character           |
-|---------|---------------------|
-| 1D16E50 | Sora (Non-Critical) |
-| 1D16ED0 | Donald              |
-| 1D16F50 | Goofy               |
-| 1D16FD0 | Mickey              |
-| 1D17050 | Auron               |
-| 1D170D0 | Mulan               |
-| 1D17150 | Aladdin             |
-| 1D171D0 | Jack Sparrow        |
-| 1D17250 | Beast               |
-| 1D172D0 | Jack Skellington    |
-| 1D17350 | Simba               |
-| 1D173D0 | Tron                |
-| 1D17450 | Riku                |
-| 1D174D0 | Valor Form          |
-| 1D17550 | Wisdom Form         |
-| 1D175D0 | Limit Form          |
-| 1D17650 | Master Form         |
-| 1D176D0 | Final Form          |
-| 1D17750 | Anti Form           |
-| 1D177D0 | Lion Sora           |
-| 1D17850 | Dual-Wield Roxas    |
-| 1D18DD0 | Sora (Critical)     |
+| PS2 Address | PC Address |   Anchor   | Character           |
+|:-----------:|:----------:|:----------:|---------------------|
+|   1D16E50   |   2AA5910  | Btl0+310D0 | Sora (Non-Critical) |
+|   1D16ED0   |   2AA5990  | Btl0+31150 | Donald              |
+|   1D16F50   |   2AA5A10  | Btl0+311D0 | Goofy               |
+|   1D16FD0   |   2AA5A90  | Btl0+31250 | Mickey              |
+|   1D17050   |   2AA5B10  | Btl0+312D0 | Auron               |
+|   1D170D0   |   2AA5B90  | Btl0+31350 | Mulan               |
+|   1D17150   |   2AA5C10  | Btl0+313D0 | Aladdin             |
+|   1D171D0   |   2AA5C90  | Btl0+31450 | Jack Sparrow        |
+|   1D17250   |   2AA5D10  | Btl0+314D0 | Beast               |
+|   1D172D0   |   2AA5D90  | Btl0+31550 | Jack Skellington    |
+|   1D17350   |   2AA5E10  | Btl0+315D0 | Simba               |
+|   1D173D0   |   2AA5E90  | Btl0+31650 | Tron                |
+|   1D17450   |   2AA5F10  | Btl0+316D0 | Riku                |
+|   1D174D0   |   2AA5F90  | Btl0+31750 | Valor Form          |
+|   1D17550   |   2AA6010  | Btl0+317D0 | Wisdom Form         |
+|   1D175D0   |   2AA6090  | Btl0+31850 | Limit Form          |
+|   1D17650   |   2AA6110  | Btl0+318D0 | Master Form         |
+|   1D176D0   |   2AA6190  | Btl0+31950 | Final Form          |
+|   1D17750   |   2AA6210  | Btl0+319D0 | Anti Form           |
+|   1D177D0   |   2AA6290  | Btl0+31A50 | Lion Sora           |
+|   1D17850   |   2AA6310  | Btl0+31AD0 | Dual-Wield Roxas    |
+|   1D18DD0   |   2AA7890  | Btl0+33050 | Sora (Critical)     |
 
 Notes:
 - Enable Flag = 0 if enabled, 1 if disabled, 7 if Critical only.

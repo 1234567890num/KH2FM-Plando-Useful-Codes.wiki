@@ -32,21 +32,21 @@
 
 # Addresses
 
-| Address | Content |
-|---------|---------|
-| 1C6C750 | Slot 1  |
-| 1C6C4E8 | Slot 2  |
-| 1C6C280 | Slot 3  |
-| 1C6C018 | Slot 4  |
-| 1C6BDB0 | Slot 5  |
-| 1C6BB48 | Slot 6  |
-| 1C6B8E0 | Slot 7  |
-| 1C6B678 | Slot 8  |
-| 1C6B410 | Slot 9  |
-| 1C6B1A8 | Slot 10 |
-| 1C6AF40 | Slot 11 |
+| PS2 Address | PC Address | Content |
+|:-----------:|:----------:|---------|
+|   1C6C750   |   2A20C58  | Slot 1  |
+|   1C6C4E8   |   2A209E0  | Slot 2  |
+|   1C6C280   |   2A20768  | Slot 3  |
+|   1C6C018   |   2A204F0  | Slot 4  |
+|   1C6BDB0   |   2A20278  | Slot 5  |
+|   1C6BB48   |   2A20000  | Slot 6  |
+|   1C6B8E0   |   2A1FD88  | Slot 7  |
+|   1C6B678   |   2A1FB10  | Slot 8  |
+|   1C6B410   |   2A1F898  | Slot 9  |
+|   1C6B1A8   |   2A1F620  | Slot 10 |
+|   1C6AF40   |   2A1F3A8  | Slot 11 |
 
 Notes:
 - The game loads the characters in order of Sora -> party -> ally -> enemies.
-- If Sora enters a battle in drive forms/summons, the taken party member won't be considered for slots until they return. This moves everyone else forward.
+- If Sora enters a battle in drive forms/summons, the used party member(s) won't be considered for slots until they return. This moves all other units forward in the slot order.
 - This means that if you want to edit a boss' stats when fighting with a party, you might have to edit 3 slots (one for base/Limit, one for Valor/Wisdom, one for Master/Final/Summon).

@@ -1489,8 +1489,8 @@ Notes:
 | 824 | (RTN) Struggle Sword                                  | W_EX010_U0_RTN              |
 | 825 | (RTN) Struggle Wand                                   | W_EX010_V0_RTN              |
 | 826 | (RTN) Struggle Hammer                                 | W_EX010_W0_RTN              |
-| 827 | (RTN) Donald (Atlantica)                              | P_LK020_RTN                 |
-| 828 | (RTN) Goofy (Atlantica)                               | P_LK030_RTN                 |
+| 827 | (RTN) Donald (Pride Lands)                            | P_LK020_RTN                 |
+| 828 | (RTN) Goofy (Pride Lands)                             | P_LK030_RTN                 |
 | 829 | (Object) Twilight Town Station Plaza                  | F_TT860                     |
 | 82A | (RTN) Shenzi                                          | B_LK100_00_RTN              |
 | 82B | (RTN) Banzai                                          | B_LK100_10_RTN              |

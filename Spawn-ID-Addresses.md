@@ -163,22 +163,23 @@ These values are updated when an event happens and the corresponding [story flag
 |   032C8EA   |   09A7E2A  | Save+0DBA |    09    |    07   | The Honey Hunt                                             |
 |   032C8F0   |   09A7E30  | Save+0DC0 |    09    |    08   | Blossom Valley                                             |
 |   032C8F6   |   09A7E36  | Save+0DC6 |    09    |    09   | The Spooky Cave                                            |
-|   032CA40   |   09A7F80  | Save+0F10 |    0A    |    01   | Pride Rock                                                 |
-|   032CA46   |   09A7F86  | Save+0F16 |    0A    |    02   | Stone Hollow                                               |
-|   032CA4C   |   09A7F8C  | Save+0F1C |    0A    |    03   | The King's Den                                             |
-|   032CA52   |   09A7F92  | Save+0F22 |    0A    |    04   | Wildebeest Valley (Present)                                |
-|   032CA58   |   09A7F98  | Save+0F28 |    0A    |    05   | The Savannah                                               |
-|   032CA5E   |   09A7F9E  | Save+0F2E |    0A    |    06   | Elephant Graveyard                                         |
-|   032CA64   |   09A7FA4  | Save+0F34 |    0A    |    07   | Gorge                                                      |
-|   032CA6A   |   09A7FAA  | Save+0F3A |    0A    |    08   | Jungle                                                     |
-|   032CA70   |   09A7FB0  | Save+0F40 |    0A    |    09   | Oasis (Day)                                                |
-|   032CA76   |   09A7FB6  | Save+0F46 |    0A    |    0A   | Pride Rock (Lush)                                          |
-|   032CA7C   |   09A7FBC  | Save+0F4C |    0A    |    0B   | Oasis (Night)                                              |
-|   032CA82   |   09A7FC2  | Save+0F52 |    0A    |    0C   | Overlook                                                   |
-|   032CA88   |   09A7FC8  | Save+0F58 |    0A    |    0D   | Peak                                                       |
-|   032CA8E   |   09A7FCE  | Save+0F5E |    0A    |    0E   | Scar's Darkness                                            |
-|   032CA94   |   09A7FD4  | Save+0F64 |    0A    |    0F   | The Savannah (Groundshaker)                                |
-|   032CA9A   |   09A7FDA  | Save+0F6A |    0A    |    10   | Wildebeest Valley (Past)                                   |
+|   032CA40   |   09A7F80  | Save+0F10 |    0A    |    00   | Pride Rock                                                 |
+|   032CA46   |   09A7F86  | Save+0F16 |    0A    |    01   | Stone Hollow                                               |
+|   032CA4C   |   09A7F8C  | Save+0F1C |    0A    |    02   | The King's Den                                             |
+|   032CA52   |   09A7F92  | Save+0F22 |    0A    |    03   | Wildebeest Valley (Present)                                |
+|   032CA58   |   09A7F98  | Save+0F28 |    0A    |    04   | The Savannah                                               |
+|   032CA5E   |   09A7F9E  | Save+0F2E |    0A    |    05   | Elephant Graveyard                                         |
+|   032CA64   |   09A7FA4  | Save+0F34 |    0A    |    06   | Gorge                                                      |
+|   032CA6A   |   09A7FAA  | Save+0F3A |    0A    |    07   | Wastelands                                                 |
+|   032CA70   |   09A7FB0  | Save+0F40 |    0A    |    08   | Jungle                                                     |
+|   032CA76   |   09A7FB6  | Save+0F46 |    0A    |    09   | Oasis (Day)                                                |
+|   032CA7C   |   09A7FBC  | Save+0F4C |    0A    |    0A   | Pride Rock (Lush)                                          |
+|   032CA82   |   09A7FC2  | Save+0F52 |    0A    |    0B   | Oasis (Night)                                              |
+|   032CA88   |   09A7FC8  | Save+0F58 |    0A    |    0C   | Overlook                                                   |
+|   032CA8E   |   09A7FCE  | Save+0F5E |    0A    |    0D   | Peak                                                       |
+|   032CA94   |   09A7FD4  | Save+0F64 |    0A    |    0E   | Scar's Darkness                                            |
+|   032CA9A   |   09A7FDA  | Save+0F6A |    0A    |    0F   | The Savannah (Groundshaker)                                |
+|   032CAA0   |   09A7FE0  | Save+0F70 |    0A    |    10   | Wildebeest Valley (Past)                                   |
 |   032CBC0   |   09A8100  | Save+1090 |    0B    |    00   | Triton's Throne                                            |
 |   032CBC6   |   09A8106  | Save+1096 |    0B    |    01   | Ariel´s Grotto                                             |
 |   032CBCC   |   09A810C  | Save+109C |    0B    |    02   | Undersea Courtyard (Day)                                   |

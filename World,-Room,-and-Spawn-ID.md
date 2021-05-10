@@ -1033,6 +1033,8 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 ## 0A.06. Gorge
 - **01.** The Wild Kingdom
 
+## 0A.07. Wastelands
+
 ## 0A.08. Jungle
 - **01.** Timon and Pumbaa
 

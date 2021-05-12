@@ -1708,8 +1708,8 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 - **44.** Final Battle (Part II)
 
 ## 12.1D. Altar of Naught (No Kingdom Hearts Moon)
-- **5C.** Naminé and Roxas
-- **5D.** The Depths of Oblivion
+- **5C.** The Depths of Oblivion
+- **5D.** Naminé and Roxas
 - **D6.** Naminé and Roxas (Theater Mode - English)
 - **D7.** The Depths of Oblivion (Theater Mode - English)
 - **FF.** Naminé and Roxas (Theater Mode - Japanese)

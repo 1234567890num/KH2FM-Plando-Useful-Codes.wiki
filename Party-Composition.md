@@ -61,7 +61,7 @@ These fights won't spawn any party members, so changing them does nothing.
 
 # Extended World Party Modifier
 
-These codes can be used to modify what the values above refers to by inputting new UCM into the addresses below. Can kinda break things and haven't been extensively tested, so be careful.
+These codes can be used to modify what the values above refers to by inputting new UCM into the addresses below. Can potentially break things and haven't been extensively tested, so be careful.
 
 | Offset | Type  | Content     |
 |-------:|-------|-------------|

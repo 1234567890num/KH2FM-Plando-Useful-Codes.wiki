@@ -332,7 +332,7 @@ Note: Values not listed are either unused duplicate addresses or glitchy images.
 
 # Icon ID
 
-| ID | Icon                  |
+| ID | PS2 Icon              |
 |----|-----------------------|
 | 00 | item-consumable       |
 | 01 | item-tent             |
@@ -396,3 +396,5 @@ Note: Values not listed are either unused duplicate addresses or glitchy images.
 | 3B | gumi-gear             |
 
 ![](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/blob/main/KH2FM%20Icons.png)
+
+![](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/blob/main/KH2FM%20Icons%20PC.png)

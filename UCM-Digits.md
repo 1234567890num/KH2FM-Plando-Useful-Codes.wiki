@@ -1627,7 +1627,7 @@ Notes:
 | 8AD | (RTN) Twilight Town Weapon Shop Guy                   | N_EX700_TT_WPN_RAW_RTN      |
 | 8AE | (RTN) Twilight Town Sweets Shop Lady                  | N_EX710_TT_SWT_RAW_RTN      |
 | 8AF | (RTN) Yen Sid (Sitting)                               | N_TT010_SIT_RTN             |
-| 8B0 | (Boss) ???                                            | B_EX230                     |
+| 8B0 | (Boss) Luxord's DM Cards (Invisible)                  | B_EX230                     |
 | 8B2 | (Enemy) Platform                                      | B_EX350                     |
 | 8B3 | (Object) ???                                          | F_EH110                     |
 | 8B4 | (RTN) Twilight Town Struggle MC                       | N_EX700_TT_SPO_RAW_RTN      |

@@ -222,6 +222,8 @@ Notes:
 | 138 | (Enemy) Dancer                                        | M_EX930                     |
 | 139 | (Large Enemy) Berserker                               | M_EX940                     |
 | 13A | (Enemy) Gambler                                       | M_EX950                     |
+|     | <ul><li>00 - Normal                                   |                             |
+|     | <ul><li>01 - Darkness                                 |                             |
 | 13B | (Enemy) Sorcerer (Doesn't Attack)                     | M_EX960                     |
 | 13C | (Enemy) Sorcerer (Normal)                             | M_EX870                     |
 | 13D | (Enemy) Creeper                                       | M_EX880                     |

@@ -97,17 +97,17 @@ Notes:
 
 Some enemies have fixed battle levels. These are usually unnoticed because they usually appear in events with fixed battle levels.
 
-```
-patch=1,EE,01D166FA,extended,000000XX //Data Xemnas
-patch=1,EE,01D16B4A,extended,000000XX //Data Xigbar
-patch=1,EE,01D1697E,extended,000000XX //Data Xaldin
-patch=1,EE,01D16BA6,extended,000000XX //Data Saix
-patch=1,EE,01D16922,extended,000000XX //Data Axel
-patch=1,EE,01D16756,extended,000000XX //Data Demyx
-patch=1,EE,01D1686A,extended,000000XX //Data Luxord
-patch=1,EE,01D1680E,extended,000000XX //Data Roxas
-patch=1,EE,01D168C6,extended,000000XX //Terra
-```
+| PS2 Address | PC Address |   Anchor   | Enemy       |
+|:-----------:|:----------:|:----------:|-------------|
+|   1D166FA   |   2AA51BA  | Btl0+3097A | Data Xemnas |
+|   1D16B4A   |   2AA560A  | Btl0+30DCA | Data Xigbar |
+|   1D1697E   |   2AA543E  | Btl0+30BFE | Data Xaldin |
+|   1D16BA6   |   2AA5666  | Btl0+30E26 | Data Saix   |
+|   1D16922   |   2AA53E2  | Btl0+30BA2 | Data Axel   |
+|   1D16756   |   2AA5216  | Btl0+309D6 | Data Demyx  |
+|   1D1686A   |   2AA532A  | Btl0+30AEA | Data Luxord |
+|   1D1680E   |   2AA52CE  | Btl0+30A8E | Data Roxas  |
+|   1D168C6   |   2AA5386  | Btl0+30B46 | Terra       |
 
 Notes:
 - No conditional is necessary for these codes.

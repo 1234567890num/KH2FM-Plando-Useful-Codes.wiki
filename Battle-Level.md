@@ -97,17 +97,20 @@ Notes:
 
 Some enemies have fixed battle levels. These are usually unnoticed because they usually appear in events with fixed battle levels.
 
-| PS2 Address | PC Address |   Anchor   | Enemy       |
-|:-----------:|:----------:|:----------:|-------------|
-|   1D166FA   |   2AA51BA  | Btl0+3097A | Data Xemnas |
-|   1D16B4A   |   2AA560A  | Btl0+30DCA | Data Xigbar |
-|   1D1697E   |   2AA543E  | Btl0+30BFE | Data Xaldin |
-|   1D16BA6   |   2AA5666  | Btl0+30E26 | Data Saix   |
-|   1D16922   |   2AA53E2  | Btl0+30BA2 | Data Axel   |
-|   1D16756   |   2AA5216  | Btl0+309D6 | Data Demyx  |
-|   1D1686A   |   2AA532A  | Btl0+30AEA | Data Luxord |
-|   1D1680E   |   2AA52CE  | Btl0+30A8E | Data Roxas  |
-|   1D168C6   |   2AA5386  | Btl0+30B46 | Terra       |
+| PS2 Address | PC Address |   Anchor   | Enemy          |
+|:-----------:|:----------:|:----------:|----------------|
+|   1D166FA   |   2AA51BA  | Btl0+3097A | Data Xemnas    |
+|   1D16B4A   |   2AA560A  | Btl0+30DCA | Data Xigbar    |
+|   1D1697E   |   2AA543E  | Btl0+30BFE | Data Xaldin    |
+|   1D16BA6   |   2AA5666  | Btl0+30E26 | Data Saix      |
+|   1D16922   |   2AA53E2  | Btl0+30BA2 | Data Axel      |
+|   1D16756   |   2AA5216  | Btl0+309D6 | Data Demyx     |
+|   1D1686A   |   2AA532A  | Btl0+30AEA | Data Luxord    |
+|   1D1680E   |   2AA52CE  | Btl0+30A8E | Data Roxas     |
+|   1D168C6   |   2AA5386  | Btl0+30B46 | Terra          |
+|   1D16642   |   2AA5102  | Btl0+308C2 | CoR Stalactite |
+|   1D1669E   |   2AA515E  | Btl0+3091E | CoR Valves     |
+|   1D167B2   |   2AA5272  | Btl0+30A32 | Data Clones    |
 
 Notes:
 - No conditional is necessary for these codes.

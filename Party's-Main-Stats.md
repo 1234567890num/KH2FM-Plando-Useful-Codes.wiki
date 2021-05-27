@@ -12,9 +12,9 @@
 |    9   | Byte      | Power Boosts      |
 |    A   | Byte      | Magic Boosts      |
 |    B   | Byte      | Defense Boosts    |
-|    C   | Byte      | Dream Weapon      |
+|    C   | Byte      | ???               |
 |    D   | Byte      | ???               |
-|    E   | Byte      | ???               |
+|    E   | Byte      | Dream Weapon      |
 |    F   | Byte      | Level             |
 |   10   | Byte      | Armor Slots       |
 |   11   | Byte      | Accessory Slots   |

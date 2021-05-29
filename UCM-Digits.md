@@ -1189,7 +1189,7 @@ Notes:
 | 6CF | (NPC) Saix                                            | H_EX680                     |
 | 6D0 | (NPC) Rapid Thruster Swarm                            | N_MU100                     |
 | 6D1 | (Object) Scene of Fire Door                           | F_WI511                     |
-| 6D2 | (Object) Liliput Door                                 | F_WI512                     |
+| 6D2 | (Object) Lilliput Door                                | F_WI512                     |
 | 6D3 | (Object) Construction Site Door                       | F_WI513                     |
 | 6D7 | (Game Object) ???                                     | F_CA060_MEDAL               |
 | 6D8 | (Object) Sunset Terrace Train                         | F_TT620                     |

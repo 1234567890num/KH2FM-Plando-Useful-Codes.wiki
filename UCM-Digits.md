@@ -1605,7 +1605,7 @@ Notes:
 | 896 | (NPC) Dale                                            | N_DC040_WM                  |
 | 897 | (Crowd) Cursed Medallions (Gamblers)                  | PRIZE_CA_GAMBLER            |
 | 898 | (Crowd) Cursed Medallions (Grim Reaper II)            | PRIZE_CA_SEA                |
-| 89A | (Enemy) Kamikaze Nobody (Cylinder)                    | EH_G_EX250                  |
+| 89A | (Enemy) Bomb Bell (Cylinder)                          | EH_G_EX250                  |
 | 89B | (Party) Riku (Hovercraft)                             | P_EH000_SIDECAR             |
 | 89C | (RTN) Hayner                                          | N_EX500_RAW_RTN             |
 | 89D | (RTN) Pence                                           | N_EX510_RAW_RTN             |
@@ -1648,8 +1648,8 @@ Notes:
 | 8C4 | (Game Object) Skateboard (Port Royal)                 | F_TT010_CA                  |
 | 8C5 | (Game Object) Skateboard (Space Paranoids)            | F_TT010_TR                  |
 | 8C6 | (Pause Dummy) Groundshaker                            | B_LK120_GM                  |
-| 8C7 | (Enemy) Shooter Nobody 1                              | EH_G_EX290                  |
-| 8C8 | (Enemy) Shooter Nobody 2                              | EH_G_EX320                  |
+| 8C7 | (Enemy) Speeder                                       | EH_G_EX290                  |
+| 8C8 | (Enemy) Spiked Roller                                 | EH_G_EX320                  |
 | 8CB | (Crowd) ???                                           | M_EX990_E_CROWD             |
 | 8CC | (Pause Dummy) Elizabeth                               | N_CA010_GM                  |
 | 8CD | (Pause Dummy) Will                                    | N_CA020_GM                  |
@@ -1686,7 +1686,7 @@ Notes:
 | 8EA | (Pause Dummy) Hercules                                | N_HE010_GM1                 |
 | 8EB | (Pause Dummy) Hercules                                | N_HE010_GM2                 |
 | 8EC | (Pause Dummy) Phil                                    | N_HE020_GM                  |
-| 8ED | (Enemy) Kamikaze Nobody (Dragon Xemnas)               | EH_G_EX250_FLY              |
+| 8ED | (Enemy) Bomb Bell (Dragon Xemnas)                     | EH_G_EX250_FLY              |
 | 8EE | (Enemy) Luxord's Card (Attacking)                     | B_EX210_EH                  |
 | 8EF | (Object) Ansem's Study Door                           | F_HB630_01                  |
 | 8F0 | (Large Enemy) Bolt Tower (Disney Castle) Swarm        | M_EX800_DC                  |

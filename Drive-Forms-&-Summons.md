@@ -36,21 +36,18 @@ patch=1,EE,201D6388,extended,0000102D
 
 # Anti Form Codes
 
-```
-// Current Anti Points (aka Anti Form EXP)
-patch=1,EE,2032EF40,extended,AAAAAAAA
-
-// Anti Points' Effect
-patch=1,EE,01D1A33D,extended,000000BB // Rank 1 Anti Form Chance (%) (Default 25%)
-patch=1,EE,21D1A340,extended,CCCCCCCC // Rank 1 Points Threshold (Default 10)
-patch=1,EE,01D1A345,extended,000000DD // Rank 2 Anti Form Chance (%) (Default 10%)
-patch=1,EE,21D1A348,extended,EEEEEEEE // Rank 2 Points Threshold (Default 5)
-patch=1,EE,01D1A34D,extended,000000FF // Rank 3 Anti Form Chance (%) (Default 0%)
-```
+| PS2 Address | PC Address |   Anchor   | Character                                 |
+|:-----------:|:----------:|:----------:|-------------------------------------------|
+|   032EF40   |   09AA480  |  Save+3410 | Current Anti Points                       |
+|   1D1A33D   |   2AA8DFD  | Btl0+345BD | Rank 1 Anti Form Chance (%) (Default 25%) |
+|   1D1A340   |   2AA8E00  | Btl0+345C0 | Rank 1 Points Threshold (Default 10)      |
+|   1D1A345   |   2AA8E05  | Btl0+345C5 | Rank 2 Anti Form Chance (%) (Default 10%) |
+|   1D1A348   |   2AA8E08  | Btl0+345C8 | Rank 2 Points Threshold (Default 5)       |
+|   1D1A34D   |   2AA8E0D  | Btl0+345CD | Rank 3 Anti Form Chance (%) (Default 0%)  |
 
 # General Drive Gauge Codes
 
-| PS2 Address | PC Address |   Anchor  | Character              |
+| PS2 Address | PC Address |   Anchor  | Content                |
 |:-----------:|:----------:|:---------:|------------------------|
 |   032F058   |   09AA598  | Save+3528 | Drive Bar % Fill       |
 |   032F059   |   09AA599  | Save+3529 | Current Drive Gauge    |
@@ -67,13 +64,13 @@ Notes:
 
 # Current Form & Summon
 
-| PS2 Address | PC Address |   Anchor  | Form           |
-|:-----------:|:----------:|:---------:|----------------|
-|   032F054   |   09AA594  | Save+3524 | Current Form   |
-|   032F055   |   09AA595  | Save+3525 | Current Summon |
-|   032F056   |   09AA596  | Save+3526 | Summon Level   |
-|   032F057   |   09AA597  | Save+3527 | Genie's Form   |
-|   032F214   |   09AA754  | Save+36E4 | Summon EXP     |
+| PS2 Address | PC Address |   Anchor  | Content           |
+|:-----------:|:----------:|:---------:|-------------------|
+|   032F054   |   09AA594  | Save+3524 | Current Form ID   |
+|   032F055   |   09AA595  | Save+3525 | Current Summon ID |
+|   032F056   |   09AA596  | Save+3526 | Summon Level      |
+|   032F057   |   09AA597  | Save+3527 | Genie's Form ID   |
+|   032F214   |   09AA754  | Save+36E4 | Summon EXP        |
 
 | Form ID | Form        | Summon ID | Summon         |
 |:-------:|-------------|:---------:|----------------|

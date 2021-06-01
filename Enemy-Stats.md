@@ -4,7 +4,7 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |:------:|-----------|--------------------|
 |    0   | Short     | Enemy ID           |
 |    2   | Short     | Level              |
-|    4   | Short[32] | Base HP            |
+|    4   | Short[32] | Base HP %          |
 |   44   | Short     | Damage Cap %%      |
 |   46   | Short     | Damage Floor %%    |
 |   48   | Short     | Physical Damage %  |
@@ -14,7 +14,7 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   50   | Short     | Darkness Damage %  |
 |   52   | Short     | Light Damage %     |
 |   54   | Short     | Universal Damage % |
-|   56   | Short     | EXP                |
+|   56   | Short     | Base EXP %         |
 |   58   | Int       | ???                |
 
 | PS2 Address | PC Address |   Anchor   | Enemy ID | Object                        |
@@ -248,3 +248,9 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D16AEC   |   2AA55AC  | Btl0+30D6C |    FB    | Mushroom IV                   |
 |   1D16B48   |   2AA5608  | Btl0+30DC8 |    FC    | Data Xigbar                   |
 |   1D16BA4   |   2AA5664  | Btl0+30E24 |    FD    | Data Saix                     |
+
+Notes:
+- Enemy ID is only used in this page. It's different from UCM or Fight ID.
+- The formula for HP and EXP is <img src="https://render.githubusercontent.com/render/math?math=\text{Listed Base}\times\text{Level Multiplier}"> rounded up. Don't forget that the value listed are all in percentages.
+- The formula for Damage Floor & Ceiling is <img src="https://render.githubusercontent.com/render/math?math=\text{Listed Base}\times\text{Max HP}">. This value is then compared to <img src="https://render.githubusercontent.com/render/math?math=\text{Attacker's Strength}-\text{Enemy's Defense}">. Don't forget that the value listed are all in squared percentages.
+- The damage % here are all in short while it's listed as bytes in the [slots](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Unit-Stat-Slots). It is untested how it will break things if you use the 2nd byte.

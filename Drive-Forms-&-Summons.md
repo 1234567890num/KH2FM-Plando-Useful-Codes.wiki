@@ -1,4 +1,4 @@
-# Drive Cheat Codes
+# Drive Cheat Codes (PS2 Only)
 
 ```
 //Use All Acquired Drive Forms Even Without Party Members
@@ -14,49 +14,25 @@ patch=1,EE,201C9B5C,extended,0000102D
 patch=1,EE,201D6388,extended,0000102D
 ```
 
-# Drive Rewards
-
-| Level | Summon  | Valor   | Wisdom  | Limit   | Master  | Final   |
-|:-----:|---------|---------|---------|---------|---------|---------|
-|   2   | 1D1A1EE | 1D1A22E | 1D1A266 | 1D1A29E | 1D1A2D6 | 1D1A30E |
-|   3   | 1D1A1F6 | 1D1A236 | 1D1A26E | 1D1A2A6 | 1D1A2DE | 1D1A316 |
-|   4   | 1D1A2FE | 1D1A23E | 1D1A276 | 1D1A2AE | 1D1A2E6 | 1D1A31E |
-|   5   | 1D1A206 | 1D1A246 | 1D1A27E | 1D1A2B6 | 1D1A2EE | 1D1A326 |
-|   6   | 1D1A20E | 1D1A24E | 1D1A286 | 1D1A2BE | 1D1A2F6 | 1D1A32E |
-|   7   | 1D1A216 | 1D1A256 | 1D1A28E | 1D1A2C6 | 1D1A2FE | 1D1A336 |
-
-# EXP To Next Level
-
-| Level | Summon  | Valor   | Wisdom  | Limit   | Master  | Final   |
-|:-----:|---------|---------|---------|---------|---------|---------|
-|   2   | 1D1A1F0 | 1D1A228 | 1D1A260 | 1D1A298 | 1D1A2D0 | 1D1A308 |
-|   3   | 1D1A1F8 | 1D1A230 | 1D1A268 | 1D1A2A0 | 1D1A2D8 | 1D1A310 |
-|   4   | 1D1A200 | 1D1A238 | 1D1A270 | 1D1A2A8 | 1D1A2E0 | 1D1A318 |
-|   5   | 1D1A208 | 1D1A240 | 1D1A278 | 1D1A2B0 | 1D1A2E8 | 1D1A320 |
-|   6   | 1D1A210 | 1D1A248 | 1D1A280 | 1D1A2B8 | 1D1A2F0 | 1D1A328 |
-|   7   | 1D1A218 | 1D1A250 | 1D1A288 | 1D1A2C0 | 1D1A2F8 | 1D1A330 |
-
-Note: Independent of EXP from previous levels.
-
 # Drive Gauge Costs
 
-```
-patch=1,EE,01CCB6E0,extended,000000XX //Valor Form
-patch=1,EE,01CCB710,extended,000000XX //Wisdom Form
-patch=1,EE,01CD2D30,extended,000000XX //Limit Form
-patch=1,EE,01CCB7A0,extended,000000XX //Master Form
-patch=1,EE,01CCB7D0,extended,000000XX //Final Form
-patch=1,EE,01CCB800,extended,000000XX //Anti Form
-patch=1,EE,01CD0480,extended,000000XX //Chicken Little
-patch=1,EE,01CCC370,extended,000000XX //Genie
-patch=1,EE,01CCC3A0,extended,000000XX //Stitch
-patch=1,EE,01CCEAA0,extended,000000XX //Peter Pan
-patch=1,EE,01CD1740,extended,000000XX //Auto Valor
-patch=1,EE,01CD1770,extended,000000XX //Auto Wisdom
-patch=1,EE,01CD2D60,extended,000000XX //Auto Limit
-patch=1,EE,01CD17A0,extended,000000XX //Auto Master
-patch=1,EE,01CD17D0,extended,000000XX //Auto Final
-```
+| PS2 Address | PC Address |   Anchor  | Action         |
+|:-----------:|:----------:|:---------:|----------------|
+|   1CCB6E0   |   2A5A190  | Sys3+03E0 | Valor Form     |
+|   1CCB710   |   2A5A1C0  | Sys3+0410 | Wisdom Form    |
+|   1CD2D30   |   2A617E0  | Sys3+7A30 | Limit Form     |
+|   1CCB7A0   |   2A5A250  | Sys3+04A0 | Master Form    |
+|   1CCB7D0   |   2A5A280  | Sys3+04D0 | Final Form     |
+|   1CCB800   |   2A5A2B0  | Sys3+0500 | Anti Form      |
+|   1CD0480   |   2A5EF30  | Sys3+5180 | Chicken Little |
+|   1CCC370   |   2A5AE20  | Sys3+1070 | Genie          |
+|   1CCC3A0   |   2A5AE50  | Sys3+10A0 | Stitch         |
+|   1CCEAA0   |   2A5D550  | Sys3+37A0 | Peter Pan      |
+|   1CD1740   |   2A601F0  | Sys3+6440 | Auto Valor     |
+|   1CD1770   |   2A60220  | Sys3+6470 | Auto Wisdom    |
+|   1CD2D60   |   2A61810  | Sys3+7A60 | Auto Limit     |
+|   1CD17A0   |   2A60250  | Sys3+64A0 | Auto Master    |
+|   1CD17D0   |   2A60280  | Sys3+64D0 | Auto Final     |
 
 # Anti Form Codes
 
@@ -74,63 +50,49 @@ patch=1,EE,01D1A34D,extended,000000FF // Rank 3 Anti Form Chance (%) (Default 0%
 
 # General Drive Gauge Codes
 
-```
-//During Gameplay
-patch=1,EE,01C6C900,extended,000000XX //Drive Bar Percentage Filled
-patch=1,EE,01C6C901,extended,000000XX //Current Drive Gauge
-patch=1,EE,01C6C902,extended,000000XX //Max Drive Gauge
-patch=1,EE,01C6C903,extended,000000XX //Max Form/Summon Duration Gauge Shown
-patch=1,EE,21C6C904,extended,XXXXXXXX //Remaining Form/Summon Time
-patch=1,EE,21C6C908,extended,XXXXXXXX //Max Form/Summon Time
-
-//During Transition
-patch=1,EE,0032F058,extended,000000XX //Drive Bar Percentage Filled
-patch=1,EE,0032F059,extended,000000XX //Current Drive Gauge
-patch=1,EE,0032F05A,extended,000000XX //Max Drive Gauge
-patch=1,EE,0032F05B,extended,000000XX //Max Form/Summon Duration Gauge Shown
-patch=1,EE,0032F05C,extended,XXXXXXXX //Remaining Form/Summon Time
-patch=1,EE,0032F060,extended,XXXXXXXX //Max Form/Summon Time
-```
+| PS2 Address | PC Address |   Anchor  | Character              |
+|:-----------:|:----------:|:---------:|------------------------|
+|   032F058   |   09AA598  | Save+3528 | Drive Bar % Fill       |
+|   032F059   |   09AA599  | Save+3529 | Current Drive Gauge    |
+|   032F05A   |   09AA59A  | Save+352A | Max Drive Gauge        |
+|   032F05B   |   09AA59B  | Save+352B | Max Drive Time Display |
+|   032F05C   |   09AA59C  | Save+352C | Current Drive Time     |
+|   032F060   |   09AA5A0  | Save+3530 | Max Drive Time         |
 
 Notes:
+- This only applies during room transitions. If you want to edit this during gameplay, edit [the slot stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Unit-Stat-Slots) directly.
 - The game will only let you have a max of 9 Drive Gauges normally. Going above it will cause graphical glitches but is functionally fine.
 - Times are in float.
 - The max duration gauge shown and the actual max duration are independent. Having them be different will make the gauge visibly drain faster/slower (affects Summon grinding).
 
 # Current Form & Summon
 
-```
-patch=1,EE,1032F054,extended,0000SSFF //Current Form & Summon
-patch=1,EE,0032F057,extended,000000FF //Genie's Form
-```
+| PS2 Address | PC Address |   Anchor  | Form           |
+|:-----------:|:----------:|:---------:|----------------|
+|   032F054   |   09AA594  | Save+3524 | Current Form   |
+|   032F055   |   09AA595  | Save+3525 | Current Summon |
+|   032F056   |   09AA596  | Save+3526 | Summon Level   |
+|   032F057   |   09AA597  | Save+3527 | Genie's Form   |
+|   032F214   |   09AA754  | Save+36E4 | Summon EXP     |
 
-| FF | Form        | SS | Summon         |
-|:--:|-------------|:--:|----------------|
-| 00 | Base Sora   | 00 | Base Sora      |
-| 01 | Valor Form  | 01 | Chicken Little |
-| 02 | Wisdom Form | 02 | Genie          |
-| 03 | Limit Form  | 03 | Stitch         |
-| 04 | Master Form | 04 | Peter Pan      |
-| 05 | Final Form  |    |                |
-| 06 | Anti Form   |    |                |
-| 07 | Mickey      |    |                |
+| Form ID | Form        | Summon ID | Summon         |
+|:-------:|-------------|:---------:|----------------|
+|    00   | Base Sora   |     00    | Base Sora      |
+|    01   | Valor Form  |     01    | Chicken Little |
+|    02   | Wisdom Form |     02    | Genie          |
+|    03   | Limit Form  |     03    | Stitch         |
+|    04   | Master Form |     04    | Peter Pan      |
+|    05   | Final Form  |           |                |
+|    06   | Anti Form   |           |                |
+|    07   | Mickey      |           |                |
 
 Notes:
 - Takes effect in room transitions. Requires the current & max time codes to work properly.
-- Trying to summon while a SS=00 code is active causes a softlock.
+- Trying to summon while there's a code to edit current summon active causes a softlock.
 - Setting higher values for forms or summons causes glitches or softlocks.
 - Mickey can't use pearl or his usual RC.
 - Driving and Summoning simultaneously eats up a large part of the memory, causing t-poses or softlocks.
 - It'll also cause problems when reverting, though there's no problem if you revert them both simultaneously using another code.
-
-# Summon's Stats
-
-```
-patch=1,EE,0032F056,extended,000000XX //Current Summon Level
-patch=1,EE,1032F214,extended,0000XXXX //Current Summon Level's EXP
-```
-
-Notes:
 - Increasing level above 7 will cause graphical glitches but is functionally fine.
 - EXP can carry over to the next level if you put too many. However, it won't bring you past whatever the normal level caps are at that moment.
 
@@ -144,25 +106,28 @@ Notes:
 |    4   | Int       | Form EXP     |
 |    8   | Short[24] | Abilities    |
 
-| Address | Form        |
-|---------|-------------|
-| 032EE24 | Valor Form  |
-| 032EE5C | Wisdom Form |
-| 032EE94 | Limit Form  |
-| 032EECC | Master Form |
-| 032EF04 | Final Form  |
-| 032EF3C | Anti Form   |
-| 032EF74 | Lion Sora   |
-| 032F01C | DW Roxas    |
+| PS2 Address | PC Address |   Anchor  | Form        |
+|:-----------:|:----------:|:---------:|-------------|
+|   032EE24   |   09AA364  | Save+32F4 | Valor Form  |
+|   032EE5C   |   09AA39C  | Save+332C | Wisdom Form |
+|   032EE94   |   09AA3D4  | Save+3364 | Limit Form  |
+|   032EECC   |   09AA40C  | Save+339C | Master Form |
+|   032EF04   |   09AA444  | Save+33D4 | Final Form  |
+|   032EF3C   |   09AA47C  | Save+340C | Anti Form   |
+|   032EF74   |   09AA4B4  | Save+3444 | Lion Sora   |
+|   032F01C   |   09AA55C  | Save+34EC | DW Roxas    |
 
 Notes:
-- See notes from Summon's Stats above
+- See notes about Summon's level & EXP above
 - The abilities are all set to 0 AP, which means they can't be toggled.
 - Don't have more than 80 abilities including all equipped Keyblades' and Base Sora's Passive abilities.
 
 # Default Form Abilities
 
-Note: The "Remove Growth Ability Rewards" code uses the immediate unused ability slot.
+Notes:
+- The unique abilities are mostly just flavor text; they don't actually do anything.
+- The "Remove Growth Ability Rewards" code uses the immediate unused ability slot.
+- Changing starting form abilities can be done at [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats#starting-stats)
 
 | Slot | Valor Form        | Wisdom Form       | Limit Form       | Master Form    | Final Form         | Anti Form      | Lion Sora         | Dual-Wield Roxas |
 |:----:|-------------------|-------------------|------------------|----------------|--------------------|----------------|-------------------|------------------|

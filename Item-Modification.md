@@ -25,8 +25,7 @@ Notes:
 - An AP Cost of 0 prevents equip toggle of that ability.
 - Only [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID) work for the name and description texts. Texts specific to each world won't work.
 - You can add 0x8000 to the text ID and it still seem to work fine.
-- Action ID are used by battle items and forms. These can be used to change what's displayed in the command menu (see [Command Menu Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Command-Menu-Modification) for details).
-- The item's prices are also listed in [Shop Offers & Prices](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Shop-Offers-&-Prices).
+- Action ID are used by battle items and forms. These can be used to change what's displayed in the command menu (see [Command Menu Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Command-Menu-Modification) for details).=
 
 # Special Property (WIP)
 

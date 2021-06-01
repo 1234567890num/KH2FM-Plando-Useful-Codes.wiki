@@ -515,24 +515,25 @@ Note: Twilight Town and Hollow Bastion shops also sell stuff from other worlds.
 
 Used for Hollow Bastion and Twilight Town expanded offers.
 
-| Address | Value | Shop                                                     |
-|---------|------:|----------------------------------------------------------|
-| 032DEC5 |     2 | Wallace's Weapon Shop (Twilight Town)                    |
-| 032DEC5 |     4 | Biggs' Armor Shop (Twilight Town)                        |
-| 032DEC5 |     8 | Jessie's Accessory Shop (Twilight Town)                  |
-| 032DEC5 |    10 | Wantz's Item Shop (Twilight Town)                        |
-| 032DEC5 |    20 | Elmina's Workshop (Twilight Town)                        |
-| 032DEC5 |    40 | Huey, Dewey, and Louie's Weapon Shop (Hollow Bastion)    |
-| 032DEC5 |    80 | Wedge's Armor Slot (Hollow Bastion)                      |
-| 032DEC6 |     1 | Huey, Dewey, and Louie's Accessory Shop (Hollow Bastion) |
-| 032DEC6 |     2 | Huey, Dewey, and Louie's Item Shop (Hollow Bastion)      |
-| 032DEC6 |     4 | Kupo's Moogle Shop (The Land of Dragons)                 |
-| 032DEC6 |     8 | Monty's Moogle Shop (Beast's Castle)                     |
-| 032DEC6 |    10 | Mosh's Moogle Shop (Olympus Coliseum)                    |
-| 032DEC6 |    20 | Mogjiro's Moogle Shop (Disney Castle)                    |
-| 032DEC6 |    40 | Morlock's Moogle Shop (Port Royal)                       |
-| 032DEC6 |    80 | Mojito's Moogle Shop (Agrabah)                           |
-| 032DEC7 |     1 | Gumo's Moogle Shop (Halloween Town)                      |
-| 032DEC7 |    80 | Kumop's Moogle Shop (Pride Lands)                        |
-| 032DEC8 |     2 | Mogtaro's Moogle Shop (Timeless River)                   |
-| 032DEC8 |     4 | Stiltzkin's Moogle Shop (The World that Never Was)       |
+| PS2 Address | PC Address |   Anchor  | Value | Shop                                                     |
+|:-----------:|:----------:|:---------:|------:|----------------------------------------------------------|
+|   032DEC5   |   09A9405  | Save+2395 |     2 | Wallace's Weapon Shop (Twilight Town)                    |
+|   032DEC5   |   09A9405  | Save+2395 |     4 | Biggs' Armor Shop (Twilight Town)                        |
+|   032DEC5   |   09A9405  | Save+2395 |     8 | Jessie's Accessory Shop (Twilight Town)                  |
+|   032DEC5   |   09A9405  | Save+2395 |    10 | Wantz's Item Shop (Twilight Town)                        |
+|   032DEC5   |   09A9405  | Save+2395 |    20 | Elmina's Workshop (Twilight Town)                        |
+|   032DEC5   |   09A9405  | Save+2395 |    40 | Huey, Dewey, and Louie's Weapon Shop (Hollow Bastion)    |
+|   032DEC5   |   09A9405  | Save+2395 |    80 | Wedge's Armor Slot (Hollow Bastion)                      |
+|   032DEC6   |   09A9406  | Save+2396 |     1 | Huey, Dewey, and Louie's Accessory Shop (Hollow Bastion) |
+|   032DEC6   |   09A9406  | Save+2396 |     2 | Huey, Dewey, and Louie's Item Shop (Hollow Bastion)      |
+|   032DEC6   |   09A9406  | Save+2396 |     4 | Kupo's Moogle Shop (The Land of Dragons)                 |
+|   032DEC6   |   09A9406  | Save+2396 |     8 | Monty's Moogle Shop (Beast's Castle)                     |
+|   032DEC6   |   09A9406  | Save+2396 |    10 | Mosh's Moogle Shop (Olympus Coliseum)                    |
+|   032DEC6   |   09A9406  | Save+2396 |    20 | Mogjiro's Moogle Shop (Disney Castle)                    |
+|   032DEC6   |   09A9406  | Save+2396 |    40 | Morlock's Moogle Shop (Port Royal)                       |
+|   032DEC6   |   09A9406  | Save+2396 |    80 | Mojito's Moogle Shop (Agrabah)                           |
+|   032DEC7   |   09A9407  | Save+2397 |     1 | Gumo's Moogle Shop (Halloween Town)                      |
+|   032DEC7   |   09A9407  | Save+2397 |    80 | Kumop's Moogle Shop (Pride Lands)                        |
+|   032DEC8   |   09A9408  | Save+2398 |     1 | Artemicion's Moogle Shop (Space Paranoids)               |
+|   032DEC8   |   09A9408  | Save+2398 |     2 | Mogtaro's Moogle Shop (Timeless River)                   |
+|   032DEC8   |   09A9408  | Save+2398 |     4 | Stiltzkin's Moogle Shop (The World that Never Was)       |

@@ -58,10 +58,10 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D126A4   |   2AA1164  | Btl0+2C924 |    25    | Surveillance Robot            |
 |   1D12700   |   2AA11C0  | Btl0+2C980 |    26    | Rapid Thruster                |
 |   1D1275C   |   2AA121C  | Btl0+2C9DC |    27    | Bolt Tower                    |
-|   1D127B8   |   2AA1278  | Btl0+2CA38 |    28    |                               |
+|   1D127B8   |   2AA1278  | Btl0+2CA38 |    28    | ???                           |
 |   1D12814   |   2AA12D4  | Btl0+2CA94 |    29    | Dusk                          |
-|   1D12870   |   2AA1330  | Btl0+2CAF0 |    2A    |                               |
-|   1D128CC   |   2AA138C  | Btl0+2CB4C |    2B    |                               |
+|   1D12870   |   2AA1330  | Btl0+2CAF0 |    2A    | ???                           |
+|   1D128CC   |   2AA138C  | Btl0+2CB4C |    2B    | ???                           |
 |   1D12928   |   2AA13E8  | Btl0+2CBA8 |    2C    | Dragoon                       |
 |   1D12984   |   2AA1444  | Btl0+2CC04 |    2D    | Assassin                      |
 |   1D129E0   |   2AA14A0  | Btl0+2CC60 |    2E    | Samurai                       |
@@ -98,16 +98,16 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D13504   |   2AA1FC4  | Btl0+2D784 |    4F    | Cornerstone Cage              |
 |   1D13560   |   2AA2020  | Btl0+2D7E0 |    50    | Shaman                        |
 |   1D135BC   |   2AA207C  | Btl0+2D83C |    51    | Aerial Knocker                |
-|   1D13618   |   2AA20D8  | Btl0+2D898 |    54    |                               |
-|   1D13674   |   2AA2134  | Btl0+2D8F4 |    55    |                               |
+|   1D13618   |   2AA20D8  | Btl0+2D898 |    54    | ???                           |
+|   1D13674   |   2AA2134  | Btl0+2D8F4 |    55    | ???                           |
 |   1D136D0   |   2AA2190  | Btl0+2D950 |    56    | Twilight Thorn                |
 |   1D1372C   |   2AA21EC  | Btl0+2D9AC |    57    | Xaldin                        |
 |   1D13788   |   2AA2248  | Btl0+2DA08 |    58    | Demyx                         |
 |   1D137E4   |   2AA22A4  | Btl0+2DA64 |    59    | Luxord                        |
 |   1D13840   |   2AA2300  | Btl0+2DAC0 |    5A    | Xemnas                        |
 |   1D1389C   |   2AA235C  | Btl0+2DB1C |    5B    | Hyena                         |
-|   1D138F8   |   2AA23B8  | Btl0+2DB78 |    5C    |                               |
-|   1D13954   |   2AA2414  | Btl0+2DBD4 |    5D    |                               |
+|   1D138F8   |   2AA23B8  | Btl0+2DB78 |    5C    | ???                           |
+|   1D13954   |   2AA2414  | Btl0+2DBD4 |    5D    | ???                           |
 |   1D139B0   |   2AA2470  | Btl0+2DC30 |    5E    | Scar                          |
 |   1D13A0C   |   2AA24CC  | Btl0+2DC8C |    5F    | Groundshaker                  |
 |   1D13A68   |   2AA2528  | Btl0+2DCE8 |    62    | Illuminator                   |
@@ -120,7 +120,7 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D13CEC   |   2AA27AC  | Btl0+2DF6C |    69    | Pirate C (Gun)                |
 |   1D13D48   |   2AA2808  | Btl0+2DFC8 |    6A    | Hostile Program               |
 |   1D13DA4   |   2AA2864  | Btl0+2E024 |    6B    | Lilliput Town                 |
-|   1D13E00   |   2AA28C0  | Btl0+2E080 |    6C    |                               |
+|   1D13E00   |   2AA28C0  | Btl0+2E080 |    6C    | ???                           |
 |   1D13E5C   |   2AA291C  | Btl0+2E0DC |    6D    | Palace Gate                   |
 |   1D13EB8   |   2AA2978  | Btl0+2E138 |    6E    | Scene of Fire Building        |
 |   1D13F14   |   2AA29D4  | Btl0+2E194 |    6F    | Cogsworth                     |
@@ -134,7 +134,7 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D141F4   |   2AA2CB4  | Btl0+2E474 |    7A    | Volcanic Lord                 |
 |   1D14250   |   2AA2D10  | Btl0+2E4D0 |    7B    | Blizzard Lord                 |
 |   1D142AC   |   2AA2D6C  | Btl0+2E52C |    7C    | Grim Reaper II                |
-|   1D14308   |   2AA2DC8  | Btl0+2E588 |    7D    |                               |
+|   1D14308   |   2AA2DC8  | Btl0+2E588 |    7D    | ???                           |
 |   1D14364   |   2AA2E24  | Btl0+2E5E4 |    7E    | Bookmaster                    |
 |   1D143C0   |   2AA2E80  | Btl0+2E640 |    7F    | Boat Pete                     |
 |   1D1441C   |   2AA2EDC  | Btl0+2E69C |    80    | Pete II                       |
@@ -153,7 +153,7 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D148C8   |   2AA3388  | Btl0+2EB48 |    8D    | MCP                           |
 |   1D14924   |   2AA33E4  | Btl0+2EBA4 |    8E    | Cloud (Ally)                  |
 |   1D14980   |   2AA3440  | Btl0+2EC00 |    8F    | Yuffie (Ally)                 |
-|   1D149DC   |   2AA349C  | Btl0+2EC5C |    90    |                               |
+|   1D149DC   |   2AA349C  | Btl0+2EC5C |    90    | ???                           |
 |   1D14A38   |   2AA34F8  | Btl0+2ECB8 |    91    | Shadow Roxas                  |
 |   1D14A94   |   2AA3554  | Btl0+2ED14 |    92    | Bailey Gate                   |
 |   1D14AF0   |   2AA35B0  | Btl0+2ED70 |    93    | Mickey                        |
@@ -242,9 +242,9 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D168C4   |   2AA5384  | Btl0+30B44 |    F4    | Terra                         |
 |   1D16920   |   2AA53E0  | Btl0+30BA0 |    F5    | Data Axel                     |
 |   1D1697C   |   2AA543C  | Btl0+30BFC |    F6    | Data Xaldin                   |
-|   1D169D8   |   2AA5498  | Btl0+30C58 |    F7    |                               |
-|   1D16A34   |   2AA54F4  | Btl0+30CB4 |    F8    |                               |
-|   1D16A90   |   2AA5550  | Btl0+30D10 |    F9    |                               |
+|   1D169D8   |   2AA5498  | Btl0+30C58 |    F7    | ???                           |
+|   1D16A34   |   2AA54F4  | Btl0+30CB4 |    F8    | ???                           |
+|   1D16A90   |   2AA5550  | Btl0+30D10 |    F9    | ???                           |
 |   1D16AEC   |   2AA55AC  | Btl0+30D6C |    FB    | Mushroom IV                   |
 |   1D16B48   |   2AA5608  | Btl0+30DC8 |    FC    | Data Xigbar                   |
 |   1D16BA4   |   2AA5664  | Btl0+30E24 |    FD    | Data Saix                     |

@@ -1,3 +1,5 @@
+These can be used to edit object's stats. All edits made to enemies here are temporary while some edits toward the party are permanent (particularly Max HP, MP, and Drive).
+
 # Format
 
 | Offset | Type  | Content                |
@@ -45,8 +47,11 @@
 |   1C6B410   |   2A1F898  | Slot 9  |
 |   1C6B1A8   |   2A1F620  | Slot 10 |
 |   1C6AF40   |   2A1F3A8  | Slot 11 |
+|   1C6ACD8   |   2A1F130  | Slot 12 |
 
 Notes:
+- There's more than 12 slots, but they're unused most of the time.
 - The game loads the characters in order of Sora -> party -> ally -> enemies.
 - If Sora enters a battle in drive forms/summons, the used party member(s) won't be considered for slots until they return. This moves all other units forward in the slot order.
 - This means that if you want to edit a boss' stats when fighting with a party, you might have to edit 3 slots (one for base/Limit, one for Valor/Wisdom, one for Master/Final/Summon).
+- Cutscenes might mess around with these slots, so be careful when editing these.

@@ -36,14 +36,14 @@ patch=1,EE,201D6388,extended,0000102D
 
 # Anti Form Codes
 
-| PS2 Address | PC Address |   Anchor   | Character                                 |
-|:-----------:|:----------:|:----------:|-------------------------------------------|
-|   032EF40   |   09AA480  |  Save+3410 | Current Anti Points                       |
-|   1D1A33D   |   2AA8DFD  | Btl0+345BD | Rank 1 Anti Form Chance (%) (Default 25%) |
-|   1D1A340   |   2AA8E00  | Btl0+345C0 | Rank 1 Points Threshold (Default 10)      |
-|   1D1A345   |   2AA8E05  | Btl0+345C5 | Rank 2 Anti Form Chance (%) (Default 10%) |
-|   1D1A348   |   2AA8E08  | Btl0+345C8 | Rank 2 Points Threshold (Default 5)       |
-|   1D1A34D   |   2AA8E0D  | Btl0+345CD | Rank 3 Anti Form Chance (%) (Default 0%)  |
+| PS2 Address | PC Address |   Anchor   | Character                 |
+|:-----------:|:----------:|:----------:|---------------------------|
+|   032EF40   |   09AA480  |  Save+3410 | Current Anti Points       |
+|   1D1A33D   |   2AA8DFD  | Btl0+345BD | Rank 1 Anti Form Chance % |
+|   1D1A340   |   2AA8E00  | Btl0+345C0 | Rank 1 Points Threshold   |
+|   1D1A345   |   2AA8E05  | Btl0+345C5 | Rank 2 Anti Form Chance % |
+|   1D1A348   |   2AA8E08  | Btl0+345C8 | Rank 2 Points Threshold   |
+|   1D1A34D   |   2AA8E0D  | Btl0+345CD | Rank 3 Anti Form Chance % |
 
 # General Drive Gauge Codes
 

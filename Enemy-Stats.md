@@ -141,7 +141,7 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D14478   |   2AA2F38  | Btl0+2E6F8 |    81    | MCP's Wall Panel              |
 |   1D144D4   |   2AA2F94  | Btl0+2E754 |    82    | Riku                          |
 |   1D14530   |   2AA2FF0  | Btl0+2E7B0 |    83    | Leon (Ally)                   |
-|   1D1458C   |   2AA304C  | Btl0+2E80C |    84    | Demyx's Clones                |
+|   1D1458C   |   2AA304C  | Btl0+2E80C |    84    | Demyx's Clone                 |
 |   1D145E8   |   2AA30A8  | Btl0+2E868 |    85    | Xigbar                        |
 |   1D14644   |   2AA3104  | Btl0+2E8C4 |    86    | Saix                          |
 |   1D146A0   |   2AA3160  | Btl0+2E920 |    87    | Seifer (Day 1/Struggle)       |
@@ -233,10 +233,10 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D16588   |   2AA5048  | Btl0+30808 |    EB    | Mad Ride                      |
 |   1D165E4   |   2AA50A4  | Btl0+30864 |    EC    | Reckless                      |
 |   1D16640   |   2AA5100  | Btl0+308C0 |    ED    | CoR Stalactite                |
-|   1D1669C   |   2AA515C  | Btl0+3091C |    EE    | CoR Valves                    |
+|   1D1669C   |   2AA515C  | Btl0+3091C |    EE    | CoR Valve                     |
 |   1D166F8   |   2AA51B8  | Btl0+30978 |    EF    | Data Xemnas                   |
 |   1D16754   |   2AA5214  | Btl0+309D4 |    F0    | Data Demyx                    |
-|   1D167B0   |   2AA5270  | Btl0+30A30 |    F1    | Data Demyx's Clones           |
+|   1D167B0   |   2AA5270  | Btl0+30A30 |    F1    | Data Demyx's Clone            |
 |   1D1680C   |   2AA52CC  | Btl0+30A8C |    F2    | Data Roxas                    |
 |   1D16868   |   2AA5328  | Btl0+30AE8 |    F3    | Data Luxord                   |
 |   1D168C4   |   2AA5384  | Btl0+30B44 |    F4    | Terra                         |

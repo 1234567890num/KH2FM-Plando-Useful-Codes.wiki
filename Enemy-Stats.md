@@ -87,8 +87,8 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D13110   |   2AA1BD0  | Btl0+2D390 |    42    | Devastator                    |
 |   1D1316C   |   2AA1C2C  | Btl0+2D3EC |    43    | Lance Soldier                 |
 |   1D131C8   |   2AA1C88  | Btl0+2D448 |    44    | Driller Mole                  |
-|   1D13224   |   2AA1CE4  | Btl0+2D4A4 |    45    |                               |
-|   1D13280   |   2AA1D40  | Btl0+2D500 |    46    |                               |
+|   1D13224   |   2AA1CE4  | Btl0+2D4A4 |    45    | ???                           |
+|   1D13280   |   2AA1D40  | Btl0+2D500 |    46    | ???                           |
 |   1D132DC   |   2AA1D9C  | Btl0+2D55C |    47    | Shan Yu                       |
 |   1D13338   |   2AA1DF8  | Btl0+2D5B8 |    48    | Hayabusa                      |
 |   1D13394   |   2AA1E54  | Btl0+2D614 |    49    | Beast                         |
@@ -158,7 +158,7 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D14A94   |   2AA3554  | Btl0+2ED14 |    92    | Bailey Gate                   |
 |   1D14AF0   |   2AA35B0  | Btl0+2ED70 |    93    | Mickey                        |
 |   1D14B4C   |   2AA360C  | Btl0+2EDCC |    94    | Axel I                        |
-|   1D14BA8   |   2AA3668  | Btl0+2EE28 |    95    | Toy Soldier & Graveyard       |
+|   1D14BA8   |   2AA3668  | Btl0+2EE28 |    95    | Toy Soldier/Graveyard         |
 |   1D14C04   |   2AA36C4  | Btl0+2EE84 |    96    | Hayner                        |
 |   1D14C60   |   2AA3720  | Btl0+2EEE0 |    98    | Timon & Pumbaa                |
 |   1D14CBC   |   2AA377C  | Btl0+2EF3C |    99    | Core                          |

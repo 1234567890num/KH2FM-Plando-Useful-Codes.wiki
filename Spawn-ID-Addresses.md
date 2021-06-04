@@ -39,7 +39,7 @@ These values are updated when an event happens and the corresponding [story flag
 |   032BED0   |   09A7410  | Save+03A0 |    02    |    18   | On the Train                                               |
 |   032BED6   |   09A7416  | Save+03A6 |    02    |    19   | The Tower                                                  |
 |   032BEDC   |   09A741C  | Save+03AC |    02    |    1A   | Tower: Entryway                                            |
-|   032BEE2   |   09A7422  | Save+03B2 |    02    |    1B   | Tower: Sorcerer´s Loft                                     |
+|   032BEE2   |   09A7422  | Save+03B2 |    02    |    1B   | Tower: Sorcerer's Loft                                     |
 |   032BEE8   |   09A7428  | Save+03B8 |    02    |    1C   | Tower: Wardrobe                                            |
 |   032BEEE   |   09A742E  | Save+03BE |    02    |    1D   | Tower: Star Chamber                                        |
 |   032BEF4   |   09A7434  | Save+03C4 |    02    |    1E   | Tower: Moon Chamber                                        |
@@ -62,7 +62,7 @@ These values are updated when an event happens and the corresponding [story flag
 |   032C14C   |   09A768C  | Save+061C |    04    |    02   | The Great Maw                                              |
 |   032C152   |   09A7692  | Save+0622 |    04    |    03   | Crystal Fissure                                            |
 |   032C158   |   09A7698  | Save+0628 |    04    |    04   | Castle Gate                                                |
-|   032C15E   |   09A769E  | Save+062E |    04    |    05   | Ansem´s Study                                              |
+|   032C15E   |   09A769E  | Save+062E |    04    |    05   | Ansem's Study                                              |
 |   032C164   |   09A76A4  | Save+0634 |    04    |    06   | Postern                                                    |
 |   032C16A   |   09A76AA  | Save+063A |    04    |    07   | Restoration Site (Intact)                                  |
 |   032C170   |   09A76B0  | Save+0640 |    04    |    08   | Bailey (Intact)                                            |
@@ -70,9 +70,9 @@ These values are updated when an event happens and the corresponding [story flag
 |   032C17C   |   09A76BC  | Save+064C |    04    |    0A   | Marketplace                                                |
 |   032C182   |   09A76C2  | Save+0652 |    04    |    0B   | Corridors                                                  |
 |   032C188   |   09A76C8  | Save+0658 |    04    |    0C   | Heartless Manufactory                                      |
-|   032C18E   |   09A76CE  | Save+065E |    04    |    0D   | Merlin´s House                                             |
+|   032C18E   |   09A76CE  | Save+065E |    04    |    0D   | Merlin's House                                             |
 |   032C194   |   09A76D4  | Save+0664 |    04    |    0E   | Castle Oblivion                                            |
-|   032C19A   |   09A76DA  | Save+066A |    04    |    0F   | Ansem´s Study                                              |
+|   032C19A   |   09A76DA  | Save+066A |    04    |    0F   | Ansem's Study                                              |
 |   032C1A0   |   09A76E0  | Save+0670 |    04    |    10   | Ravine Trail                                               |
 |   032C1A6   |   09A76E6  | Save+0676 |    04    |    11   | The Great Maw                                              |
 |   032C1AC   |   09A76EC  | Save+067C |    04    |    12   | Restoration Site (Destroyed)                               |
@@ -91,8 +91,8 @@ These values are updated when an event happens and the corresponding [story flag
 |   032C224   |   09A7764  | Save+06F4 |    04    |    26   | Station of Oblivion                                        |
 |   032C2C0   |   09A7800  | Save+0790 |    05    |    00   | Entrance Hall                                              |
 |   032C2C6   |   09A7806  | Save+0796 |    05    |    01   | Parlor                                                     |
-|   032C2CC   |   09A780C  | Save+079C |    05    |    02   | Belle´s Room                                               |
-|   032C2D2   |   09A7812  | Save+07A2 |    05    |    03   | The Beast´s Room                                           |
+|   032C2CC   |   09A780C  | Save+079C |    05    |    02   | Belle's Room                                               |
+|   032C2D2   |   09A7812  | Save+07A2 |    05    |    03   | The Beast's Room                                           |
 |   032C2D8   |   09A7818  | Save+07A8 |    05    |    04   | Ballroom (Light)                                           |
 |   032C2DE   |   09A781E  | Save+07AE |    05    |    05   | Ballroom (Dark)                                            |
 |   032C2E4   |   09A7824  | Save+07B4 |    05    |    06   | Courtyard                                                  |
@@ -111,7 +111,7 @@ These values are updated when an event happens and the corresponding [story flag
 |   032C452   |   09A7992  | Save+0922 |    06    |    03   | Underworld Entrance                                        |
 |   032C458   |   09A7998  | Save+0928 |    06    |    04   | Coliseum Foyer                                             |
 |   032C45E   |   09A799E  | Save+092E |    06    |    05   | Valley of the Dead                                         |
-|   032C464   |   09A79A4  | Save+0934 |    06    |    06   | Hades´ Chamber                                             |
+|   032C464   |   09A79A4  | Save+0934 |    06    |    06   | Hades' Chamber                                             |
 |   032C46A   |   09A79AA  | Save+093A |    06    |    07   | Cave of the Dead: Entrance                                 |
 |   032C470   |   09A79B0  | Save+0940 |    06    |    08   | Well of Captivity                                          |
 |   032C476   |   09A79B6  | Save+0946 |    06    |    09   | The Underdrome                                             |
@@ -127,7 +127,7 @@ These values are updated when an event happens and the corresponding [story flag
 |   032C4B2   |   09A79F2  | Save+0982 |    06    |    13   | The Underdrome (Hades)                                     |
 |   032C5C0   |   09A7B00  | Save+0A90 |    07    |    00   | Agrabah                                                    |
 |   032C5C6   |   09A7B06  | Save+0A96 |    07    |    01   | Bazaar                                                     |
-|   032C5CC   |   09A7B0C  | Save+0A9C |    07    |    02   | The Peddler´s Shop (Poor)                                  |
+|   032C5CC   |   09A7B0C  | Save+0A9C |    07    |    02   | The Peddler's Shop (Poor)                                  |
 |   032C5D2   |   09A7B12  | Save+0AA2 |    07    |    03   | The Palace                                                 |
 |   032C5D8   |   09A7B18  | Save+0AA8 |    07    |    04   | Vault                                                      |
 |   032C5DE   |   09A7B1E  | Save+0AAE |    07    |    05   | Above Agrabah                                              |
@@ -139,7 +139,7 @@ These values are updated when an event happens and the corresponding [story flag
 |   032C608   |   09A7B48  | Save+0AD8 |    07    |    0C   | The Cave of Wonders: Valley of Stone                       |
 |   032C60E   |   09A7B4E  | Save+0ADE |    07    |    0D   | The Cave of Wonders: Chasm of Challenges                   |
 |   032C614   |   09A7B54  | Save+0AE4 |    07    |    0E   | Sandswept Ruins                                            |
-|   032C61A   |   09A7B5A  | Save+0AEA |    07    |    0F   | The Peddler´s Shop (Rich)                                  |
+|   032C61A   |   09A7B5A  | Save+0AEA |    07    |    0F   | The Peddler's Shop (Rich)                                  |
 |   032C740   |   09A7C80  | Save+0C10 |    08    |    00   | Bamboo Grove                                               |
 |   032C746   |   09A7C86  | Save+0C16 |    08    |    01   | Encampment                                                 |
 |   032C74C   |   09A7C8C  | Save+0C1C |    08    |    02   | Checkpoint                                                 |
@@ -155,10 +155,10 @@ These values are updated when an event happens and the corresponding [story flag
 |   032C788   |   09A7CC8  | Save+0C58 |    08    |    0C   | Village                                                    |
 |   032C8C0   |   09A7E00  | Save+0D90 |    09    |    00   | The Hundred Acre Wood                                      |
 |   032C8C6   |   09A7E06  | Save+0D96 |    09    |    01   | Starry Hill                                                |
-|   032C8CC   |   09A7E0C  | Save+0D9C |    09    |    02   | Pooh Bear´s House                                          |
-|   032C8D2   |   09A7E12  | Save+0DA2 |    09    |    03   | Rabbit´s House                                             |
-|   032C8D8   |   09A7E18  | Save+0DA8 |    09    |    04   | Piglet´s House                                             |
-|   032C8DE   |   09A7E1E  | Save+0DAE |    09    |    05   | Kanga´s House                                              |
+|   032C8CC   |   09A7E0C  | Save+0D9C |    09    |    02   | Pooh Bear's House                                          |
+|   032C8D2   |   09A7E12  | Save+0DA2 |    09    |    03   | Rabbit's House                                             |
+|   032C8D8   |   09A7E18  | Save+0DA8 |    09    |    04   | Piglet's House                                             |
+|   032C8DE   |   09A7E1E  | Save+0DAE |    09    |    05   | Kanga's House                                              |
 |   032C8E4   |   09A7E24  | Save+0DB4 |    09    |    06   | A Windsday Tale                                            |
 |   032C8EA   |   09A7E2A  | Save+0DBA |    09    |    07   | The Honey Hunt                                             |
 |   032C8F0   |   09A7E30  | Save+0DC0 |    09    |    08   | Blossom Valley                                             |
@@ -181,7 +181,7 @@ These values are updated when an event happens and the corresponding [story flag
 |   032CA9A   |   09A7FDA  | Save+0F6A |    0A    |    0F   | The Savannah (Groundshaker)                                |
 |   032CAA0   |   09A7FE0  | Save+0F70 |    0A    |    10   | Wildebeest Valley (Past)                                   |
 |   032CBC0   |   09A8100  | Save+1090 |    0B    |    00   | Triton's Throne                                            |
-|   032CBC6   |   09A8106  | Save+1096 |    0B    |    01   | Ariel´s Grotto                                             |
+|   032CBC6   |   09A8106  | Save+1096 |    0B    |    01   | Ariel's Grotto                                             |
 |   032CBCC   |   09A810C  | Save+109C |    0B    |    02   | Undersea Courtyard (Day)                                   |
 |   032CBD2   |   09A8112  | Save+10A2 |    0B    |    03   | Undersea Courtyard (Dawn)                                  |
 |   032CBD8   |   09A8118  | Save+10A8 |    0B    |    04   | The Palace: Performance Hall                               |
@@ -206,17 +206,17 @@ These values are updated when an event happens and the corresponding [story flag
 |   032CED8   |   09A8418  | Save+13A8 |    0D    |    04   | Lilliput                                                   |
 |   032CEDE   |   09A841E  | Save+13AE |    0D    |    05   | Building Site                                              |
 |   032CEE4   |   09A8424  | Save+13B4 |    0D    |    06   | Scene of the Fire                                          |
-|   032CEEA   |   09A842A  | Save+13BA |    0D    |    07   | Mickey´s House                                             |
-|   032CEF0   |   09A8430  | Save+13C0 |    0D    |    08   | Villain´s Vale                                             |
+|   032CEEA   |   09A842A  | Save+13BA |    0D    |    07   | Mickey's House                                             |
+|   032CEF0   |   09A8430  | Save+13C0 |    0D    |    08   | Villain's Vale                                             |
 |   032D040   |   09A8580  | Save+1510 |    0E    |    00   | Halloween Town Square                                      |
-|   032D046   |   09A8586  | Save+1516 |    0E    |    01   | Dr. Finklestein´s Lab                                      |
+|   032D046   |   09A8586  | Save+1516 |    0E    |    01   | Dr. Finklestein's Lab                                      |
 |   032D04C   |   09A858C  | Save+151C |    0E    |    02   | Graveyard                                                  |
 |   032D052   |   09A8592  | Save+1522 |    0E    |    03   | Curly Hill                                                 |
 |   032D058   |   09A8598  | Save+1528 |    0E    |    04   | Hinterlands                                                |
 |   032D05E   |   09A859E  | Save+152E |    0E    |    05   | Yuletide Hill                                              |
 |   032D064   |   09A85A4  | Save+1534 |    0E    |    06   | Candy Cane Lane                                            |
 |   032D06A   |   09A85AA  | Save+153A |    0E    |    07   | Christmas Tree Plaza                                       |
-|   032D070   |   09A85B0  | Save+1540 |    0E    |    08   | Santa´s House                                              |
+|   032D070   |   09A85B0  | Save+1540 |    0E    |    08   | Santa's House                                              |
 |   032D076   |   09A85B6  | Save+1546 |    0E    |    09   | Toy Factory: Shipping and Receiving                        |
 |   032D07C   |   09A85BC  | Save+154C |    0E    |    0A   | Toy Factory: The Wrapping Room                             |
 |   032D1C0   |   09A8700  | Save+1690 |    0F    |    00   | World Map                                                  |
@@ -224,14 +224,14 @@ These values are updated when an event happens and the corresponding [story flag
 |   032D346   |   09A8886  | Save+1816 |    10    |    01   | Harbor                                                     |
 |   032D34C   |   09A888C  | Save+181C |    10    |    02   | Town                                                       |
 |   032D352   |   09A8892  | Save+1822 |    10    |    03   | The Interceptor                                            |
-|   032D358   |   09A8898  | Save+1828 |    10    |    04   | The Interceptor: Ship´s Hold                               |
+|   032D358   |   09A8898  | Save+1828 |    10    |    04   | The Interceptor: Ship's Hold                               |
 |   032D35E   |   09A889E  | Save+182E |    10    |    05   | The Black Pearl                                            |
-|   032D364   |   09A88A4  | Save+1834 |    10    |    06   | The Black Pearl: Captain´s Stateroom                       |
+|   032D364   |   09A88A4  | Save+1834 |    10    |    06   | The Black Pearl: Captain's Stateroom                       |
 |   032D36A   |   09A88AA  | Save+183A |    10    |    07   | The Interceptor                                            |
 |   032D370   |   09A88B0  | Save+1840 |    10    |    08   | Isla de Muerta: Rock Face (1st Visit with The Interceptor) |
 |   032D376   |   09A88B6  | Save+1846 |    10    |    09   | Isla de Muerta: Cave Mouth                                 |
 |   032D37C   |   09A88BC  | Save+184C |    10    |    0A   | Isla de Muerta: Treasure Heap                              |
-|   032D382   |   09A88C2  | Save+1852 |    10    |    0B   | Ship Graveyard: The Interceptor´s Hold                     |
+|   032D382   |   09A88C2  | Save+1852 |    10    |    0B   | Ship Graveyard: The Interceptor's Hold                     |
 |   032D388   |   09A88C8  | Save+1858 |    10    |    0C   | Isla de Muerta: Powder Store                               |
 |   032D38E   |   09A88CE  | Save+185E |    10    |    0D   | Isla de Muerta: Moonlight Nook                             |
 |   032D394   |   09A88D4  | Save+1864 |    10    |    0E   | Ship Graveyard: Seadrift Keep                              |
@@ -243,7 +243,7 @@ These values are updated when an event happens and the corresponding [story flag
 |   032D3B8   |   09A88F8  | Save+1888 |    10    |    14   | The Black Pearl                                            |
 |   032D3BE   |   09A88FE  | Save+188E |    10    |    15   | The Interceptor                                            |
 |   032D3C4   |   09A8904  | Save+1894 |    10    |    16   | The Interceptor                                            |
-|   032D3CA   |   09A890A  | Save+189A |    10    |    17   | The Black Pearl: Captain´s Stateroom                       |
+|   032D3CA   |   09A890A  | Save+189A |    10    |    17   | The Black Pearl: Captain's Stateroom                       |
 |   032D3D0   |   09A8910  | Save+18A0 |    10    |    18   | Harbor                                                     |
 |   032D3D6   |   09A8916  | Save+18A6 |    10    |    19   | Isla de Muerta: Rock Face (1st Visit with The Black Pearl) |
 |   032D4C0   |   09A8A00  | Save+1990 |    11    |    00   | Pit Cell                                                   |
@@ -261,23 +261,23 @@ These values are updated when an event happens and the corresponding [story flag
 |   032D640   |   09A8B80  | Save+1B10 |    12    |    00   | Where Nothing Gathers                                      |
 |   032D646   |   09A8B86  | Save+1B16 |    12    |    01   | Alley to Between                                           |
 |   032D64C   |   09A8B8C  | Save+1B1C |    12    |    02   | Fragment Crossing                                          |
-|   032D652   |   09A8B92  | Save+1B22 |    12    |    03   | Memory´s Skyscraper                                        |
+|   032D652   |   09A8B92  | Save+1B22 |    12    |    03   | Memory's Skyscraper                                        |
 |   032D658   |   09A8B98  | Save+1B28 |    12    |    04   | The Brink of Despair                                       |
 |   032D65E   |   09A8B9E  | Save+1B2E |    12    |    05   | The Soundless Prison                                       |
-|   032D664   |   09A8BA4  | Save+1B34 |    12    |    06   | Nothing´s Call                                             |
+|   032D664   |   09A8BA4  | Save+1B34 |    12    |    06   | Nothing's Call                                             |
 |   032D66A   |   09A8BAA  | Save+1B3A |    12    |    07   | Crooked Ascension (Going Up)                               |
 |   032D670   |   09A8BB0  | Save+1B40 |    12    |    08   | Crooked Ascension (Going Down)                             |
-|   032D676   |   09A8BB6  | Save+1B46 |    12    |    09   | Twilight´s View                                            |
+|   032D676   |   09A8BB6  | Save+1B46 |    12    |    09   | Twilight's View                                            |
 |   032D67C   |   09A8BBC  | Save+1B4C |    12    |    0A   | Hall of Empty Melodies (Lower Level)                       |
 |   032D682   |   09A8BC2  | Save+1B52 |    12    |    0B   | Hall of Empty Melodies (Upper Level)                       |
-|   032D688   |   09A8BC8  | Save+1B58 |    12    |    0C   | Naught´s Skyway                                            |
+|   032D688   |   09A8BC8  | Save+1B58 |    12    |    0C   | Naught's Skyway                                            |
 |   032D68E   |   09A8BCE  | Save+1B5E |    12    |    0D   | Proof of Existence                                         |
-|   032D694   |   09A8BD4  | Save+1B64 |    12    |    0E   | Havoc´s Divide                                             |
+|   032D694   |   09A8BD4  | Save+1B64 |    12    |    0E   | Havoc's Divide                                             |
 |   032D69A   |   09A8BDA  | Save+1B6A |    12    |    0F   | Addled Impasse                                             |
-|   032D6A0   |   09A8BE0  | Save+1B70 |    12    |    10   | Naught´s Approach                                          |
-|   032D6A6   |   09A8BE6  | Save+1B76 |    12    |    11   | Ruin and Creation´s Passage                                |
+|   032D6A0   |   09A8BE0  | Save+1B70 |    12    |    10   | Naught's Approach                                          |
+|   032D6A6   |   09A8BE6  | Save+1B76 |    12    |    11   | Ruin and Creation's Passage                                |
 |   032D6AC   |   09A8BEC  | Save+1B7C |    12    |    12   | The Altar of Naught                                        |
-|   032D6B2   |   09A8BF2  | Save+1B82 |    12    |    13   | Memory´s Contortion                                        |
+|   032D6B2   |   09A8BF2  | Save+1B82 |    12    |    13   | Memory's Contortion                                        |
 |   032D6B8   |   09A8BF8  | Save+1B88 |    12    |    14   | The World of Nothing (Xemnas II)                           |
 |   032D6BE   |   09A8BFE  | Save+1B8E |    12    |    15   | Station of Awakening (Roxas)                               |
 |   032D6C4   |   09A8C04  | Save+1B94 |    12    |    16   | The World of Nothing (Dragon Xemnas)                       |

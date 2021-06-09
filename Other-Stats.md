@@ -67,6 +67,8 @@ Values are in frames (60 frames per second).
 |   032FB14   |   09AB054  | Save+3FE4 | Used Stitch         |
 |   032FB16   |   09AB056  | Save+3FE6 | Used Peter Pan      |
 
+Note: Game difficulty -> 0=Beginner, 1=Standard, 2=Proud, 3=Critical
+
 # Running Speed
 
 Values are in float. Default values are notated in parentheses.
@@ -120,6 +122,9 @@ patch=1,EE,00347E08,extended,0000000P
 |   032F210   |   09AA750  | Save+36E0 | Party EXP     |
 |   032F8E0   |   09AAE20  | Save+3DB0 | Mickey Points |
 |   0330560   |   09ABAA0  | Save+4A30 | Synthesis EXP |
+|   0347E08   |   0AB9038  |    ---    | Pause Status  |
+
+Note: Pause Status -> 0=pause enabled, 1=paused, 2=pause disabled, 3=menu, 4=dying, 5=continue screen
 
 # Menu
 

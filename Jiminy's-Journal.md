@@ -117,7 +117,7 @@ Unlocks when the value is 1 or more. Locks when the value is 0.
 |   032F4A2   |   09AA9E2  | Save+3972 | Reversal                    |
 |   032F4A4   |   09AA9E4  | Save+3974 | Duel Stance                 |
 |   032F4A6   |   09AA9E6  | Save+3976 | Learn                       |
-|   032F4A8   |   09AA9E8  | Save+3978 | Sniper                      |
+|   032F4A8   |   09AA9E8  | Save+3978 | Warp Snipe                  |
 |   032F4AA   |   09AA9EA  | Save+397A | Stop Dice                   |
 |   032F4AC   |   09AA9EC  | Save+397C | Begin Game                  |
 |   032F4AE   |   09AA9EE  | Save+397E | Aero Blade                  |

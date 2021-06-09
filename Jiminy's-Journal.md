@@ -1,5 +1,7 @@
 # Bestiary
 
+Unlocks when the value is 1 or more. Locks when the value is 0.
+
 ## Heartless
 
 | PS2 Address | PC Address |   Anchor  | Heartless          |
@@ -87,7 +89,7 @@
 |   032F420   |   09AA960  | Save+38F0 | Sorcerer  |
 |   032F424   |   09AA964  | Save+38F4 | Creeper   |
 
-# Reaction Command
+## Reaction Command
 
 | PS2 Address | PC Address |   Anchor  | Reaction Command            |
 |:-----------:|:----------:|:---------:|-----------------------------|

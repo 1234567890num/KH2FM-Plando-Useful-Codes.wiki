@@ -815,7 +815,7 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 
 ## 07.09. The Cave of Wonders: Stone Guardians
 - **01.** The Cave's Gimmicks
-- **02.** Protect Abu and Help Him Get to the Pedestal Safely!
+- **02.02.02.** Protect Abu and Help Him Get to the Pedestal Safely!
 - **03.** The Opening Path
 
 ## 07.0A. The Cave of Wonders: Treasure Room

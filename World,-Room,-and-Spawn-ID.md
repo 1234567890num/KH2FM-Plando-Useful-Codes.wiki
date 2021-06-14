@@ -511,13 +511,13 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 ## 04.17. Cavern of Remembrance: Engine Chamber
 
 ## 04.18. Cavern of Remembrance: Mineshaft
-- **01.** Heartless Waves Battle 1
-- **02.** Heartless Waves Battle 2
+- **02.01.01.** Heartless Waves Battle 1
+- **03.02.02.** Heartless Waves Battle 2
 
 ## 04.19. Transport to Remembrance
-- **01.** Nobody Waves Battle 1
-- **02.** Nobody Waves Battle 2
-- **03.** Nobody Waves Battle 3
+- **00.01.01.** Nobody Waves Battle 1
+- **00.02.02.** Nobody Waves Battle 2
+- **00.03.03.** Nobody Waves Battle 3
 
 ## 04.1A. Garden of Assemblage
 - **01.** The 13 Strange Portals

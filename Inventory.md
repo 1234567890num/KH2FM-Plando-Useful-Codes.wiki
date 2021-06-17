@@ -12,9 +12,9 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F0B5   |   09AA5F5  | Save+3585 | Mega-Ether                                            |
 |   032F0B6   |   09AA5F6  | Save+3586 | Mega-Elixir                                           |
 |   032F0B7   |   09AA5F7  | Save+3587 | Ability Ring                                          |
-|   032F0B8   |   09AA5F8  | Save+3588 | Engineer Ring                                         |
-|   032F0B9   |   09AA5F9  | Save+3589 | Technician Ring                                       |
-|   032F0BA   |   09AA5FA  | Save+358A | Expert Ring                                           |
+|   032F0B8   |   09AA5F8  | Save+3588 | Engineer's Ring                                       |
+|   032F0B9   |   09AA5F9  | Save+3589 | Technician's Ring                                     |
+|   032F0BA   |   09AA5FA  | Save+358A | Expert's Ring                                         |
 |   032F0BB   |   09AA5FB  | Save+358B | Sardonyx Ring                                         |
 |   032F0BC   |   09AA5FC  | Save+358C | Tourmaline Ring                                       |
 |   032F0BD   |   09AA5FD  | Save+358D | Aquamarine Ring                                       |
@@ -31,7 +31,7 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F0C8   |   09AA608  | Save+3598 | Torn Page                                             |
 |   032F0C9   |   09AA609  | Save+3599 | NULL                                                  |
 |   032F0CA   |   09AA60A  | Save+359A | Orichalcum Ring                                       |
-|   032F0CB   |   09AA60B  | Save+359B | Master Ring                                           |
+|   032F0CB   |   09AA60B  | Save+359B | Master's Ring                                         |
 |   032F0CC   |   09AA60C  | Save+359C | Moon Amulet                                           |
 |   032F0CD   |   09AA60D  | Save+359D | NULL                                                  |
 |   032F0CE   |   09AA60E  | Save+359E | Star Charm                                            |
@@ -64,8 +64,8 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F0E9   |   09AA629  | Save+35B9 | Full Bloom                                            |
 |   032F0EA   |   09AA62A  | Save+35BA | Draw Ring                                             |
 |   032F0EB   |   09AA62B  | Save+35BB | Full Bloom+                                           |
-|   032F0EC   |   09AA62C  | Save+35BC | Elven Bandana                                         |
-|   032F0ED   |   09AA62D  | Save+35BD | Divine Bandana                                        |
+|   032F0EC   |   09AA62C  | Save+35BC | Elven Bandanna                                        |
+|   032F0ED   |   09AA62D  | Save+35BD | Divine Bandanna                                       |
 |   032F0EE   |   09AA62E  | Save+35BE | Power Band                                            |
 |   032F0EF   |   09AA62F  | Save+35BF |  DO NOT TOUCH                                         |
 |   032F0F0   |   09AA630  | Save+35C0 | Scimitar (Aladdin's Weapon)                           |

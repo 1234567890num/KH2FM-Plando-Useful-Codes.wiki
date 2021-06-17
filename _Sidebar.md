@@ -7,7 +7,7 @@
     - [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID)
   - [Inventory](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Inventory)
   - [Chests](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Chests)
-  - [Shop Offers & Prices](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Shop-Offers-&-Prices)
+  - [Shop Offers](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Shop-Offers)
 - Stats
   - [Levels & Bonus Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels-&-Bonus-Levels)
   - [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats)

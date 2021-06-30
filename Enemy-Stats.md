@@ -1,4 +1,4 @@
-This is the address that edits each enemy's base stats. All changes made here will affect the entire game. See [here](https://raw.githubusercontent.com/1234567890num/KH2FM-Plando-Useful-Codes/main/Default%20Enemy%20Stats.md) for the vanilla values.
+This is the address that edits each enemy's base stats. All changes made here will affect the entire game. See [here](https://raw.githubusercontent.com/1234567890num/KH2FM-Plando-Useful-Codes/main/Vanilla%20Enemy%20Stats.md) for the vanilla values.
 
 | Offset | Type      | Content            |
 |:------:|-----------|--------------------|

@@ -1,4 +1,4 @@
-There are 3 types of battle levels. They follow the priority of World < Event < Enemy. All of them are independent of one another. Vanilla values can be seen [here](https://raw.githubusercontent.com/1234567890num/KH2FM-Plando-Useful-Codes/main/Vanilla%20Battle%20Level.md).
+There are 3 types of battle levels. They follow the priority of World < Event < Enemy. All of them are independent of one another. Vanilla values can be seen [here](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/blob/main/Vanilla%20Battle%20Level.md).
 
 # World Battle Level
 

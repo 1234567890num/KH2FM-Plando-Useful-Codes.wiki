@@ -1,4 +1,4 @@
-This is the address that edits each enemy's base stats. All changes made here will affect the entire game. See [here](https://raw.githubusercontent.com/1234567890num/KH2FM-Plando-Useful-Codes/main/Vanilla%20Enemy%20Stats.md) for the vanilla values.
+This is the address that edits each enemy's base stats. All changes made here will affect the entire game. See [here](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/blob/main/Vanilla%20Enemy%20Stats.md) for the vanilla values.
 
 | Offset | Type      | Content            |
 |:------:|-----------|--------------------|
@@ -158,7 +158,7 @@ This is the address that edits each enemy's base stats. All changes made here wi
 |   1D14A94   |   2AA3554  | Btl0+2ED14 |    92    | Bailey Gate                   |
 |   1D14AF0   |   2AA35B0  | Btl0+2ED70 |    93    | Mickey                        |
 |   1D14B4C   |   2AA360C  | Btl0+2EDCC |    94    | Axel I                        |
-|   1D14BA8   |   2AA3668  | Btl0+2EE28 |    95    | Toy Soldier/Graveyard         |
+|   1D14BA8   |   2AA3668  | Btl0+2EE28 |    95    | Toy Soldier & Graveyard       |
 |   1D14C04   |   2AA36C4  | Btl0+2EE84 |    96    | Hayner                        |
 |   1D14C60   |   2AA3720  | Btl0+2EEE0 |    98    | Timon & Pumbaa                |
 |   1D14CBC   |   2AA377C  | Btl0+2EF3C |    99    | Core                          |

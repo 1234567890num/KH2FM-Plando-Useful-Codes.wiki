@@ -1,5 +1,12 @@
 # Party Modifier
 
+| Offset | Type | Content  |
+|:------:|------|----------|
+|    0   | Byte | Member 1 |
+|    1   | Byte | Member 2 |
+|    2   | Byte | Member 3 |
+|    3   | Byte | Bench    |
+
 | PS2 Address | PC Address |   Anchor  | World                    |
 |:-----------:|:----------:|:---------:|--------------------------|
 |   032F068   |   09AA5A8  | Save+3538 | World of Darkness        |

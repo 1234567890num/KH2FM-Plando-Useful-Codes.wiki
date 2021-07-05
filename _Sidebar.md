@@ -30,3 +30,4 @@
   - [BGM Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/BGM-Modification)
   - [Command Menu Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Command-Menu-Modification)
     - [Action ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Action-ID)
+  - [Jiminy's Journal](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Jiminy's-Journal)

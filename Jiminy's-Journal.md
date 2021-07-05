@@ -1,7 +1,5 @@
 # Bestiary
 
-Unlocks when the value is 1 or more. Locks when the value is 0.
-
 ## Heartless
 
 | PS2 Address | PC Address |   Anchor  | Heartless          |
@@ -117,7 +115,7 @@ Unlocks when the value is 1 or more. Locks when the value is 0.
 |   032F4A2   |   09AA9E2  | Save+3972 | Reversal                    |
 |   032F4A4   |   09AA9E4  | Save+3974 | Duel Stance                 |
 |   032F4A6   |   09AA9E6  | Save+3976 | Learn                       |
-|   032F4A8   |   09AA9E8  | Save+3978 | Warp Snipe                  |
+|   032F4A8   |   09AA9E8  | Save+3978 | Sniper                      |
 |   032F4AA   |   09AA9EA  | Save+397A | Stop Dice                   |
 |   032F4AC   |   09AA9EC  | Save+397C | Begin Game                  |
 |   032F4AE   |   09AA9EE  | Save+397E | Aero Blade                  |
@@ -144,3 +142,89 @@ Unlocks when the value is 1 or more. Locks when the value is 0.
 |   032F4D8   |   09AAA18  | Save+39A8 | Air Twister (Aerial Viking) |
 |   032F4DA   |   09AAA1A  | Save+39AA | Bat Cry (Beffudler)         |
 |   032F4DC   |   09AAA1C  | Save+39AC | Lance Tug (Lance Warrior)   |
+
+# Minigames
+
+| Offset | Type | Content        |
+|:------:|------|----------------|
+|    0   | Int  | Scoring Type   |
+|    4   | Int  | Minigame Score |
+
+| Value | Scoring Type                         |
+|:-----:|--------------------------------------|
+|   00  | Never Attempted                      |
+|   01  | Entered                              |
+|   02  | Rounds                               |
+|   03  | Points                               |
+|   04  | Time                                 |
+|   05  | 100 AW Points (Except The Hunny Pot) |
+|   06  | Swings (Junkyard Sweep Only)         |
+
+| PS2 Address | PC Address |   Anchor  | Minigame                            |
+|:-----------:|:----------:|:---------:|-------------------------------------|
+|   032F8E4   |   9AAE24   | Save+3DB4 | The Underdrome: Pain and Panic      |
+|   032F8EC   |   9AAE2C   | Save+3DBC | The Underdrome: Cerberus            |
+|   032F8F4   |   9AAE34   | Save+3DC4 | The Underdrome: Titan               |
+|   032F8FC   |   9AAE3C   | Save+3DCC | The Underdrome: Goddess of Fate     |
+|   032F904   |   9AAE44   | Save+3DD4 | The Paradox Battles: Pain and Panic |
+|   032F90C   |   9AAE4C   | Save+3DDC | The Paradox Battles: Cerberus       |
+|   032F914   |   9AAE54   | Save+3DE4 | The Paradox Battles: Titan          |
+|   032F91C   |   9AAE5C   | Save+3DEC | The Paradox Battles: Hades          |
+|   032F924   |   9AAE64   | Save+3DF4 | Phil's Training                     |
+|   032F92C   |   9AAE6C   | Save+3DFC | Gift Wrapping                       |
+|   032F934   |   9AAE74   | Save+3E04 | Light Cycle                         |
+|   032F93C   |   9AAE7C   | Save+3E0C | Poster Duty                         |
+|   032F944   |   9AAE84   | Save+3E14 | Cargo Climb                         |
+|   032F94C   |   9AAE8C   | Save+3E1C | Bumble-Buster                       |
+|   032F954   |   9AAE94   | Save+3E24 | Mail Delivery                       |
+|   032F95C   |   9AAE9C   | Save+3E2C | Grandstander                        |
+|   032F964   |   9AAEA4   | Save+3E34 | Junk Sweep                          |
+|   032F96C   |   9AAEAC   | Save+3E3C | A Blustery Rescue                   |
+|   032F974   |   9AAEB4   | Save+3E44 | Hunny Slider                        |
+|   032F97C   |   9AAEBC   | Save+3E4C | Balloon Bounce                      |
+|   032F984   |   9AAEC4   | Save+3E54 | SB Sand Slider                      |
+|   032F98C   |   9AAECC   | Save+3E5C | SB Time Attack                      |
+|   032F994   |   9AAED4   | Save+3E64 | SB Freestyle                        |
+|   032F99C   |   9AAEDC   | Save+3E6C | SB Workshop Rave                    |
+|   032F9A4   |   9AAEE4   | Save+3E74 | SB Street Rave                      |
+|   032F9AC   |   9AAEEC   | Save+3E7C | The Hunny Pot                       |
+|   032F9B4   |   9AAEF4   | Save+3E84 | The Expotition                      |
+|   032F9BC   |   9AAEFC   | Save+3E8C | Magic Carpet                        |
+|   032F9C4   |   9AAF04   | Save+3E94 | Mushroom XIII: No. 1                |
+|   032F9CC   |   9AAF0C   | Save+3E9C | Mushroom XIII: No. 2                |
+|   032F9D4   |   9AAF14   | Save+3EA4 | Mushroom XIII: No. 3                |
+|   032F9DC   |   9AAF1C   | Save+3EAC | Mushroom XIII: No. 4                |
+|   032F9E4   |   9AAF24   | Save+3EB4 | Mushroom XIII: No. 5                |
+|   032F9EC   |   9AAF2C   | Save+3EBC | Mushroom XIII: No. 6                |
+|   032F9F4   |   9AAF34   | Save+3EC4 | Mushroom XIII: No. 7                |
+|   032F9FC   |   9AAF3C   | Save+3ECC | Mushroom XIII: No. 8                |
+|   032FA04   |   9AAF44   | Save+3ED4 | Mushroom XIII: No. 9                |
+|   032FA0C   |   9AAF4C   | Save+3EDC | Mushroom XIII: No. 10               |
+|   032FA14   |   9AAF54   | Save+3EE4 | Mushroom XIII: No. 11               |
+|   032FA1C   |   9AAF5C   | Save+3EEC | Mushroom XIII: No. 12               |
+
+# Limits
+
+| PS2 Address | PC Address |   Anchor  | Character        | Ability              | Limit        |
+|:-----------:|:----------:|:---------:|------------------|----------------------|--------------|
+|   032F878   |   9AADB8   | Save+3D48 | Auron            | Overdrive            | Bushido      |
+|   032F87A   |   9AADBA   | Save+3D4A | Beast            | Howling Moon         | Twin Howl    |
+|   032F87C   |   9AADBC   | Save+3D4C | Mulan            | Dragonblaze          | Red Rocket   |
+|   032F87E   |   9AADBE   | Save+3D4E | Goofy            | Tornado Fusion       | Whirli-Goof  |
+|   032F880   |   9AADC0   | Save+3D50 | Goofy            | Teamwork             | Knocksmash   |
+|   032F882   |   9AADC2   | Save+3D52 | Donald           | Fantasia             | Comet        |
+|   032F884   |   9AADC4   | Save+3D54 | Donald           | Flare Force          | Duck Flare   |
+|   032F886   |   9AADC6   | Save+3D56 | Aladdin          | Trick Fantasy        | Trickster    |
+|   032F888   |   9AADC8   | Save+3D58 | Jack Sparrow     | Treasure Isle        | Bluff        |
+|   032F88A   |   9AADCA   | Save+3D5A | Simba            | King's Pride         | Wildcat      |
+|   032F88C   |   9AADCC   | Save+3D5C | Jack Skellington | Applause, Applause   | Dance Call   |
+|   032F88E   |   9AADCE   | Save+3D5E | Tron             | Complete Compilement | Setup        |
+|   032F890   |   9AADD0   | Save+3D60 | Riku             | Eternal Session      | Session      |
+|   032F892   |   9AADD2   | Save+3D62 | Sora             | Trinity Limit        | Trinity      |
+|   032F894   |   9AADD4   | Save+3D64 | Peter Pan        | -                    | Never Land   |
+|   032F896   |   9AADD6   | Save+3D66 | Stitch           | -                    | Ohana!       |
+|   032F898   |   9AADD8   | Save+3D68 | Chicken Little   | -                    | FPS Mode     |
+|   032F89A   |   9AADDA   | Save+3D6A | "Valor" Genie    | -                    | Sonic Rave   |
+|   032F89C   |   9AADDC   | Save+3D6C | "Wisdom" Genie   | -                    | Strike Raid  |
+|   032F89E   |   9AADDE   | Save+3D6E | "Master" Genie   | -                    | Final Arcana |
+|   032F8A0   |   9AADE0   | Save+3D70 | "Final" Genie    | -                    | Infinity     |

@@ -1294,4 +1294,4 @@ PS2 Address|PC Address|Anchor|Value|Flag Name
 |   032DA0A   |   09A8F4A  | Save+1EDA |     1 | EH_FM_SAI_RE_CLEAR      |
 |   032DA0A   |   09A8F4A  | Save+1EDA |     2 | EH_FM_LUX_RE_CLEAR      |
 |   032DA0A   |   09A8F4A  | Save+1EDA |     4 | EH_FM_XEM_RE_CLEAR      |
-|   032DA0A   |   09A8F4A  | Save+1EDA |     8 | EH_FM_KINOKO_ZEM_PLAYED |
+|   032DA0A   |   09A8F4A  | Save+1EDA |     8 | EH_FM_KINOKO_XEM_PLAYED |

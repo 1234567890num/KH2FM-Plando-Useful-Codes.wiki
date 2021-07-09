@@ -1755,7 +1755,7 @@ Notes:
 | 920 | (Pause Dummy) Shan-Yu                                 | B_MU100_GM                  |
 | 921 | (Pause Dummy) Hostile Program                         | B_TR000_GM                  |
 | 922 | (RTN) Dusk (NPC)                                      | M_EX990_RTN_FIXCOLOR        |
-| 923 | Marluxia (Boss)                                       | N_CM000_BTL                 |
+| 923 | (Boss) Marluxia                                       | N_CM000_BTL                 |
 |     | <ul><ul><li>00 - Absent Silhouette                    |                             |
 |     | <ul><ul><li>01 - Data                                 |                             |
 | 924 | (NPC) Xemnas (Hooded)                                 | H_EX660_EV                  |

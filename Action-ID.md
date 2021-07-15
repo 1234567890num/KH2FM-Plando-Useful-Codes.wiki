@@ -72,7 +72,7 @@
 | 0053 | Shooting Star                 |
 | 0054 | Banishing Blade               |
 | 0055 | Spiral                        |
-| 0058 | Stich                         |
+| 0058 | Stitch                        |
 | 0059 | Genie                         |
 | 005B | Connect                       |
 | 005C | Donald                        |

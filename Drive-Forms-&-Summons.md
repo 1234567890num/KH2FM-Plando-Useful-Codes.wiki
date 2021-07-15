@@ -25,8 +25,8 @@ patch=1,EE,201D6388,extended,0000102D
 |   1CCB7D0   |   2A5A280  | Sys3+04D0 | Final Form     |
 |   1CCB800   |   2A5A2B0  | Sys3+0500 | Anti Form      |
 |   1CD0480   |   2A5EF30  | Sys3+5180 | Chicken Little |
-|   1CCC370   |   2A5AE20  | Sys3+1070 | Genie          |
-|   1CCC3A0   |   2A5AE50  | Sys3+10A0 | Stitch         |
+|   1CCC370   |   2A5AE20  | Sys3+10A0 | Genie          |
+|   1CCC3A0   |   2A5AE50  | Sys3+1070 | Stitch         |
 |   1CCEAA0   |   2A5D550  | Sys3+37A0 | Peter Pan      |
 |   1CD1740   |   2A601F0  | Sys3+6440 | Auto Valor     |
 |   1CD1770   |   2A60220  | Sys3+6470 | Auto Wisdom    |

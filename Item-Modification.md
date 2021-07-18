@@ -60,6 +60,7 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0002 | Hi-Potion             |
 | 0003 | Mega-Potion           |
 | 0004 | Ether                 |
+| 0005 | ???                   |
 | 0006 | Mega-Ether            |
 | 0007 | Elixir                |
 | 0008 | Megalixir             |

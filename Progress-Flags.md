@@ -1,1297 +1,1296 @@
 # Unknown
-
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name           |
-|:-----------:|:----------:|:---------:|------:|---------------------|
-|   032D7C0   |   09A8D00  | Save+1C90 |     1 | ZZ_START            |
-|   032D7C0   |   09A8D00  | Save+1C90 |     2 | ZZ_E_003_A17_IN     |
-|   032D7C0   |   09A8D00  | Save+1C90 |     4 | ZZ_E_005_A10_IN     |
-|   032D7C0   |   09A8D00  | Save+1C90 |     8 | ZZ_E_009_END        |
-|   032D7C0   |   09A8D00  | Save+1C90 |    10 | ZZ_E_010_END        |
-|   032D7C0   |   09A8D00  | Save+1C90 |    20 | ZZ_E_012_END        |
-|   032D7C0   |   09A8D00  | Save+1C90 |    40 | ZZ_E_013_END        |
-|   032D7C0   |   09A8D00  | Save+1C90 |    80 | ZZ_E_014_END        |
-|   032D7C1   |   09A8D01  | Save+1C91 |     1 | ZZ_E_015_END        |
-|   032D7C1   |   09A8D01  | Save+1C91 |     2 | ZZ_E_018_END        |
-|   032D7C1   |   09A8D01  | Save+1C91 |     4 | ZZ_E_021_END        |
-|   032D7C1   |   09A8D01  | Save+1C91 |     8 | ZZ_S_BTL_SEIFER     |
-|   032D7C1   |   09A8D01  | Save+1C91 |    10 | ZZ_START2           |
-|   032D7C1   |   09A8D01  | Save+1C91 |    20 | ZZ_SCENARIO_1_OPEN  |
-|   032D7C1   |   09A8D01  | Save+1C91 |    40 | ZZ_SCENARIO_1_START |
-|   032D7C1   |   09A8D01  | Save+1C91 |    80 | ZZ_ALL_WORLD_LV99   |
-|   032D7C2   |   09A8D02  | Save+1C92 |     1 | ZZ_NEW_MICKEY_COME  |
-|   032D7C2   |   09A8D02  | Save+1C92 |     2 | ZZ_ALL_WORLD_LV60   |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name           | Internal Code |
+|:-----------:|:----------:|:---------:|------:|---------------------|:-------------:|
+|   032D7C0   |   09A8D00  | Save+1C90 |     1 | ZZ_START            |      000      |
+|   032D7C0   |   09A8D00  | Save+1C90 |     2 | ZZ_E_003_A17_IN     |      001      |
+|   032D7C0   |   09A8D00  | Save+1C90 |     4 | ZZ_E_005_A10_IN     |      002      |
+|   032D7C0   |   09A8D00  | Save+1C90 |     8 | ZZ_E_009_END        |      003      |
+|   032D7C0   |   09A8D00  | Save+1C90 |    10 | ZZ_E_010_END        |      004      |
+|   032D7C0   |   09A8D00  | Save+1C90 |    20 | ZZ_E_012_END        |      005      |
+|   032D7C0   |   09A8D00  | Save+1C90 |    40 | ZZ_E_013_END        |      006      |
+|   032D7C0   |   09A8D00  | Save+1C90 |    80 | ZZ_E_014_END        |      007      |
+|   032D7C1   |   09A8D01  | Save+1C91 |     1 | ZZ_E_015_END        |      008      |
+|   032D7C1   |   09A8D01  | Save+1C91 |     2 | ZZ_E_018_END        |      009      |
+|   032D7C1   |   09A8D01  | Save+1C91 |     4 | ZZ_E_021_END        |      00A      |
+|   032D7C1   |   09A8D01  | Save+1C91 |     8 | ZZ_S_BTL_SEIFER     |      00B      |
+|   032D7C1   |   09A8D01  | Save+1C91 |    10 | ZZ_START2           |      00C      |
+|   032D7C1   |   09A8D01  | Save+1C91 |    20 | ZZ_SCENARIO_1_OPEN  |      00D      |
+|   032D7C1   |   09A8D01  | Save+1C91 |    40 | ZZ_SCENARIO_1_START |      00E      |
+|   032D7C1   |   09A8D01  | Save+1C91 |    80 | ZZ_ALL_WORLD_LV99   |      00F      |
+|   032D7C2   |   09A8D02  | Save+1C92 |     1 | ZZ_NEW_MICKEY_COME  |      010      |
+|   032D7C2   |   09A8D02  | Save+1C92 |     2 | ZZ_ALL_WORLD_LV60   |      011      |
 
 # World of Darkness (End of Sea)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name            |
-|:-----------:|:----------:|:---------:|------:|----------------------|
-|   032D7E0   |   09A8D20  | Save+1CB0 |     8 | ES_999_END           |
-|   032D7E0   |   09A8D20  | Save+1CB0 |    10 | ES_EH_eh21_ms107     |
-|   032D7E0   |   09A8D20  | Save+1CB0 |    20 | ES_995_END           |
-|   032D7E0   |   09A8D20  | Save+1CB0 |    40 | ES_996_END           |
-|   032D7E0   |   09A8D20  | Save+1CB0 |    80 | ES_997_END           |
-|   032D7E1   |   09A8D21  | Save+1CB1 |     1 | ES_998_END           |
-|   032D7E1   |   09A8D21  | Save+1CB1 |     2 | ES_FM_URA_MOVIE      |
-|   032D7E1   |   09A8D21  | Save+1CB1 |     4 | ES_FM_URA_MOVIE_COMP |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name            | Internal Code |
+|:-----------:|:----------:|:---------:|------:|----------------------|:-------------:|
+|   032D7E0   |   09A8D20  | Save+1CB0 |     8 | ES_999_END           |      403      |
+|   032D7E0   |   09A8D20  | Save+1CB0 |    10 | ES_EH_eh21_ms107     |      404      |
+|   032D7E0   |   09A8D20  | Save+1CB0 |    20 | ES_995_END           |      405      |
+|   032D7E0   |   09A8D20  | Save+1CB0 |    40 | ES_996_END           |      406      |
+|   032D7E0   |   09A8D20  | Save+1CB0 |    80 | ES_997_END           |      407      |
+|   032D7E1   |   09A8D21  | Save+1CB1 |     1 | ES_998_END           |      408      |
+|   032D7E1   |   09A8D21  | Save+1CB1 |     2 | ES_FM_URA_MOVIE      |      409      |
+|   032D7E1   |   09A8D21  | Save+1CB1 |     4 | ES_FM_URA_MOVIE_COMP |      40A      |
 
 # Twilight Town
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name                                      |
-|:-----------:|:----------:|:---------:|------:|------------------------------------------------|
-|   032D800   |   09A8D40  | Save+1CD0 |     1 | TT_START_1                                     |
-|   032D802   |   09A8D42  | Save+1CD2 |    10 | TT_INIT                                        |
-|   032D802   |   09A8D42  | Save+1CD2 |    20 | TT_SCENARIO_1_OPEN                             |
-|   032D802   |   09A8D42  | Save+1CD2 |    40 | TT_MOVIE_101_END_L                             |
-|   032D802   |   09A8D42  | Save+1CD2 |    80 | TT_SCENARIO_1_START                            |
-|   032D803   |   09A8D43  | Save+1CD3 |     1 | TT_101_END_L                                   |
-|   032D803   |   09A8D43  | Save+1CD3 |     2 | TT_102_END_L                                   |
-|   032D803   |   09A8D43  | Save+1CD3 |     4 | TT_103_END_L                                   |
-|   032D803   |   09A8D43  | Save+1CD3 |     8 | TT_104_END_L                                   |
-|   032D803   |   09A8D43  | Save+1CD3 |    10 | TT_105_END_L                                   |
-|   032D803   |   09A8D43  | Save+1CD3 |    20 | TT_106_END_L                                   |
-|   032D803   |   09A8D43  | Save+1CD3 |    40 | TT_107_END_L                                   |
-|   032D803   |   09A8D43  | Save+1CD3 |    80 | TT_108_END_L                                   |
-|   032D804   |   09A8D44  | Save+1CD4 |     1 | TT_109_END_L                                   |
-|   032D804   |   09A8D44  | Save+1CD4 |     2 | TT_110_END_L                                   |
-|   032D804   |   09A8D44  | Save+1CD4 |     4 | TT_111_END_L                                   |
-|   032D804   |   09A8D44  | Save+1CD4 |     8 | TT_112_END_L                                   |
-|   032D804   |   09A8D44  | Save+1CD4 |    10 | TT_113_END_L                                   |
-|   032D804   |   09A8D44  | Save+1CD4 |    20 | TT_114_END                                     |
-|   032D804   |   09A8D44  | Save+1CD4 |    40 | TT_115_END_L                                   |
-|   032D804   |   09A8D44  | Save+1CD4 |    80 | TT_116_END_L                                   |
-|   032D805   |   09A8D45  | Save+1CD5 |     1 | TT_117_END_L                                   |
-|   032D805   |   09A8D45  | Save+1CD5 |     2 | TT_118_END_L                                   |
-|   032D805   |   09A8D45  | Save+1CD5 |     4 | TT_119_END_L                                   |
-|   032D805   |   09A8D45  | Save+1CD5 |     8 | TT_SCENARIO_1_END                              |
-|   032D805   |   09A8D45  | Save+1CD5 |    10 | TT_MOVIE_201_END_L                             |
-|   032D805   |   09A8D45  | Save+1CD5 |    20 | TT_SCENARIO_2_OPEN                             |
-|   032D805   |   09A8D45  | Save+1CD5 |    40 | TT_201_END_L                                   |
-|   032D805   |   09A8D45  | Save+1CD5 |    80 | TT_SCENARIO_2_START                            |
-|   032D806   |   09A8D46  | Save+1CD6 |     1 | TT_202_END_L                                   |
-|   032D806   |   09A8D46  | Save+1CD6 |     2 | TT_203_END_L                                   |
-|   032D806   |   09A8D46  | Save+1CD6 |     4 | TT_204_END_L                                   |
-|   032D806   |   09A8D46  | Save+1CD6 |     8 | TT_205_END                                     |
-|   032D806   |   09A8D46  | Save+1CD6 |    10 | TT_206_END                                     |
-|   032D806   |   09A8D46  | Save+1CD6 |    20 | TT_207_END_L                                   |
-|   032D806   |   09A8D46  | Save+1CD6 |    40 | TT_208_END                                     |
-|   032D806   |   09A8D46  | Save+1CD6 |    80 | TT_209_END                                     |
-|   032D807   |   09A8D47  | Save+1CD7 |     1 | TT_210_END_L                                   |
-|   032D807   |   09A8D47  | Save+1CD7 |     2 | TT_211_END_L                                   |
-|   032D807   |   09A8D47  | Save+1CD7 |     4 | TT_SCENARIO_2_END                              |
-|   032D807   |   09A8D47  | Save+1CD7 |     8 | TT_MOVIE_301_END_L                             |
-|   032D807   |   09A8D47  | Save+1CD7 |    10 | TT_SCENARIO_3_OPEN                             |
-|   032D807   |   09A8D47  | Save+1CD7 |    20 | TT_301_END_L                                   |
-|   032D807   |   09A8D47  | Save+1CD7 |    40 | TT_SCENARIO_3_START                            |
-|   032D807   |   09A8D47  | Save+1CD7 |    80 | TT_302_END_L                                   |
-|   032D808   |   09A8D48  | Save+1CD8 |     1 | TT_303_END_L                                   |
-|   032D808   |   09A8D48  | Save+1CD8 |     2 | TT_304_END_L                                   |
-|   032D808   |   09A8D48  | Save+1CD8 |     4 | TT_305_END                                     |
-|   032D808   |   09A8D48  | Save+1CD8 |     8 | TT_306_END                                     |
-|   032D808   |   09A8D48  | Save+1CD8 |    10 | TT_307_END                                     |
-|   032D808   |   09A8D48  | Save+1CD8 |    20 | TT_308_END_L                                   |
-|   032D808   |   09A8D48  | Save+1CD8 |    40 | TT_309_END_L                                   |
-|   032D808   |   09A8D48  | Save+1CD8 |    80 | TT_310_END_L                                   |
-|   032D809   |   09A8D49  | Save+1CD9 |     1 | TT_311_END                                     |
-|   032D809   |   09A8D49  | Save+1CD9 |     2 | TT_312_END_L                                   |
-|   032D809   |   09A8D49  | Save+1CD9 |     4 | TT_313_END_L                                   |
-|   032D809   |   09A8D49  | Save+1CD9 |     8 | TT_314_END                                     |
-|   032D809   |   09A8D49  | Save+1CD9 |    10 | TT_315_END_L                                   |
-|   032D809   |   09A8D49  | Save+1CD9 |    20 | TT_316_END_L                                   |
-|   032D809   |   09A8D49  | Save+1CD9 |    40 | TT_317_END_L                                   |
-|   032D809   |   09A8D49  | Save+1CD9 |    80 | TT_318_END_L                                   |
-|   032D80A   |   09A8D4A  | Save+1CDA |     1 | TT_319_END_L                                   |
-|   032D80A   |   09A8D4A  | Save+1CDA |     2 | TT_SCENARIO_3_END                              |
-|   032D80A   |   09A8D4A  | Save+1CDA |     4 | TT_MOVIE_401_END_L                             |
-|   032D80A   |   09A8D4A  | Save+1CDA |     8 | TT_SCENARIO_4_OPEN                             |
-|   032D80A   |   09A8D4A  | Save+1CDA |    10 | TT_401_END_L                                   |
-|   032D80A   |   09A8D4A  | Save+1CDA |    20 | TT_SCENARIO_4_START                            |
-|   032D80A   |   09A8D4A  | Save+1CDA |    40 | TT_402_END                                     |
-|   032D80A   |   09A8D4A  | Save+1CDA |    80 | TT_403_END                                     |
-|   032D80B   |   09A8D4B  | Save+1CDB |     1 | TT_404_END                                     |
-|   032D80B   |   09A8D4B  | Save+1CDB |     2 | TT_405_END                                     |
-|   032D80B   |   09A8D4B  | Save+1CDB |     4 | TT_406_LOSE_L                                  |
-|   032D80B   |   09A8D4B  | Save+1CDB |     8 | TT_406_END_L                                   |
-|   032D80B   |   09A8D4B  | Save+1CDB |    10 | TT_407_END                                     |
-|   032D80B   |   09A8D4B  | Save+1CDB |    20 | TT_408_LOSE_L                                  |
-|   032D80B   |   09A8D4B  | Save+1CDB |    40 | TT_408_END_L                                   |
-|   032D80B   |   09A8D4B  | Save+1CDB |    80 | TT_409_END_L                                   |
-|   032D80C   |   09A8D4C  | Save+1CDC |     1 | TT_410_END_L                                   |
-|   032D80C   |   09A8D4C  | Save+1CDC |     2 | TT_411_END                                     |
-|   032D80C   |   09A8D4C  | Save+1CDC |     4 | TT_412_END_L                                   |
-|   032D80C   |   09A8D4C  | Save+1CDC |     8 | TT_413_END_L                                   |
-|   032D80C   |   09A8D4C  | Save+1CDC |    10 | TT_414_END_L                                   |
-|   032D80C   |   09A8D4C  | Save+1CDC |    20 | TT_415_END_L                                   |
-|   032D80C   |   09A8D4C  | Save+1CDC |    40 | TT_SCENARIO_4_END                              |
-|   032D80C   |   09A8D4C  | Save+1CDC |    80 | TT_501_END_L                                   |
-|   032D80D   |   09A8D4D  | Save+1CDD |     1 | TT_SCENARIO_5_OPEN                             |
-|   032D80D   |   09A8D4D  | Save+1CDD |     2 | TT_502_END_L                                   |
-|   032D80D   |   09A8D4D  | Save+1CDD |     4 | TT_SCENARIO_5_START                            |
-|   032D80D   |   09A8D4D  | Save+1CDD |     8 | TT_503_END                                     |
-|   032D80D   |   09A8D4D  | Save+1CDD |    10 | TT_504_END_L                                   |
-|   032D80D   |   09A8D4D  | Save+1CDD |    20 | TT_505_END_L                                   |
-|   032D80D   |   09A8D4D  | Save+1CDD |    40 | TT_MISTERY_A_END                               |
-|   032D80D   |   09A8D4D  | Save+1CDD |    80 | TT_MISTERY_B_END                               |
-|   032D80E   |   09A8D4E  | Save+1CDE |     1 | TT_MISTERY_C_END                               |
-|   032D80E   |   09A8D4E  | Save+1CDE |     2 | TT_MISTERY_D_END                               |
-|   032D80E   |   09A8D4E  | Save+1CDE |     4 | TT_506_END_L                                   |
-|   032D80E   |   09A8D4E  | Save+1CDE |     8 | TT_507_END                                     |
-|   032D80E   |   09A8D4E  | Save+1CDE |    10 | TT_508_END_L                                   |
-|   032D80E   |   09A8D4E  | Save+1CDE |    20 | TT_509_END_L                                   |
-|   032D80E   |   09A8D4E  | Save+1CDE |    40 | TT_510_END                                     |
-|   032D80E   |   09A8D4E  | Save+1CDE |    80 | TT_511_END_L                                   |
-|   032D80F   |   09A8D4F  | Save+1CDF |     1 | TT_512_END_L                                   |
-|   032D80F   |   09A8D4F  | Save+1CDF |     2 | TT_513_END_L                                   |
-|   032D80F   |   09A8D4F  | Save+1CDF |     4 | TT_514_END                                     |
-|   032D80F   |   09A8D4F  | Save+1CDF |     8 | TT_515_END_L                                   |
-|   032D80F   |   09A8D4F  | Save+1CDF |    10 | TT_SCENARIO_5_END                              |
-|   032D80F   |   09A8D4F  | Save+1CDF |    20 | TT_MOVIE_601_END_L                             |
-|   032D80F   |   09A8D4F  | Save+1CDF |    40 | TT_SCENARIO_6_OPEN                             |
-|   032D80F   |   09A8D4F  | Save+1CDF |    80 | TT_601_END_L                                   |
-|   032D810   |   09A8D50  | Save+1CE0 |     1 | TT_602_END_L                                   |
-|   032D810   |   09A8D50  | Save+1CE0 |     2 | TT_603_END                                     |
-|   032D810   |   09A8D50  | Save+1CE0 |     4 | TT_604_END_L                                   |
-|   032D810   |   09A8D50  | Save+1CE0 |     8 | TT_605_END                                     |
-|   032D810   |   09A8D50  | Save+1CE0 |    10 | TT_606_END                                     |
-|   032D810   |   09A8D50  | Save+1CE0 |    20 | TT_607_END                                     |
-|   032D810   |   09A8D50  | Save+1CE0 |    40 | TT_608_END_L                                   |
-|   032D810   |   09A8D50  | Save+1CE0 |    80 | TT_609_END                                     |
-|   032D811   |   09A8D51  | Save+1CE1 |     1 | TT_610_END                                     |
-|   032D811   |   09A8D51  | Save+1CE1 |     2 | TT_611_END_L                                   |
-|   032D811   |   09A8D51  | Save+1CE1 |     4 | TT_612_END                                     |
-|   032D811   |   09A8D51  | Save+1CE1 |     8 | TT_613_END_L                                   |
-|   032D811   |   09A8D51  | Save+1CE1 |    10 | TT_614_END_L                                   |
-|   032D811   |   09A8D51  | Save+1CE1 |    20 | TT_615_END_L                                   |
-|   032D811   |   09A8D51  | Save+1CE1 |    40 | TT_615_OUT                                     |
-|   032D811   |   09A8D51  | Save+1CE1 |    80 | TT_616_END                                     |
-|   032D812   |   09A8D52  | Save+1CE2 |     1 | TT_617_END                                     |
-|   032D812   |   09A8D52  | Save+1CE2 |     2 | TT_618_END                                     |
-|   032D812   |   09A8D52  | Save+1CE2 |     4 | TT_SCENARIO_6_END                              |
-|   032D812   |   09A8D52  | Save+1CE2 |     8 | TT_701_END_L                                   |
-|   032D812   |   09A8D52  | Save+1CE2 |    10 | TT_SCENARIO_7_OPEN                             |
-|   032D812   |   09A8D52  | Save+1CE2 |    20 | TT_702_END_L                                   |
-|   032D812   |   09A8D52  | Save+1CE2 |    40 | TT_SCENARIO_7_START                            |
-|   032D813   |   09A8D53  | Save+1CE3 |     1 | TT_704_END                                     |
-|   032D813   |   09A8D53  | Save+1CE3 |     2 | TT_705_END                                     |
-|   032D813   |   09A8D53  | Save+1CE3 |     4 | TT_706_END                                     |
-|   032D813   |   09A8D53  | Save+1CE3 |     8 | TT_707_END_L                                   |
-|   032D813   |   09A8D53  | Save+1CE3 |    10 | TT_708_END_L                                   |
-|   032D813   |   09A8D53  | Save+1CE3 |    20 | TT_709_END                                     |
-|   032D813   |   09A8D53  | Save+1CE3 |    40 | TT_710_END                                     |
-|   032D813   |   09A8D53  | Save+1CE3 |    80 | TT_711_END_L                                   |
-|   032D814   |   09A8D54  | Save+1CE4 |     1 | TT_SCENARIO_7_END                              |
-|   032D814   |   09A8D54  | Save+1CE4 |     2 | TT_801_END_L                                   |
-|   032D814   |   09A8D54  | Save+1CE4 |     4 | TT_SCENARIO_8_OPEN                             |
-|   032D814   |   09A8D54  | Save+1CE4 |     8 | TT_802_END                                     |
-|   032D814   |   09A8D54  | Save+1CE4 |    10 | TT_803_END_L                                   |
-|   032D814   |   09A8D54  | Save+1CE4 |    20 | TT_MS802_CLEAR_L                               |
-|   032D814   |   09A8D54  | Save+1CE4 |    40 | TT_804_END_L                                   |
-|   032D814   |   09A8D54  | Save+1CE4 |    80 | TT_805_END                                     |
-|   032D815   |   09A8D55  | Save+1CE5 |     1 | TT_806_END                                     |
-|   032D815   |   09A8D55  | Save+1CE5 |     2 | TT_807_END                                     |
-|   032D815   |   09A8D55  | Save+1CE5 |     4 | TT_808_END                                     |
-|   032D815   |   09A8D55  | Save+1CE5 |     8 | TT_809_END                                     |
-|   032D815   |   09A8D55  | Save+1CE5 |    10 | TT_810_END_L                                   |
-|   032D815   |   09A8D55  | Save+1CE5 |    20 | TT_SCENARIO_8_END                              |
-|   032D815   |   09A8D55  | Save+1CE5 |    40 | TT_901_END_L                                   |
-|   032D815   |   09A8D55  | Save+1CE5 |    80 | TT_SCENARIO_9_OPEN                             |
-|   032D816   |   09A8D56  | Save+1CE6 |     1 | TT_902_END_L                                   |
-|   032D816   |   09A8D56  | Save+1CE6 |     2 | TT_SCENARIO_9_START                            |
-|   032D816   |   09A8D56  | Save+1CE6 |     8 | TT_903_END                                     |
-|   032D816   |   09A8D56  | Save+1CE6 |    10 | TT_904_END_L                                   |
-|   032D816   |   09A8D56  | Save+1CE6 |    40 | TT_905_END                                     |
-|   032D816   |   09A8D56  | Save+1CE6 |    80 | TT_906_END_L                                   |
-|   032D817   |   09A8D57  | Save+1CE7 |     1 | TT_907_END_L                                   |
-|   032D817   |   09A8D57  | Save+1CE7 |     2 | TT_SCENARIO_9_END                              |
-|   032D817   |   09A8D57  | Save+1CE7 |     4 | TT_001_END_L                                   |
-|   032D817   |   09A8D57  | Save+1CE7 |     8 | TT_SCENARIO_10_OPEN                            |
-|   032D817   |   09A8D57  | Save+1CE7 |    10 | TT_002_END                                     |
-|   032D817   |   09A8D57  | Save+1CE7 |    20 | TT_003_END_L                                   |
-|   032D817   |   09A8D57  | Save+1CE7 |    80 | TT_004_END                                     |
-|   032D818   |   09A8D58  | Save+1CE8 |     1 | TT_005_END                                     |
-|   032D818   |   09A8D58  | Save+1CE8 |     2 | TT_006_END                                     |
-|   032D818   |   09A8D58  | Save+1CE8 |     4 | TT_007_END                                     |
-|   032D818   |   09A8D58  | Save+1CE8 |     8 | TT_008_END_L                                   |
-|   032D818   |   09A8D58  | Save+1CE8 |    40 | TT_009_END                                     |
-|   032D818   |   09A8D58  | Save+1CE8 |    80 | TT_010_END                                     |
-|   032D819   |   09A8D59  | Save+1CE9 |     1 | TT_011_END_L                                   |
-|   032D819   |   09A8D59  | Save+1CE9 |     2 | TT_012_END_L                                   |
-|   032D819   |   09A8D59  | Save+1CE9 |     4 | TT_013_END                                     |
-|   032D819   |   09A8D59  | Save+1CE9 |     8 | TT_SCENARIO_10_END                             |
-|   032D819   |   09A8D59  | Save+1CE9 |    10 | TT_tt20_ms603_end_l                            |
-|   032D819   |   09A8D59  | Save+1CE9 |    20 | TT_908_END_L                                   |
-|   032D819   |   09A8D59  | Save+1CE9 |    40 | TT_ROXAS2_START                                |
-|   032D819   |   09A8D59  | Save+1CE9 |    80 | TT_ROXAS2_END Let Roxas to equip two keyblades |
-|   032D81A   |   09A8D5A  | Save+1CEA |     1 | TT_ROXAS_END                                   |
-|   032D81A   |   09A8D5A  | Save+1CEA |     2 | TT_SORA_OLD_END Use KH1 Sora                   |
-|   032D81A   |   09A8D5A  | Save+1CEA |     4 | TT_tt06_work_letter_END                        |
-|   032D81A   |   09A8D5A  | Save+1CEA |     8 | TT_tt06_work_baggage_END                       |
-|   032D81A   |   09A8D5A  | Save+1CEA |    10 | TT_FM_KINOKO_LAR_PLAYED                        |
-|   032D81A   |   09A8D5A  | Save+1CEA |    20 | TT_tt07_work_poster_END                        |
-|   032D81A   |   09A8D5A  | Save+1CEA |    40 | TT_tt07_work_cook_END                          |
-|   032D81A   |   09A8D5A  | Save+1CEA |    80 | TT_FM_KINOKO_AXE_PLAYED                        |
-|   032D81B   |   09A8D5B  | Save+1CEB |     1 | TT_tt07_work_clean_END                         |
-|   032D81B   |   09A8D5B  | Save+1CEB |     2 | TT_tt07_work_worm_END                          |
-|   032D81B   |   09A8D5B  | Save+1CEB |     4 | TT_tt06_work_perform_END                       |
-|   032D81B   |   09A8D5B  | Save+1CEB |     8 | TT_ROXAS_START                                 |
-|   032D81B   |   09A8D5B  | Save+1CEB |    10 | TT_FM_AXE_RE_CLEAR                             |
-|   032D81B   |   09A8D5B  | Save+1CEB |    20 | TT_206_END_work01                              |
-|   032D81B   |   09A8D5B  | Save+1CEB |    40 | TT_FM_091_END                                  |
-|   032D81B   |   09A8D5B  | Save+1CEB |    80 | TT_206_END_work03                              |
-|   032D81C   |   09A8D5C  | Save+1CEC |     1 | TT_206_END_work02_01                           |
-|   032D81C   |   09A8D5C  | Save+1CEC |     2 | TT_206_END_work02_02                           |
-|   032D81C   |   09A8D5C  | Save+1CEC |     4 | TT_206_END_work02_03                           |
-|   032D81C   |   09A8D5C  | Save+1CEC |     8 | TT_MIX_SHOP_OPEN                               |
-|   032D81C   |   09A8D5C  | Save+1CEC |    10 | TT_MISTERY_A_LOSE                              |
-|   032D81C   |   09A8D5C  | Save+1CEC |    20 | TT_MISTERY_B_LOSE                              |
-|   032D81C   |   09A8D5C  | Save+1CEC |    40 | TT_MISTERY_C_LOSE                              |
-|   032D81C   |   09A8D5C  | Save+1CEC |    80 | TT_MISTERY_D_LOSE                              |
-|   032D81D   |   09A8D5D  | Save+1CED |     2 | TT_STRUGGLE_ON2                                |
-|   032D81D   |   09A8D5D  | Save+1CED |     4 | TT_STRUGGLE_ON3                                |
-|   032D81D   |   09A8D5D  | Save+1CED |     8 | TT_702_OUT                                     |
-|   032D81D   |   09A8D5D  | Save+1CED |    10 | TT_START_01                                    |
-|   032D81D   |   09A8D5D  | Save+1CED |    20 | TT_START_02                                    |
-|   032D81D   |   09A8D5D  | Save+1CED |    40 | TT_SCENARIO_10_START                           |
-|   032D81D   |   09A8D5D  | Save+1CED |    80 | TT_PLAY_STRUGGLE_01                            |
-|   032D81E   |   09A8D5E  | Save+1CEE |     1 | TT_PLAY_STRUGGLE_02                            |
-|   032D81E   |   09A8D5E  | Save+1CEE |     2 | TT_PLAY_STRUGGLE_03                            |
-|   032D81E   |   09A8D5E  | Save+1CEE |     4 | TT_TT21_REAL                                   |
-|   032D81E   |   09A8D5E  | Save+1CEE |     8 | TT_TT21_FAKE                                   |
-|   032D81E   |   09A8D5E  | Save+1CEE |    10 | TT_FM_COM_OBJ_OFF                              |
-|   032D81E   |   09A8D5E  | Save+1CEE |    20 | TT_FM_KINOKO_SAI_PLAYED                        |
-|   032D81E   |   09A8D5E  | Save+1CEE |    40 | TT_STRUGGLE_ON                                 |
-|   032D81E   |   09A8D5E  | Save+1CEE |    80 | TT_BATTLE2_OPEN                                |
-|   032D81F   |   09A8D5F  | Save+1CEF |     1 | TT_113_IN                                      |
-|   032D81F   |   09A8D5F  | Save+1CEF |     2 | TT_TT29_OUT                                    |
-|   032D81F   |   09A8D5F  | Save+1CEF |     4 | TT_TT30_OUT                                    |
-|   032D81F   |   09A8D5F  | Save+1CEF |     8 | TT_REAL_TT_EVENT                               |
-|   032D81F   |   09A8D5F  | Save+1CEF |    10 | TT_REAL_TT_FREE                                |
-|   032D81F   |   09A8D5F  | Save+1CEF |    20 | TT_FAKE_TT_EVENT                               |
-|   032D81F   |   09A8D5F  | Save+1CEF |    40 | TT_FAKE_TT_FREE                                |
-|   032D81F   |   09A8D5F  | Save+1CEF |    80 | TT_MISTERY_C_OUT                               |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name                | Internal Code |
+|:-----------:|:----------:|:---------:|------:|--------------------------|:-------------:|
+|   032D800   |   09A8D40  | Save+1CD0 |     1 | TT_START_1               |      800      |
+|   032D802   |   09A8D42  | Save+1CD2 |    10 | TT_INIT                  |      814      |
+|   032D802   |   09A8D42  | Save+1CD2 |    20 | TT_SCENARIO_1_OPEN       |      815      |
+|   032D802   |   09A8D42  | Save+1CD2 |    40 | TT_MOVIE_101_END_L       |      816      |
+|   032D802   |   09A8D42  | Save+1CD2 |    80 | TT_SCENARIO_1_START      |      817      |
+|   032D803   |   09A8D43  | Save+1CD3 |     1 | TT_101_END_L             |      818      |
+|   032D803   |   09A8D43  | Save+1CD3 |     2 | TT_102_END_L             |      819      |
+|   032D803   |   09A8D43  | Save+1CD3 |     4 | TT_103_END_L             |      81A      |
+|   032D803   |   09A8D43  | Save+1CD3 |     8 | TT_104_END_L             |      81B      |
+|   032D803   |   09A8D43  | Save+1CD3 |    10 | TT_105_END_L             |      81C      |
+|   032D803   |   09A8D43  | Save+1CD3 |    20 | TT_106_END_L             |      81D      |
+|   032D803   |   09A8D43  | Save+1CD3 |    40 | TT_107_END_L             |      81E      |
+|   032D803   |   09A8D43  | Save+1CD3 |    80 | TT_108_END_L             |      81F      |
+|   032D804   |   09A8D44  | Save+1CD4 |     1 | TT_109_END_L             |      820      |
+|   032D804   |   09A8D44  | Save+1CD4 |     2 | TT_110_END_L             |      821      |
+|   032D804   |   09A8D44  | Save+1CD4 |     4 | TT_111_END_L             |      822      |
+|   032D804   |   09A8D44  | Save+1CD4 |     8 | TT_112_END_L             |      823      |
+|   032D804   |   09A8D44  | Save+1CD4 |    10 | TT_113_END_L             |      824      |
+|   032D804   |   09A8D44  | Save+1CD4 |    20 | TT_114_END               |      825      |
+|   032D804   |   09A8D44  | Save+1CD4 |    40 | TT_115_END_L             |      826      |
+|   032D804   |   09A8D44  | Save+1CD4 |    80 | TT_116_END_L             |      827      |
+|   032D805   |   09A8D45  | Save+1CD5 |     1 | TT_117_END_L             |      828      |
+|   032D805   |   09A8D45  | Save+1CD5 |     2 | TT_118_END_L             |      829      |
+|   032D805   |   09A8D45  | Save+1CD5 |     4 | TT_119_END_L             |      82A      |
+|   032D805   |   09A8D45  | Save+1CD5 |     8 | TT_SCENARIO_1_END        |      82B      |
+|   032D805   |   09A8D45  | Save+1CD5 |    10 | TT_MOVIE_201_END_L       |      82C      |
+|   032D805   |   09A8D45  | Save+1CD5 |    20 | TT_SCENARIO_2_OPEN       |      82D      |
+|   032D805   |   09A8D45  | Save+1CD5 |    40 | TT_201_END_L             |      82E      |
+|   032D805   |   09A8D45  | Save+1CD5 |    80 | TT_SCENARIO_2_START      |      82F      |
+|   032D806   |   09A8D46  | Save+1CD6 |     1 | TT_202_END_L             |      830      |
+|   032D806   |   09A8D46  | Save+1CD6 |     2 | TT_203_END_L             |      831      |
+|   032D806   |   09A8D46  | Save+1CD6 |     4 | TT_204_END_L             |      832      |
+|   032D806   |   09A8D46  | Save+1CD6 |     8 | TT_205_END               |      833      |
+|   032D806   |   09A8D46  | Save+1CD6 |    10 | TT_206_END               |      834      |
+|   032D806   |   09A8D46  | Save+1CD6 |    20 | TT_207_END_L             |      835      |
+|   032D806   |   09A8D46  | Save+1CD6 |    40 | TT_208_END               |      836      |
+|   032D806   |   09A8D46  | Save+1CD6 |    80 | TT_209_END               |      837      |
+|   032D807   |   09A8D47  | Save+1CD7 |     1 | TT_210_END_L             |      838      |
+|   032D807   |   09A8D47  | Save+1CD7 |     2 | TT_211_END_L             |      839      |
+|   032D807   |   09A8D47  | Save+1CD7 |     4 | TT_SCENARIO_2_END        |      83A      |
+|   032D807   |   09A8D47  | Save+1CD7 |     8 | TT_MOVIE_301_END_L       |      83B      |
+|   032D807   |   09A8D47  | Save+1CD7 |    10 | TT_SCENARIO_3_OPEN       |      83C      |
+|   032D807   |   09A8D47  | Save+1CD7 |    20 | TT_301_END_L             |      83D      |
+|   032D807   |   09A8D47  | Save+1CD7 |    40 | TT_SCENARIO_3_START      |      83E      |
+|   032D807   |   09A8D47  | Save+1CD7 |    80 | TT_302_END_L             |      83F      |
+|   032D808   |   09A8D48  | Save+1CD8 |     1 | TT_303_END_L             |      840      |
+|   032D808   |   09A8D48  | Save+1CD8 |     2 | TT_304_END_L             |      841      |
+|   032D808   |   09A8D48  | Save+1CD8 |     4 | TT_305_END               |      842      |
+|   032D808   |   09A8D48  | Save+1CD8 |     8 | TT_306_END               |      843      |
+|   032D808   |   09A8D48  | Save+1CD8 |    10 | TT_307_END               |      844      |
+|   032D808   |   09A8D48  | Save+1CD8 |    20 | TT_308_END_L             |      845      |
+|   032D808   |   09A8D48  | Save+1CD8 |    40 | TT_309_END_L             |      846      |
+|   032D808   |   09A8D48  | Save+1CD8 |    80 | TT_310_END_L             |      847      |
+|   032D809   |   09A8D49  | Save+1CD9 |     1 | TT_311_END               |      848      |
+|   032D809   |   09A8D49  | Save+1CD9 |     2 | TT_312_END_L             |      849      |
+|   032D809   |   09A8D49  | Save+1CD9 |     4 | TT_313_END_L             |      84A      |
+|   032D809   |   09A8D49  | Save+1CD9 |     8 | TT_314_END               |      84B      |
+|   032D809   |   09A8D49  | Save+1CD9 |    10 | TT_315_END_L             |      84C      |
+|   032D809   |   09A8D49  | Save+1CD9 |    20 | TT_316_END_L             |      84D      |
+|   032D809   |   09A8D49  | Save+1CD9 |    40 | TT_317_END_L             |      84E      |
+|   032D809   |   09A8D49  | Save+1CD9 |    80 | TT_318_END_L             |      84F      |
+|   032D80A   |   09A8D4A  | Save+1CDA |     1 | TT_319_END_L             |      850      |
+|   032D80A   |   09A8D4A  | Save+1CDA |     2 | TT_SCENARIO_3_END        |      851      |
+|   032D80A   |   09A8D4A  | Save+1CDA |     4 | TT_MOVIE_401_END_L       |      852      |
+|   032D80A   |   09A8D4A  | Save+1CDA |     8 | TT_SCENARIO_4_OPEN       |      853      |
+|   032D80A   |   09A8D4A  | Save+1CDA |    10 | TT_401_END_L             |      854      |
+|   032D80A   |   09A8D4A  | Save+1CDA |    20 | TT_SCENARIO_4_START      |      855      |
+|   032D80A   |   09A8D4A  | Save+1CDA |    40 | TT_402_END               |      856      |
+|   032D80A   |   09A8D4A  | Save+1CDA |    80 | TT_403_END               |      857      |
+|   032D80B   |   09A8D4B  | Save+1CDB |     1 | TT_404_END               |      858      |
+|   032D80B   |   09A8D4B  | Save+1CDB |     2 | TT_405_END               |      859      |
+|   032D80B   |   09A8D4B  | Save+1CDB |     4 | TT_406_LOSE_L            |      85A      |
+|   032D80B   |   09A8D4B  | Save+1CDB |     8 | TT_406_END_L             |      85B      |
+|   032D80B   |   09A8D4B  | Save+1CDB |    10 | TT_407_END               |      85C      |
+|   032D80B   |   09A8D4B  | Save+1CDB |    20 | TT_408_LOSE_L            |      85D      |
+|   032D80B   |   09A8D4B  | Save+1CDB |    40 | TT_408_END_L             |      85E      |
+|   032D80B   |   09A8D4B  | Save+1CDB |    80 | TT_409_END_L             |      85F      |
+|   032D80C   |   09A8D4C  | Save+1CDC |     1 | TT_410_END_L             |      860      |
+|   032D80C   |   09A8D4C  | Save+1CDC |     2 | TT_411_END               |      861      |
+|   032D80C   |   09A8D4C  | Save+1CDC |     4 | TT_412_END_L             |      862      |
+|   032D80C   |   09A8D4C  | Save+1CDC |     8 | TT_413_END_L             |      863      |
+|   032D80C   |   09A8D4C  | Save+1CDC |    10 | TT_414_END_L             |      864      |
+|   032D80C   |   09A8D4C  | Save+1CDC |    20 | TT_415_END_L             |      865      |
+|   032D80C   |   09A8D4C  | Save+1CDC |    40 | TT_SCENARIO_4_END        |      866      |
+|   032D80C   |   09A8D4C  | Save+1CDC |    80 | TT_501_END_L             |      867      |
+|   032D80D   |   09A8D4D  | Save+1CDD |     1 | TT_SCENARIO_5_OPEN       |      868      |
+|   032D80D   |   09A8D4D  | Save+1CDD |     2 | TT_502_END_L             |      869      |
+|   032D80D   |   09A8D4D  | Save+1CDD |     4 | TT_SCENARIO_5_START      |      86A      |
+|   032D80D   |   09A8D4D  | Save+1CDD |     8 | TT_503_END               |      86B      |
+|   032D80D   |   09A8D4D  | Save+1CDD |    10 | TT_504_END_L             |      86C      |
+|   032D80D   |   09A8D4D  | Save+1CDD |    20 | TT_505_END_L             |      86D      |
+|   032D80D   |   09A8D4D  | Save+1CDD |    40 | TT_MISTERY_A_END         |      86E      |
+|   032D80D   |   09A8D4D  | Save+1CDD |    80 | TT_MISTERY_B_END         |      86F      |
+|   032D80E   |   09A8D4E  | Save+1CDE |     1 | TT_MISTERY_C_END         |      870      |
+|   032D80E   |   09A8D4E  | Save+1CDE |     2 | TT_MISTERY_D_END         |      871      |
+|   032D80E   |   09A8D4E  | Save+1CDE |     4 | TT_506_END_L             |      872      |
+|   032D80E   |   09A8D4E  | Save+1CDE |     8 | TT_507_END               |      873      |
+|   032D80E   |   09A8D4E  | Save+1CDE |    10 | TT_508_END_L             |      874      |
+|   032D80E   |   09A8D4E  | Save+1CDE |    20 | TT_509_END_L             |      875      |
+|   032D80E   |   09A8D4E  | Save+1CDE |    40 | TT_510_END               |      876      |
+|   032D80E   |   09A8D4E  | Save+1CDE |    80 | TT_511_END_L             |      877      |
+|   032D80F   |   09A8D4F  | Save+1CDF |     1 | TT_512_END_L             |      878      |
+|   032D80F   |   09A8D4F  | Save+1CDF |     2 | TT_513_END_L             |      879      |
+|   032D80F   |   09A8D4F  | Save+1CDF |     4 | TT_514_END               |      87A      |
+|   032D80F   |   09A8D4F  | Save+1CDF |     8 | TT_515_END_L             |      87B      |
+|   032D80F   |   09A8D4F  | Save+1CDF |    10 | TT_SCENARIO_5_END        |      87C      |
+|   032D80F   |   09A8D4F  | Save+1CDF |    20 | TT_MOVIE_601_END_L       |      87D      |
+|   032D80F   |   09A8D4F  | Save+1CDF |    40 | TT_SCENARIO_6_OPEN       |      87E      |
+|   032D80F   |   09A8D4F  | Save+1CDF |    80 | TT_601_END_L             |      87F      |
+|   032D810   |   09A8D50  | Save+1CE0 |     1 | TT_602_END_L             |      880      |
+|   032D810   |   09A8D50  | Save+1CE0 |     2 | TT_603_END               |      881      |
+|   032D810   |   09A8D50  | Save+1CE0 |     4 | TT_604_END_L             |      882      |
+|   032D810   |   09A8D50  | Save+1CE0 |     8 | TT_605_END               |      883      |
+|   032D810   |   09A8D50  | Save+1CE0 |    10 | TT_606_END               |      884      |
+|   032D810   |   09A8D50  | Save+1CE0 |    20 | TT_607_END               |      885      |
+|   032D810   |   09A8D50  | Save+1CE0 |    40 | TT_608_END_L             |      886      |
+|   032D810   |   09A8D50  | Save+1CE0 |    80 | TT_609_END               |      887      |
+|   032D811   |   09A8D51  | Save+1CE1 |     1 | TT_610_END               |      888      |
+|   032D811   |   09A8D51  | Save+1CE1 |     2 | TT_611_END_L             |      889      |
+|   032D811   |   09A8D51  | Save+1CE1 |     4 | TT_612_END               |      88A      |
+|   032D811   |   09A8D51  | Save+1CE1 |     8 | TT_613_END_L             |      88B      |
+|   032D811   |   09A8D51  | Save+1CE1 |    10 | TT_614_END_L             |      88C      |
+|   032D811   |   09A8D51  | Save+1CE1 |    20 | TT_615_END_L             |      88D      |
+|   032D811   |   09A8D51  | Save+1CE1 |    40 | TT_615_OUT               |      88E      |
+|   032D811   |   09A8D51  | Save+1CE1 |    80 | TT_616_END               |      88F      |
+|   032D812   |   09A8D52  | Save+1CE2 |     1 | TT_617_END               |      890      |
+|   032D812   |   09A8D52  | Save+1CE2 |     2 | TT_618_END               |      891      |
+|   032D812   |   09A8D52  | Save+1CE2 |     4 | TT_SCENARIO_6_END        |      892      |
+|   032D812   |   09A8D52  | Save+1CE2 |     8 | TT_701_END_L             |      893      |
+|   032D812   |   09A8D52  | Save+1CE2 |    10 | TT_SCENARIO_7_OPEN       |      894      |
+|   032D812   |   09A8D52  | Save+1CE2 |    20 | TT_702_END_L             |      895      |
+|   032D812   |   09A8D52  | Save+1CE2 |    40 | TT_SCENARIO_7_START      |      896      |
+|   032D813   |   09A8D53  | Save+1CE3 |     1 | TT_704_END               |      898      |
+|   032D813   |   09A8D53  | Save+1CE3 |     2 | TT_705_END               |      899      |
+|   032D813   |   09A8D53  | Save+1CE3 |     4 | TT_706_END               |      89A      |
+|   032D813   |   09A8D53  | Save+1CE3 |     8 | TT_707_END_L             |      89B      |
+|   032D813   |   09A8D53  | Save+1CE3 |    10 | TT_708_END_L             |      89C      |
+|   032D813   |   09A8D53  | Save+1CE3 |    20 | TT_709_END               |      89D      |
+|   032D813   |   09A8D53  | Save+1CE3 |    40 | TT_710_END               |      89E      |
+|   032D813   |   09A8D53  | Save+1CE3 |    80 | TT_711_END_L             |      89F      |
+|   032D814   |   09A8D54  | Save+1CE4 |     1 | TT_SCENARIO_7_END        |      8A0      |
+|   032D814   |   09A8D54  | Save+1CE4 |     2 | TT_801_END_L             |      8A1      |
+|   032D814   |   09A8D54  | Save+1CE4 |     4 | TT_SCENARIO_8_OPEN       |      8A2      |
+|   032D814   |   09A8D54  | Save+1CE4 |     8 | TT_802_END               |      8A3      |
+|   032D814   |   09A8D54  | Save+1CE4 |    10 | TT_803_END_L             |      8A4      |
+|   032D814   |   09A8D54  | Save+1CE4 |    20 | TT_MS802_CLEAR_L         |      8A5      |
+|   032D814   |   09A8D54  | Save+1CE4 |    40 | TT_804_END_L             |      8A6      |
+|   032D814   |   09A8D54  | Save+1CE4 |    80 | TT_805_END               |      8A7      |
+|   032D815   |   09A8D55  | Save+1CE5 |     1 | TT_806_END               |      8A8      |
+|   032D815   |   09A8D55  | Save+1CE5 |     2 | TT_807_END               |      8A9      |
+|   032D815   |   09A8D55  | Save+1CE5 |     4 | TT_808_END               |      8AA      |
+|   032D815   |   09A8D55  | Save+1CE5 |     8 | TT_809_END               |      8AB      |
+|   032D815   |   09A8D55  | Save+1CE5 |    10 | TT_810_END_L             |      8AC      |
+|   032D815   |   09A8D55  | Save+1CE5 |    20 | TT_SCENARIO_8_END        |      8AD      |
+|   032D815   |   09A8D55  | Save+1CE5 |    40 | TT_901_END_L             |      8AE      |
+|   032D815   |   09A8D55  | Save+1CE5 |    80 | TT_SCENARIO_9_OPEN       |      8AF      |
+|   032D816   |   09A8D56  | Save+1CE6 |     1 | TT_902_END_L             |      8B0      |
+|   032D816   |   09A8D56  | Save+1CE6 |     2 | TT_SCENARIO_9_START      |      8B1      |
+|   032D816   |   09A8D56  | Save+1CE6 |     8 | TT_903_END               |      8B3      |
+|   032D816   |   09A8D56  | Save+1CE6 |    10 | TT_904_END_L             |      8B4      |
+|   032D816   |   09A8D56  | Save+1CE6 |    40 | TT_905_END               |      8B6      |
+|   032D816   |   09A8D56  | Save+1CE6 |    80 | TT_906_END_L             |      8B7      |
+|   032D817   |   09A8D57  | Save+1CE7 |     1 | TT_907_END_L             |      8B8      |
+|   032D817   |   09A8D57  | Save+1CE7 |     2 | TT_SCENARIO_9_END        |      8B9      |
+|   032D817   |   09A8D57  | Save+1CE7 |     4 | TT_001_END_L             |      8BA      |
+|   032D817   |   09A8D57  | Save+1CE7 |     8 | TT_SCENARIO_10_OPEN      |      8BB      |
+|   032D817   |   09A8D57  | Save+1CE7 |    10 | TT_002_END               |      8BC      |
+|   032D817   |   09A8D57  | Save+1CE7 |    20 | TT_003_END_L             |      8BD      |
+|   032D817   |   09A8D57  | Save+1CE7 |    80 | TT_004_END               |      8BF      |
+|   032D818   |   09A8D58  | Save+1CE8 |     1 | TT_005_END               |      8C0      |
+|   032D818   |   09A8D58  | Save+1CE8 |     2 | TT_006_END               |      8C1      |
+|   032D818   |   09A8D58  | Save+1CE8 |     4 | TT_007_END               |      8C2      |
+|   032D818   |   09A8D58  | Save+1CE8 |     8 | TT_008_END_L             |      8C3      |
+|   032D818   |   09A8D58  | Save+1CE8 |    40 | TT_009_END               |      8C6      |
+|   032D818   |   09A8D58  | Save+1CE8 |    80 | TT_010_END               |      8C7      |
+|   032D819   |   09A8D59  | Save+1CE9 |     1 | TT_011_END_L             |      8C8      |
+|   032D819   |   09A8D59  | Save+1CE9 |     2 | TT_012_END_L             |      8C9      |
+|   032D819   |   09A8D59  | Save+1CE9 |     4 | TT_013_END               |      8CA      |
+|   032D819   |   09A8D59  | Save+1CE9 |     8 | TT_SCENARIO_10_END       |      8CB      |
+|   032D819   |   09A8D59  | Save+1CE9 |    10 | TT_tt20_ms603_end_l      |      8CC      |
+|   032D819   |   09A8D59  | Save+1CE9 |    20 | TT_908_END_L             |      8CD      |
+|   032D819   |   09A8D59  | Save+1CE9 |    40 | TT_ROXAS2_START          |      8CE      |
+|   032D819   |   09A8D59  | Save+1CE9 |    80 | TT_ROXAS2_END            |      8CF      |
+|   032D81A   |   09A8D5A  | Save+1CEA |     1 | TT_ROXAS_END             |      8D0      |
+|   032D81A   |   09A8D5A  | Save+1CEA |     2 | TT_SORA_OLD_END          |      8D1      |
+|   032D81A   |   09A8D5A  | Save+1CEA |     4 | TT_tt06_work_letter_END  |      8D2      |
+|   032D81A   |   09A8D5A  | Save+1CEA |     8 | TT_tt06_work_baggage_END |      8D3      |
+|   032D81A   |   09A8D5A  | Save+1CEA |    10 | TT_FM_KINOKO_LAR_PLAYED  |      8D4      |
+|   032D81A   |   09A8D5A  | Save+1CEA |    20 | TT_tt07_work_poster_END  |      8D5      |
+|   032D81A   |   09A8D5A  | Save+1CEA |    40 | TT_tt07_work_cook_END    |      8D6      |
+|   032D81A   |   09A8D5A  | Save+1CEA |    80 | TT_FM_KINOKO_AXE_PLAYED  |      8D7      |
+|   032D81B   |   09A8D5B  | Save+1CEB |     1 | TT_tt07_work_clean_END   |      8D8      |
+|   032D81B   |   09A8D5B  | Save+1CEB |     2 | TT_tt07_work_worm_END    |      8D9      |
+|   032D81B   |   09A8D5B  | Save+1CEB |     4 | TT_tt06_work_perform_END |      8DA      |
+|   032D81B   |   09A8D5B  | Save+1CEB |     8 | TT_ROXAS_START           |      8DB      |
+|   032D81B   |   09A8D5B  | Save+1CEB |    10 | TT_FM_AXE_RE_CLEAR       |      8DC      |
+|   032D81B   |   09A8D5B  | Save+1CEB |    20 | TT_206_END_work01        |      8DD      |
+|   032D81B   |   09A8D5B  | Save+1CEB |    40 | TT_FM_091_END            |      8DE      |
+|   032D81B   |   09A8D5B  | Save+1CEB |    80 | TT_206_END_work03        |      8DF      |
+|   032D81C   |   09A8D5C  | Save+1CEC |     1 | TT_206_END_work02_01     |      8E0      |
+|   032D81C   |   09A8D5C  | Save+1CEC |     2 | TT_206_END_work02_02     |      8E1      |
+|   032D81C   |   09A8D5C  | Save+1CEC |     4 | TT_206_END_work02_03     |      8E2      |
+|   032D81C   |   09A8D5C  | Save+1CEC |     8 | TT_MIX_SHOP_OPEN         |      8E3      |
+|   032D81C   |   09A8D5C  | Save+1CEC |    10 | TT_MISTERY_A_LOSE        |      8E4      |
+|   032D81C   |   09A8D5C  | Save+1CEC |    20 | TT_MISTERY_B_LOSE        |      8E5      |
+|   032D81C   |   09A8D5C  | Save+1CEC |    40 | TT_MISTERY_C_LOSE        |      8E6      |
+|   032D81C   |   09A8D5C  | Save+1CEC |    80 | TT_MISTERY_D_LOSE        |      8E7      |
+|   032D81D   |   09A8D5D  | Save+1CED |     2 | TT_STRUGGLE_ON2          |      8E9      |
+|   032D81D   |   09A8D5D  | Save+1CED |     4 | TT_STRUGGLE_ON3          |      8EA      |
+|   032D81D   |   09A8D5D  | Save+1CED |     8 | TT_702_OUT               |      8EB      |
+|   032D81D   |   09A8D5D  | Save+1CED |    10 | TT_START_01              |      8EC      |
+|   032D81D   |   09A8D5D  | Save+1CED |    20 | TT_START_02              |      8ED      |
+|   032D81D   |   09A8D5D  | Save+1CED |    40 | TT_SCENARIO_10_START     |      8EE      |
+|   032D81D   |   09A8D5D  | Save+1CED |    80 | TT_PLAY_STRUGGLE_01      |      8EF      |
+|   032D81E   |   09A8D5E  | Save+1CEE |     1 | TT_PLAY_STRUGGLE_02      |      8F0      |
+|   032D81E   |   09A8D5E  | Save+1CEE |     2 | TT_PLAY_STRUGGLE_03      |      8F1      |
+|   032D81E   |   09A8D5E  | Save+1CEE |     4 | TT_TT21_REAL             |      8F2      |
+|   032D81E   |   09A8D5E  | Save+1CEE |     8 | TT_TT21_FAKE             |      8F3      |
+|   032D81E   |   09A8D5E  | Save+1CEE |    10 | TT_FM_COM_OBJ_OFF        |      8F4      |
+|   032D81E   |   09A8D5E  | Save+1CEE |    20 | TT_FM_KINOKO_SAI_PLAYED  |      8F5      |
+|   032D81E   |   09A8D5E  | Save+1CEE |    40 | TT_STRUGGLE_ON           |      8F6      |
+|   032D81E   |   09A8D5E  | Save+1CEE |    80 | TT_BATTLE2_OPEN          |      8F7      |
+|   032D81F   |   09A8D5F  | Save+1CEF |     1 | TT_113_IN                |      8F8      |
+|   032D81F   |   09A8D5F  | Save+1CEF |     2 | TT_TT29_OUT              |      8F9      |
+|   032D81F   |   09A8D5F  | Save+1CEF |     4 | TT_TT30_OUT              |      8FA      |
+|   032D81F   |   09A8D5F  | Save+1CEF |     8 | TT_REAL_TT_EVENT         |      8FB      |
+|   032D81F   |   09A8D5F  | Save+1CEF |    10 | TT_REAL_TT_FREE          |      8FC      |
+|   032D81F   |   09A8D5F  | Save+1CEF |    20 | TT_FAKE_TT_EVENT         |      8FD      |
+|   032D81F   |   09A8D5F  | Save+1CEF |    40 | TT_FAKE_TT_FREE          |      8FE      |
+|   032D81F   |   09A8D5F  | Save+1CEF |    80 | TT_MISTERY_C_OUT         |      8FF      |
 
 # Destiny Island
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name  |
-|:-----------:|:----------:|:---------:|------:|------------|
-|   032D820   |   09A8D60  | Save+1CF0 |     1 | DI_START   |
-|   032D820   |   09A8D60  | Save+1CF0 |     2 | DI_555_END |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name  | Internal Code |
+|:-----------:|:----------:|:---------:|------:|------------|:-------------:|
+|   032D820   |   09A8D60  | Save+1CF0 |     1 | DI_START   |      C00      |
+|   032D820   |   09A8D60  | Save+1CF0 |     2 | DI_555_END |      C01      |
 
 # Hollow Bastion
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name                 |
-|:-----------:|:----------:|:---------:|------:|---------------------------|
-|   032D840   |   09A8D80  | Save+1D10 |     1 | HB_START                  |
-|   032D840   |   09A8D80  | Save+1D10 |     2 | HB_101_END                |
-|   032D840   |   09A8D80  | Save+1D10 |     4 | HB_102_END                |
-|   032D840   |   09A8D80  | Save+1D10 |     8 | HB_103_END                |
-|   032D840   |   09A8D80  | Save+1D10 |    10 | HB_104_END                |
-|   032D840   |   09A8D80  | Save+1D10 |    40 | HB_106_END                |
-|   032D840   |   09A8D80  | Save+1D10 |    80 | HB_107_END                |
-|   032D841   |   09A8D81  | Save+1D11 |     2 | HB_START1_2               |
-|   032D841   |   09A8D81  | Save+1D11 |     4 | HB_201_END                |
-|   032D841   |   09A8D81  | Save+1D11 |     8 | HB_202_END                |
-|   032D841   |   09A8D81  | Save+1D11 |    10 | HB_203_END                |
-|   032D841   |   09A8D81  | Save+1D11 |    20 | HB_204_END                |
-|   032D841   |   09A8D81  | Save+1D11 |    40 | HB_205_END                |
-|   032D841   |   09A8D81  | Save+1D11 |    80 | HB_206_END                |
-|   032D842   |   09A8D82  | Save+1D12 |     1 | HB_207_END                |
-|   032D842   |   09A8D82  | Save+1D12 |     2 | HB_208_END                |
-|   032D842   |   09A8D82  | Save+1D12 |     4 | HB_209_END                |
-|   032D842   |   09A8D82  | Save+1D12 |     8 | HB_tr_107_END             |
-|   032D842   |   09A8D82  | Save+1D12 |    10 | HB_301_END                |
-|   032D842   |   09A8D82  | Save+1D12 |    20 | HB_302_END                |
-|   032D842   |   09A8D82  | Save+1D12 |    40 | HB_303_END                |
-|   032D842   |   09A8D82  | Save+1D12 |    80 | HB_304_END                |
-|   032D843   |   09A8D83  | Save+1D13 |     1 | HB_tr_117_END             |
-|   032D843   |   09A8D83  | Save+1D13 |     2 | HB_401_END                |
-|   032D843   |   09A8D83  | Save+1D13 |     4 | HB_402_END                |
-|   032D843   |   09A8D83  | Save+1D13 |    10 | HB_404_END                |
-|   032D843   |   09A8D83  | Save+1D13 |    40 | HB_406_END                |
-|   032D843   |   09A8D83  | Save+1D13 |    80 | HB_407_END                |
-|   032D844   |   09A8D84  | Save+1D14 |     2 | HB_409_END                |
-|   032D844   |   09A8D84  | Save+1D14 |     4 | HB_410_END                |
-|   032D844   |   09A8D84  | Save+1D14 |     8 | HB_411_END                |
-|   032D844   |   09A8D84  | Save+1D14 |    40 | HB_413_END                |
-|   032D844   |   09A8D84  | Save+1D14 |    80 | HB_414_END                |
-|   032D845   |   09A8D85  | Save+1D15 |     1 | HB_415_END                |
-|   032D845   |   09A8D85  | Save+1D15 |     2 | HB_416_END                |
-|   032D845   |   09A8D85  | Save+1D15 |     8 | HB_418_END                |
-|   032D845   |   09A8D85  | Save+1D15 |    10 | HB_START2                 |
-|   032D845   |   09A8D85  | Save+1D15 |    20 | HB_START_wi_dc            |
-|   032D845   |   09A8D85  | Save+1D15 |    40 | HB_801_END                |
-|   032D845   |   09A8D85  | Save+1D15 |    80 | HB_dc_108_END             |
-|   032D846   |   09A8D86  | Save+1D16 |     1 | HB_802_END                |
-|   032D846   |   09A8D86  | Save+1D16 |     2 | HB_START_pooh             |
-|   032D846   |   09A8D86  | Save+1D16 |     4 | HB_901_END                |
-|   032D846   |   09A8D86  | Save+1D16 |     8 | HB_902_END                |
-|   032D846   |   09A8D86  | Save+1D16 |    10 | HB_po_004_END             |
-|   032D846   |   09A8D86  | Save+1D16 |    20 | HB_903_END                |
-|   032D846   |   09A8D86  | Save+1D16 |    40 | HB_904_END                |
-|   032D847   |   09A8D87  | Save+1D17 |     1 | HB_905_END                |
-|   032D847   |   09A8D87  | Save+1D17 |     2 | HB_po_008_END             |
-|   032D847   |   09A8D87  | Save+1D17 |     8 | HB_907_END                |
-|   032D847   |   09A8D87  | Save+1D17 |    10 | HB_hb09_ms101             |
-|   032D847   |   09A8D87  | Save+1D17 |    20 | HB_hb08_ms102             |
-|   032D848   |   09A8D88  | Save+1D18 |     1 | HB_hb04_ms403             |
-|   032D848   |   09A8D88  | Save+1D18 |     8 | HB_hb09_ms901             |
-|   032D848   |   09A8D88  | Save+1D18 |    20 | HB_210_END                |
-|   032D848   |   09A8D88  | Save+1D18 |    40 | HB_HB_EVENT_403           |
-|   032D848   |   09A8D88  | Save+1D18 |    80 | HB_hb16_ms404a            |
-|   032D849   |   09A8D89  | Save+1D19 |     1 | HB_hb16_ms404b            |
-|   032D849   |   09A8D89  | Save+1D19 |     2 | HB_hb16_ms404c            |
-|   032D849   |   09A8D89  | Save+1D19 |     4 | HB_hb16_ms404d            |
-|   032D849   |   09A8D89  | Save+1D19 |     8 | HB_417_END                |
-|   032D849   |   09A8D89  | Save+1D19 |    10 | HB_508_END                |
-|   032D849   |   09A8D89  | Save+1D19 |    20 | HB_TR_202_END             |
-|   032D849   |   09A8D89  | Save+1D19 |    40 | HB_501_END                |
-|   032D84A   |   09A8D8A  | Save+1D1A |     2 | HB_TR_tr04_ms202          |
-|   032D84A   |   09A8D8A  | Save+1D1A |     4 | HB_503_END                |
-|   032D84A   |   09A8D8A  | Save+1D1A |     8 | HB_TR_tr09_ms205          |
-|   032D84A   |   09A8D8A  | Save+1D1A |    10 | HB_504_END                |
-|   032D84A   |   09A8D8A  | Save+1D1A |    20 | HB_505_END                |
-|   032D84A   |   09A8D8A  | Save+1D1A |    40 | HB_506_END                |
-|   032D84B   |   09A8D8B  | Save+1D1B |     4 | HB_hb17_ms405             |
-|   032D84B   |   09A8D8B  | Save+1D1B |     8 | HB_INIT                   |
-|   032D84B   |   09A8D8B  | Save+1D1B |    10 | HB_SCENARIO_1_OPEN        |
-|   032D84B   |   09A8D8B  | Save+1D1B |    20 | HB_SCENARIO_1_START       |
-|   032D84B   |   09A8D8B  | Save+1D1B |    40 | HB_SCENARIO_1_END         |
-|   032D84B   |   09A8D8B  | Save+1D1B |    80 | HB_SCENARIO_2_OPEN        |
-|   032D84C   |   09A8D8C  | Save+1D1C |     1 | HB_SCENARIO_2_START       |
-|   032D84C   |   09A8D8C  | Save+1D1C |     2 | HB_SCENARIO_2_END         |
-|   032D84C   |   09A8D8C  | Save+1D1C |     4 | HB_SCENARIO_5_OPEN        |
-|   032D84C   |   09A8D8C  | Save+1D1C |     8 | HB_SCENARIO_5_START       |
-|   032D84C   |   09A8D8C  | Save+1D1C |    10 | HB_509_END                |
-|   032D84C   |   09A8D8C  | Save+1D1C |    20 | HB_hb09_ms501             |
-|   032D84C   |   09A8D8C  | Save+1D1C |    40 | HB_511_END                |
-|   032D84D   |   09A8D8D  | Save+1D1D |     1 | HB_513_END                |
-|   032D84D   |   09A8D8D  | Save+1D1D |     2 | HB_514_END                |
-|   032D84D   |   09A8D8D  | Save+1D1D |     8 | HB_516_END                |
-|   032D84D   |   09A8D8D  | Save+1D1D |    10 | HB_517_END                |
-|   032D84D   |   09A8D8D  | Save+1D1D |    20 | HB_518_END                |
-|   032D84D   |   09A8D8D  | Save+1D1D |    40 | HB_519_END                |
-|   032D84D   |   09A8D8D  | Save+1D1D |    80 | HB_520_END                |
-|   032D84E   |   09A8D8E  | Save+1D1E |     1 | HB_dc_END                 |
-|   032D84E   |   09A8D8E  | Save+1D1E |     2 | HB_SCENARIO_3_OPEN        |
-|   032D84E   |   09A8D8E  | Save+1D1E |     4 | HB_SCENARIO_3_START       |
-|   032D84E   |   09A8D8E  | Save+1D1E |     8 | HB_SCENARIO_3_END         |
-|   032D84E   |   09A8D8E  | Save+1D1E |    10 | HB_SCENARIO_4_OPEN        |
-|   032D84E   |   09A8D8E  | Save+1D1E |    20 | HB_SCENARIO_4_START       |
-|   032D84E   |   09A8D8E  | Save+1D1E |    40 | HB_SCENARIO_4_END         |
-|   032D84E   |   09A8D8E  | Save+1D1E |    80 | HB_SCENARIO_5_END         |
-|   032D84F   |   09A8D8F  | Save+1D1F |     1 | HB_109_END                |
-|   032D84F   |   09A8D8F  | Save+1D1F |     2 | HB_110_END                |
-|   032D84F   |   09A8D8F  | Save+1D1F |     4 | HB_hb18_ms402             |
-|   032D84F   |   09A8D8F  | Save+1D1F |     8 | HB_419_END                |
-|   032D84F   |   09A8D8F  | Save+1D1F |    10 | HB_601_END                |
-|   032D84F   |   09A8D8F  | Save+1D1F |    20 | HB_hb01_ms601             |
-|   032D84F   |   09A8D8F  | Save+1D1F |    40 | HB_604_ON                 |
-|   032D84F   |   09A8D8F  | Save+1D1F |    80 | HB_607_END                |
-|   032D850   |   09A8D90  | Save+1D20 |     1 | HB_605_END                |
-|   032D850   |   09A8D90  | Save+1D20 |     2 | HB_421_END                |
-|   032D850   |   09A8D90  | Save+1D20 |     4 | HB_422_END                |
-|   032D850   |   09A8D90  | Save+1D20 |     8 | HB_NEW_MICKEY_START       |
-|   032D850   |   09A8D90  | Save+1D20 |    10 | HB_POOH_CLEAR             |
-|   032D850   |   09A8D90  | Save+1D20 |    40 | HB_hb20_ms401             |
-|   032D850   |   09A8D90  | Save+1D20 |    80 | HB_202_ON                 |
-|   032D851   |   09A8D91  | Save+1D21 |     1 | HB_203_ON                 |
-|   032D851   |   09A8D91  | Save+1D21 |     4 | HB_hb_event_502           |
-|   032D851   |   09A8D91  | Save+1D21 |     8 | HB_hb_event_507           |
-|   032D851   |   09A8D91  | Save+1D21 |    10 | HB_RTN_ON                 |
-|   032D851   |   09A8D91  | Save+1D21 |    20 | HB_TRON_OUT               |
-|   032D851   |   09A8D91  | Save+1D21 |    40 | HB_TRON_IN                |
-|   032D851   |   09A8D91  | Save+1D21 |    80 | HB_TR05_HIDDEN_ON         |
-|   032D852   |   09A8D92  | Save+1D22 |     1 | HB_TR05_HIDDEN_OFF        |
-|   032D852   |   09A8D92  | Save+1D22 |     2 | HB_TR08_HIDDEN_ON         |
-|   032D852   |   09A8D92  | Save+1D22 |     4 | HB_TR08_HIDDEN_OFF        |
-|   032D852   |   09A8D92  | Save+1D22 |    20 | HB_hb_event_512           |
-|   032D852   |   09A8D92  | Save+1D22 |    40 | HB_hb_event_515           |
-|   032D852   |   09A8D92  | Save+1D22 |    80 | HB_RTN_ON_OFF             |
-|   032D853   |   09A8D93  | Save+1D23 |     1 | HB_420_END                |
-|   032D853   |   09A8D93  | Save+1D23 |     2 | HB_607_OUT                |
-|   032D853   |   09A8D93  | Save+1D23 |     4 | HB_CLOUD_ON               |
-|   032D853   |   09A8D93  | Save+1D23 |     8 | HB_FM_COM_VEX_END         |
-|   032D853   |   09A8D93  | Save+1D23 |    10 | HB_FM_COM_LEX_END         |
-|   032D853   |   09A8D93  | Save+1D23 |    20 | HB_FM_COM_LAR_END         |
-|   032D853   |   09A8D93  | Save+1D23 |    40 | HB_FM_COM_ZEX_END         |
-|   032D853   |   09A8D93  | Save+1D23 |    80 | HB_FM_COM_MAR_END         |
-|   032D854   |   09A8D94  | Save+1D24 |     2 | HB_ROXAS_KINOKO_ON        |
-|   032D854   |   09A8D94  | Save+1D24 |     8 | HB_FM_711_END             |
-|   032D854   |   09A8D94  | Save+1D24 |    10 | HB_FM_MAP1_ROCK_OFF       |
-|   032D854   |   09A8D94  | Save+1D24 |    20 | HB_FM_TSUURO1_CLEAR       |
-|   032D854   |   09A8D94  | Save+1D24 |    80 | HB_FM_TSUURO2_CLEAR       |
-|   032D855   |   09A8D95  | Save+1D25 |     1 | HB_FM_13TSUURO_READY      |
-|   032D855   |   09A8D95  | Save+1D25 |     2 | HB_FM_712_END             |
-|   032D855   |   09A8D95  | Save+1D25 |     4 | HB_FM_13TSUURO1_CLEAR     |
-|   032D855   |   09A8D95  | Save+1D25 |     8 | HB_FM_13TSUURO2_CLEAR     |
-|   032D855   |   09A8D95  | Save+1D25 |    10 | HB_FM_13TSUURO3_CLEAR     |
-|   032D856   |   09A8D96  | Save+1D26 |     1 | HB_FM_VEX_RE_CLEAR        |
-|   032D856   |   09A8D96  | Save+1D26 |     2 | HB_FM_LEX_RE_CLEAR        |
-|   032D856   |   09A8D96  | Save+1D26 |     4 | HB_FM_ZEX_RE_CLEAR        |
-|   032D856   |   09A8D96  | Save+1D26 |    20 | HB_FM_DEM_RE_CLEAR        |
-|   032D856   |   09A8D96  | Save+1D26 |    80 | HB_FM_MAR_RE_CLEAR        |
-|   032D857   |   09A8D97  | Save+1D27 |     1 | HB_FM_LAR_RE_CLEAR        |
-|   032D857   |   09A8D97  | Save+1D27 |     4 | HB_FM_13TSUURO_OUT        |
-|   032D857   |   09A8D97  | Save+1D27 |     8 | HB_FM_713_END             |
-|   032D857   |   09A8D97  | Save+1D27 |    10 | HB_FM_714_END             |
-|   032D857   |   09A8D97  | Save+1D27 |    20 | HB_ROXAS_KINOKO_CLEAR     |
-|   032D857   |   09A8D97  | Save+1D27 |    40 | HB_FM_13TSUURO1_CLEAR_OUT |
-|   032D857   |   09A8D97  | Save+1D27 |    80 | HB_FM_13TSUURO2_CLEAR_OUT |
-|   032D858   |   09A8D98  | Save+1D28 |     1 | HB_FM_TSUURO1_CLEAR_EXIT  |
-|   032D858   |   09A8D98  | Save+1D28 |     2 | HB_FM_TSUURO2_CLEAR_EXIT  |
-|   032D858   |   09A8D98  | Save+1D28 |     4 | HB_FM_13RE_COMPLETE       |
-|   032D858   |   09A8D98  | Save+1D28 |     8 | HB_FM_KINOKO_DEM_PLAYED   |
-|   032D858   |   09A8D98  | Save+1D28 |    10 | HB_FM_KINOKO_ROX_PLAYED   |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name                 | Internal Code |
+|:-----------:|:----------:|:---------:|------:|---------------------------|:-------------:|
+|   032D840   |   09A8D80  | Save+1D10 |     1 | HB_START                  |      1000     |
+|   032D840   |   09A8D80  | Save+1D10 |     2 | HB_101_END                |      1001     |
+|   032D840   |   09A8D80  | Save+1D10 |     4 | HB_102_END                |      1002     |
+|   032D840   |   09A8D80  | Save+1D10 |     8 | HB_103_END                |      1003     |
+|   032D840   |   09A8D80  | Save+1D10 |    10 | HB_104_END                |      1004     |
+|   032D840   |   09A8D80  | Save+1D10 |    40 | HB_106_END                |      1006     |
+|   032D840   |   09A8D80  | Save+1D10 |    80 | HB_107_END                |      1007     |
+|   032D841   |   09A8D81  | Save+1D11 |     2 | HB_START1_2               |      1009     |
+|   032D841   |   09A8D81  | Save+1D11 |     4 | HB_201_END                |      100A     |
+|   032D841   |   09A8D81  | Save+1D11 |     8 | HB_202_END                |      100B     |
+|   032D841   |   09A8D81  | Save+1D11 |    10 | HB_203_END                |      100C     |
+|   032D841   |   09A8D81  | Save+1D11 |    20 | HB_204_END                |      100D     |
+|   032D841   |   09A8D81  | Save+1D11 |    40 | HB_205_END                |      100E     |
+|   032D841   |   09A8D81  | Save+1D11 |    80 | HB_206_END                |      100F     |
+|   032D842   |   09A8D82  | Save+1D12 |     1 | HB_207_END                |      1010     |
+|   032D842   |   09A8D82  | Save+1D12 |     2 | HB_208_END                |      1011     |
+|   032D842   |   09A8D82  | Save+1D12 |     4 | HB_209_END                |      1012     |
+|   032D842   |   09A8D82  | Save+1D12 |     8 | HB_tr_107_END             |      1013     |
+|   032D842   |   09A8D82  | Save+1D12 |    10 | HB_301_END                |      1014     |
+|   032D842   |   09A8D82  | Save+1D12 |    20 | HB_302_END                |      1015     |
+|   032D842   |   09A8D82  | Save+1D12 |    40 | HB_303_END                |      1016     |
+|   032D842   |   09A8D82  | Save+1D12 |    80 | HB_304_END                |      1017     |
+|   032D843   |   09A8D83  | Save+1D13 |     1 | HB_tr_117_END             |      1018     |
+|   032D843   |   09A8D83  | Save+1D13 |     2 | HB_401_END                |      1019     |
+|   032D843   |   09A8D83  | Save+1D13 |     4 | HB_402_END                |      101A     |
+|   032D843   |   09A8D83  | Save+1D13 |    10 | HB_404_END                |      101C     |
+|   032D843   |   09A8D83  | Save+1D13 |    40 | HB_406_END                |      101E     |
+|   032D843   |   09A8D83  | Save+1D13 |    80 | HB_407_END                |      101F     |
+|   032D844   |   09A8D84  | Save+1D14 |     2 | HB_409_END                |      1021     |
+|   032D844   |   09A8D84  | Save+1D14 |     4 | HB_410_END                |      1022     |
+|   032D844   |   09A8D84  | Save+1D14 |     8 | HB_411_END                |      1023     |
+|   032D844   |   09A8D84  | Save+1D14 |    40 | HB_413_END                |      1026     |
+|   032D844   |   09A8D84  | Save+1D14 |    80 | HB_414_END                |      1027     |
+|   032D845   |   09A8D85  | Save+1D15 |     1 | HB_415_END                |      1028     |
+|   032D845   |   09A8D85  | Save+1D15 |     2 | HB_416_END                |      1029     |
+|   032D845   |   09A8D85  | Save+1D15 |     8 | HB_418_END                |      102B     |
+|   032D845   |   09A8D85  | Save+1D15 |    10 | HB_START2                 |      102C     |
+|   032D845   |   09A8D85  | Save+1D15 |    20 | HB_START_wi_dc            |      102D     |
+|   032D845   |   09A8D85  | Save+1D15 |    40 | HB_801_END                |      102E     |
+|   032D845   |   09A8D85  | Save+1D15 |    80 | HB_dc_108_END             |      102F     |
+|   032D846   |   09A8D86  | Save+1D16 |     1 | HB_802_END                |      1030     |
+|   032D846   |   09A8D86  | Save+1D16 |     2 | HB_START_pooh             |      1031     |
+|   032D846   |   09A8D86  | Save+1D16 |     4 | HB_901_END                |      1032     |
+|   032D846   |   09A8D86  | Save+1D16 |     8 | HB_902_END                |      1033     |
+|   032D846   |   09A8D86  | Save+1D16 |    10 | HB_po_004_END             |      1034     |
+|   032D846   |   09A8D86  | Save+1D16 |    20 | HB_903_END                |      1035     |
+|   032D846   |   09A8D86  | Save+1D16 |    40 | HB_904_END                |      1036     |
+|   032D847   |   09A8D87  | Save+1D17 |     1 | HB_905_END                |      1038     |
+|   032D847   |   09A8D87  | Save+1D17 |     2 | HB_po_008_END             |      1039     |
+|   032D847   |   09A8D87  | Save+1D17 |     8 | HB_907_END                |      103B     |
+|   032D847   |   09A8D87  | Save+1D17 |    10 | HB_hb09_ms101             |      103C     |
+|   032D847   |   09A8D87  | Save+1D17 |    20 | HB_hb08_ms102             |      103D     |
+|   032D848   |   09A8D88  | Save+1D18 |     1 | HB_hb04_ms403             |      1040     |
+|   032D848   |   09A8D88  | Save+1D18 |     8 | HB_hb09_ms901             |      1043     |
+|   032D848   |   09A8D88  | Save+1D18 |    20 | HB_210_END                |      1045     |
+|   032D848   |   09A8D88  | Save+1D18 |    40 | HB_HB_EVENT_403           |      1046     |
+|   032D848   |   09A8D88  | Save+1D18 |    80 | HB_hb16_ms404a            |      1047     |
+|   032D849   |   09A8D89  | Save+1D19 |     1 | HB_hb16_ms404b            |      1048     |
+|   032D849   |   09A8D89  | Save+1D19 |     2 | HB_hb16_ms404c            |      1049     |
+|   032D849   |   09A8D89  | Save+1D19 |     4 | HB_hb16_ms404d            |      104A     |
+|   032D849   |   09A8D89  | Save+1D19 |     8 | HB_417_END                |      104B     |
+|   032D849   |   09A8D89  | Save+1D19 |    10 | HB_508_END                |      104C     |
+|   032D849   |   09A8D89  | Save+1D19 |    20 | HB_TR_202_END             |      104D     |
+|   032D849   |   09A8D89  | Save+1D19 |    40 | HB_501_END                |      104E     |
+|   032D84A   |   09A8D8A  | Save+1D1A |     2 | HB_TR_tr04_ms202          |      1051     |
+|   032D84A   |   09A8D8A  | Save+1D1A |     4 | HB_503_END                |      1052     |
+|   032D84A   |   09A8D8A  | Save+1D1A |     8 | HB_TR_tr09_ms205          |      1053     |
+|   032D84A   |   09A8D8A  | Save+1D1A |    10 | HB_504_END                |      1054     |
+|   032D84A   |   09A8D8A  | Save+1D1A |    20 | HB_505_END                |      1055     |
+|   032D84A   |   09A8D8A  | Save+1D1A |    40 | HB_506_END                |      1056     |
+|   032D84B   |   09A8D8B  | Save+1D1B |     4 | HB_hb17_ms405             |      105A     |
+|   032D84B   |   09A8D8B  | Save+1D1B |     8 | HB_INIT                   |      105B     |
+|   032D84B   |   09A8D8B  | Save+1D1B |    10 | HB_SCENARIO_1_OPEN        |      105C     |
+|   032D84B   |   09A8D8B  | Save+1D1B |    20 | HB_SCENARIO_1_START       |      105D     |
+|   032D84B   |   09A8D8B  | Save+1D1B |    40 | HB_SCENARIO_1_END         |      105E     |
+|   032D84B   |   09A8D8B  | Save+1D1B |    80 | HB_SCENARIO_2_OPEN        |      105F     |
+|   032D84C   |   09A8D8C  | Save+1D1C |     1 | HB_SCENARIO_2_START       |      1060     |
+|   032D84C   |   09A8D8C  | Save+1D1C |     2 | HB_SCENARIO_2_END         |      1061     |
+|   032D84C   |   09A8D8C  | Save+1D1C |     4 | HB_SCENARIO_5_OPEN        |      1062     |
+|   032D84C   |   09A8D8C  | Save+1D1C |     8 | HB_SCENARIO_5_START       |      1063     |
+|   032D84C   |   09A8D8C  | Save+1D1C |    10 | HB_509_END                |      1064     |
+|   032D84C   |   09A8D8C  | Save+1D1C |    20 | HB_hb09_ms501             |      1065     |
+|   032D84C   |   09A8D8C  | Save+1D1C |    40 | HB_511_END                |      1066     |
+|   032D84D   |   09A8D8D  | Save+1D1D |     1 | HB_513_END                |      1068     |
+|   032D84D   |   09A8D8D  | Save+1D1D |     2 | HB_514_END                |      1069     |
+|   032D84D   |   09A8D8D  | Save+1D1D |     8 | HB_516_END                |      106B     |
+|   032D84D   |   09A8D8D  | Save+1D1D |    10 | HB_517_END                |      106C     |
+|   032D84D   |   09A8D8D  | Save+1D1D |    20 | HB_518_END                |      106D     |
+|   032D84D   |   09A8D8D  | Save+1D1D |    40 | HB_519_END                |      106E     |
+|   032D84D   |   09A8D8D  | Save+1D1D |    80 | HB_520_END                |      106F     |
+|   032D84E   |   09A8D8E  | Save+1D1E |     1 | HB_dc_END                 |      1070     |
+|   032D84E   |   09A8D8E  | Save+1D1E |     2 | HB_SCENARIO_3_OPEN        |      1071     |
+|   032D84E   |   09A8D8E  | Save+1D1E |     4 | HB_SCENARIO_3_START       |      1072     |
+|   032D84E   |   09A8D8E  | Save+1D1E |     8 | HB_SCENARIO_3_END         |      1073     |
+|   032D84E   |   09A8D8E  | Save+1D1E |    10 | HB_SCENARIO_4_OPEN        |      1074     |
+|   032D84E   |   09A8D8E  | Save+1D1E |    20 | HB_SCENARIO_4_START       |      1075     |
+|   032D84E   |   09A8D8E  | Save+1D1E |    40 | HB_SCENARIO_4_END         |      1076     |
+|   032D84E   |   09A8D8E  | Save+1D1E |    80 | HB_SCENARIO_5_END         |      1077     |
+|   032D84F   |   09A8D8F  | Save+1D1F |     1 | HB_109_END                |      1078     |
+|   032D84F   |   09A8D8F  | Save+1D1F |     2 | HB_110_END                |      1079     |
+|   032D84F   |   09A8D8F  | Save+1D1F |     4 | HB_hb18_ms402             |      107A     |
+|   032D84F   |   09A8D8F  | Save+1D1F |     8 | HB_419_END                |      107B     |
+|   032D84F   |   09A8D8F  | Save+1D1F |    10 | HB_601_END                |      107C     |
+|   032D84F   |   09A8D8F  | Save+1D1F |    20 | HB_hb01_ms601             |      107D     |
+|   032D84F   |   09A8D8F  | Save+1D1F |    40 | HB_604_ON                 |      107E     |
+|   032D84F   |   09A8D8F  | Save+1D1F |    80 | HB_607_END                |      107F     |
+|   032D850   |   09A8D90  | Save+1D20 |     1 | HB_605_END                |      1080     |
+|   032D850   |   09A8D90  | Save+1D20 |     2 | HB_421_END                |      1081     |
+|   032D850   |   09A8D90  | Save+1D20 |     4 | HB_422_END                |      1082     |
+|   032D850   |   09A8D90  | Save+1D20 |     8 | HB_NEW_MICKEY_START       |      1083     |
+|   032D850   |   09A8D90  | Save+1D20 |    10 | HB_POOH_CLEAR             |      1084     |
+|   032D850   |   09A8D90  | Save+1D20 |    40 | HB_hb20_ms401             |      1086     |
+|   032D850   |   09A8D90  | Save+1D20 |    80 | HB_202_ON                 |      1087     |
+|   032D851   |   09A8D91  | Save+1D21 |     1 | HB_203_ON                 |      1088     |
+|   032D851   |   09A8D91  | Save+1D21 |     4 | HB_hb_event_502           |      108A     |
+|   032D851   |   09A8D91  | Save+1D21 |     8 | HB_hb_event_507           |      108B     |
+|   032D851   |   09A8D91  | Save+1D21 |    10 | HB_RTN_ON                 |      108C     |
+|   032D851   |   09A8D91  | Save+1D21 |    20 | HB_TRON_OUT               |      108D     |
+|   032D851   |   09A8D91  | Save+1D21 |    40 | HB_TRON_IN                |      108E     |
+|   032D851   |   09A8D91  | Save+1D21 |    80 | HB_TR05_HIDDEN_ON         |      108F     |
+|   032D852   |   09A8D92  | Save+1D22 |     1 | HB_TR05_HIDDEN_OFF        |      1090     |
+|   032D852   |   09A8D92  | Save+1D22 |     2 | HB_TR08_HIDDEN_ON         |      1091     |
+|   032D852   |   09A8D92  | Save+1D22 |     4 | HB_TR08_HIDDEN_OFF        |      1092     |
+|   032D852   |   09A8D92  | Save+1D22 |    20 | HB_hb_event_512           |      1095     |
+|   032D852   |   09A8D92  | Save+1D22 |    40 | HB_hb_event_515           |      1096     |
+|   032D852   |   09A8D92  | Save+1D22 |    80 | HB_RTN_ON_OFF             |      1097     |
+|   032D853   |   09A8D93  | Save+1D23 |     1 | HB_420_END                |      1098     |
+|   032D853   |   09A8D93  | Save+1D23 |     2 | HB_607_OUT                |      1099     |
+|   032D853   |   09A8D93  | Save+1D23 |     4 | HB_CLOUD_ON               |      109A     |
+|   032D853   |   09A8D93  | Save+1D23 |     8 | HB_FM_COM_VEX_END         |      109B     |
+|   032D853   |   09A8D93  | Save+1D23 |    10 | HB_FM_COM_LEX_END         |      109C     |
+|   032D853   |   09A8D93  | Save+1D23 |    20 | HB_FM_COM_LAR_END         |      109D     |
+|   032D853   |   09A8D93  | Save+1D23 |    40 | HB_FM_COM_ZEX_END         |      109E     |
+|   032D853   |   09A8D93  | Save+1D23 |    80 | HB_FM_COM_MAR_END         |      109F     |
+|   032D854   |   09A8D94  | Save+1D24 |     2 | HB_ROXAS_KINOKO_ON        |      10A1     |
+|   032D854   |   09A8D94  | Save+1D24 |     8 | HB_FM_711_END             |      10A3     |
+|   032D854   |   09A8D94  | Save+1D24 |    10 | HB_FM_MAP1_ROCK_OFF       |      10A4     |
+|   032D854   |   09A8D94  | Save+1D24 |    20 | HB_FM_TSUURO1_CLEAR       |      10A5     |
+|   032D854   |   09A8D94  | Save+1D24 |    80 | HB_FM_TSUURO2_CLEAR       |      10A7     |
+|   032D855   |   09A8D95  | Save+1D25 |     1 | HB_FM_13TSUURO_READY      |      10A8     |
+|   032D855   |   09A8D95  | Save+1D25 |     2 | HB_FM_712_END             |      10A9     |
+|   032D855   |   09A8D95  | Save+1D25 |     4 | HB_FM_13TSUURO1_CLEAR     |      10AA     |
+|   032D855   |   09A8D95  | Save+1D25 |     8 | HB_FM_13TSUURO2_CLEAR     |      10AB     |
+|   032D855   |   09A8D95  | Save+1D25 |    10 | HB_FM_13TSUURO3_CLEAR     |      10AC     |
+|   032D856   |   09A8D96  | Save+1D26 |     1 | HB_FM_VEX_RE_CLEAR        |      10B0     |
+|   032D856   |   09A8D96  | Save+1D26 |     2 | HB_FM_LEX_RE_CLEAR        |      10B1     |
+|   032D856   |   09A8D96  | Save+1D26 |     4 | HB_FM_ZEX_RE_CLEAR        |      10B2     |
+|   032D856   |   09A8D96  | Save+1D26 |    20 | HB_FM_DEM_RE_CLEAR        |      10B5     |
+|   032D856   |   09A8D96  | Save+1D26 |    80 | HB_FM_MAR_RE_CLEAR        |      10B7     |
+|   032D857   |   09A8D97  | Save+1D27 |     1 | HB_FM_LAR_RE_CLEAR        |      10B8     |
+|   032D857   |   09A8D97  | Save+1D27 |     4 | HB_FM_13TSUURO_OUT        |      10BA     |
+|   032D857   |   09A8D97  | Save+1D27 |     8 | HB_FM_713_END             |      10BB     |
+|   032D857   |   09A8D97  | Save+1D27 |    10 | HB_FM_714_END             |      10BC     |
+|   032D857   |   09A8D97  | Save+1D27 |    20 | HB_ROXAS_KINOKO_CLEAR     |      10BD     |
+|   032D857   |   09A8D97  | Save+1D27 |    40 | HB_FM_13TSUURO1_CLEAR_OUT |      10BE     |
+|   032D857   |   09A8D97  | Save+1D27 |    80 | HB_FM_13TSUURO2_CLEAR_OUT |      10BF     |
+|   032D858   |   09A8D98  | Save+1D28 |     1 | HB_FM_TSUURO1_CLEAR_EXIT  |      10C0     |
+|   032D858   |   09A8D98  | Save+1D28 |     2 | HB_FM_TSUURO2_CLEAR_EXIT  |      10C1     |
+|   032D858   |   09A8D98  | Save+1D28 |     4 | HB_FM_13RE_COMPLETE       |      10C2     |
+|   032D858   |   09A8D98  | Save+1D28 |     8 | HB_FM_KINOKO_DEM_PLAYED   |      10C3     |
+|   032D858   |   09A8D98  | Save+1D28 |    10 | HB_FM_KINOKO_ROX_PLAYED   |      10C4     |
 
 # Beast's Castle (Beauty and the Beast)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name               |
-|:-----------:|:----------:|:---------:|------:|-------------------------|
-|   032D860   |   09A8DA0  | Save+1D30 |     1 | BB_START                |
-|   032D860   |   09A8DA0  | Save+1D30 |     2 | BB_101_END              |
-|   032D860   |   09A8DA0  | Save+1D30 |     4 | BB_102_END              |
-|   032D860   |   09A8DA0  | Save+1D30 |    20 | BB_bb05_ms104a          |
-|   032D860   |   09A8DA0  | Save+1D30 |    40 | BB_bb05_ms104b          |
-|   032D860   |   09A8DA0  | Save+1D30 |    80 | BB_124_END              |
-|   032D861   |   09A8DA1  | Save+1D31 |     1 | BB_108_END              |
-|   032D861   |   09A8DA1  | Save+1D31 |     2 | BB_104_END              |
-|   032D861   |   09A8DA1  | Save+1D31 |     4 | BB_bb15_ms203           |
-|   032D861   |   09A8DA1  | Save+1D31 |     8 | BB_INIT                 |
-|   032D861   |   09A8DA1  | Save+1D31 |    10 | BB_SCENARIO_1_OPEN      |
-|   032D861   |   09A8DA1  | Save+1D31 |    20 | BB_SCENARIO_1_START     |
-|   032D861   |   09A8DA1  | Save+1D31 |    40 | BB_114_END              |
-|   032D861   |   09A8DA1  | Save+1D31 |    80 | BB_SCENARIO_1_END       |
-|   032D862   |   09A8DA2  | Save+1D32 |     1 | BB_SCENARIO_2_OPEN      |
-|   032D862   |   09A8DA2  | Save+1D32 |     2 | BB_SCENARIO_2_START     |
-|   032D862   |   09A8DA2  | Save+1D32 |     4 | BB_SCENARIO_2_END       |
-|   032D862   |   09A8DA2  | Save+1D32 |    20 | BB_119_END              |
-|   032D863   |   09A8DA3  | Save+1D33 |     1 | BB_START2               |
-|   032D863   |   09A8DA3  | Save+1D33 |     2 | BB_201_END              |
-|   032D863   |   09A8DA3  | Save+1D33 |    10 | BB_204_END              |
-|   032D863   |   09A8DA3  | Save+1D33 |    20 | BB_205_END              |
-|   032D863   |   09A8DA3  | Save+1D33 |    80 | BB_207_END              |
-|   032D864   |   09A8DA4  | Save+1D34 |     2 | BB_208_OUT              |
-|   032D864   |   09A8DA4  | Save+1D34 |     4 | BB_210_END              |
-|   032D864   |   09A8DA4  | Save+1D34 |    10 | BB_FM_COM_OBJ_OFF       |
-|   032D864   |   09A8DA4  | Save+1D34 |    20 | BB_213_END              |
-|   032D864   |   09A8DA4  | Save+1D34 |    40 | BB_214_END              |
-|   032D864   |   09A8DA4  | Save+1D34 |    80 | BB_FM_XAL_RE_CLEAR      |
-|   032D865   |   09A8DA5  | Save+1D35 |     1 | BB_216_END              |
-|   032D865   |   09A8DA5  | Save+1D35 |     2 | BB_bb01_ms101           |
-|   032D865   |   09A8DA5  | Save+1D35 |     4 | BB_bb11_ms102           |
-|   032D865   |   09A8DA5  | Save+1D35 |     8 | BB_bb03_ms103           |
-|   032D865   |   09A8DA5  | Save+1D35 |    20 | BB_FM_KINOKO_XAL_PLAYED |
-|   032D866   |   09A8DA6  | Save+1D36 |     4 | BB_105_END              |
-|   032D866   |   09A8DA6  | Save+1D36 |     8 | BB_106_END              |
-|   032D866   |   09A8DA6  | Save+1D36 |    10 | BB_107_END              |
-|   032D866   |   09A8DA6  | Save+1D36 |    40 | BB_110_END              |
-|   032D866   |   09A8DA6  | Save+1D36 |    80 | BB_111_END              |
-|   032D867   |   09A8DA7  | Save+1D37 |     1 | BB_112_END              |
-|   032D867   |   09A8DA7  | Save+1D37 |     2 | BB_113_END              |
-|   032D867   |   09A8DA7  | Save+1D37 |     8 | BB_116_END              |
-|   032D867   |   09A8DA7  | Save+1D37 |    10 | BB_117_END              |
-|   032D867   |   09A8DA7  | Save+1D37 |    20 | BB_118_END              |
-|   032D868   |   09A8DA8  | Save+1D38 |     8 | BB_202_END              |
-|   032D868   |   09A8DA8  | Save+1D38 |    80 | BB_208_END              |
-|   032D869   |   09A8DA9  | Save+1D39 |     1 | BB_209_END              |
-|   032D869   |   09A8DA9  | Save+1D39 |     4 | BB_212_END              |
-|   032D869   |   09A8DA9  | Save+1D39 |    40 | BB_111_OUT              |
-|   032D869   |   09A8DA9  | Save+1D39 |    80 | BB_bb04_ms201           |
-|   032D86A   |   09A8DAA  | Save+1D3A |     1 | BB_bb00_ms202           |
-|   032D86A   |   09A8DAA  | Save+1D3A |     4 | BB_107_OUT              |
-|   032D86A   |   09A8DAA  | Save+1D3A |     8 | BB_113_OUT              |
-|   032D86A   |   09A8DAA  | Save+1D3A |    10 | BB_117_OUT              |
-|   032D86A   |   09A8DAA  | Save+1D3A |    20 | BB_bb00_ms202_OUT       |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name               | Internal Code |
+|:-----------:|:----------:|:---------:|------:|-------------------------|:-------------:|
+|   032D860   |   09A8DA0  | Save+1D30 |     1 | BB_START                |      1400     |
+|   032D860   |   09A8DA0  | Save+1D30 |     2 | BB_101_END              |      1401     |
+|   032D860   |   09A8DA0  | Save+1D30 |     4 | BB_102_END              |      1402     |
+|   032D860   |   09A8DA0  | Save+1D30 |    20 | BB_bb05_ms104a          |      1405     |
+|   032D860   |   09A8DA0  | Save+1D30 |    40 | BB_bb05_ms104b          |      1406     |
+|   032D860   |   09A8DA0  | Save+1D30 |    80 | BB_124_END              |      1407     |
+|   032D861   |   09A8DA1  | Save+1D31 |     1 | BB_108_END              |      1408     |
+|   032D861   |   09A8DA1  | Save+1D31 |     2 | BB_104_END              |      1409     |
+|   032D861   |   09A8DA1  | Save+1D31 |     4 | BB_bb15_ms203           |      140A     |
+|   032D861   |   09A8DA1  | Save+1D31 |     8 | BB_INIT                 |      140B     |
+|   032D861   |   09A8DA1  | Save+1D31 |    10 | BB_SCENARIO_1_OPEN      |      140C     |
+|   032D861   |   09A8DA1  | Save+1D31 |    20 | BB_SCENARIO_1_START     |      140D     |
+|   032D861   |   09A8DA1  | Save+1D31 |    40 | BB_114_END              |      140E     |
+|   032D861   |   09A8DA1  | Save+1D31 |    80 | BB_SCENARIO_1_END       |      140F     |
+|   032D862   |   09A8DA2  | Save+1D32 |     1 | BB_SCENARIO_2_OPEN      |      1410     |
+|   032D862   |   09A8DA2  | Save+1D32 |     2 | BB_SCENARIO_2_START     |      1411     |
+|   032D862   |   09A8DA2  | Save+1D32 |     4 | BB_SCENARIO_2_END       |      1412     |
+|   032D862   |   09A8DA2  | Save+1D32 |    20 | BB_119_END              |      1415     |
+|   032D863   |   09A8DA3  | Save+1D33 |     1 | BB_START2               |      1418     |
+|   032D863   |   09A8DA3  | Save+1D33 |     2 | BB_201_END              |      1419     |
+|   032D863   |   09A8DA3  | Save+1D33 |    10 | BB_204_END              |      141C     |
+|   032D863   |   09A8DA3  | Save+1D33 |    20 | BB_205_END              |      141D     |
+|   032D863   |   09A8DA3  | Save+1D33 |    80 | BB_207_END              |      141F     |
+|   032D864   |   09A8DA4  | Save+1D34 |     2 | BB_208_OUT              |      1421     |
+|   032D864   |   09A8DA4  | Save+1D34 |     4 | BB_210_END              |      1422     |
+|   032D864   |   09A8DA4  | Save+1D34 |    10 | BB_FM_COM_OBJ_OFF       |      1424     |
+|   032D864   |   09A8DA4  | Save+1D34 |    20 | BB_213_END              |      1425     |
+|   032D864   |   09A8DA4  | Save+1D34 |    40 | BB_214_END              |      1426     |
+|   032D864   |   09A8DA4  | Save+1D34 |    80 | BB_FM_XAL_RE_CLEAR      |      1427     |
+|   032D865   |   09A8DA5  | Save+1D35 |     1 | BB_216_END              |      1428     |
+|   032D865   |   09A8DA5  | Save+1D35 |     2 | BB_bb01_ms101           |      1429     |
+|   032D865   |   09A8DA5  | Save+1D35 |     4 | BB_bb11_ms102           |      142A     |
+|   032D865   |   09A8DA5  | Save+1D35 |     8 | BB_bb03_ms103           |      142B     |
+|   032D865   |   09A8DA5  | Save+1D35 |    20 | BB_FM_KINOKO_XAL_PLAYED |      142D     |
+|   032D866   |   09A8DA6  | Save+1D36 |     4 | BB_105_END              |      1432     |
+|   032D866   |   09A8DA6  | Save+1D36 |     8 | BB_106_END              |      1433     |
+|   032D866   |   09A8DA6  | Save+1D36 |    10 | BB_107_END              |      1434     |
+|   032D866   |   09A8DA6  | Save+1D36 |    40 | BB_110_END              |      1436     |
+|   032D866   |   09A8DA6  | Save+1D36 |    80 | BB_111_END              |      1437     |
+|   032D867   |   09A8DA7  | Save+1D37 |     1 | BB_112_END              |      1438     |
+|   032D867   |   09A8DA7  | Save+1D37 |     2 | BB_113_END              |      1439     |
+|   032D867   |   09A8DA7  | Save+1D37 |     8 | BB_116_END              |      143B     |
+|   032D867   |   09A8DA7  | Save+1D37 |    10 | BB_117_END              |      143C     |
+|   032D867   |   09A8DA7  | Save+1D37 |    20 | BB_118_END              |      143D     |
+|   032D868   |   09A8DA8  | Save+1D38 |     8 | BB_202_END              |      1443     |
+|   032D868   |   09A8DA8  | Save+1D38 |    80 | BB_208_END              |      1447     |
+|   032D869   |   09A8DA9  | Save+1D39 |     1 | BB_209_END              |      1448     |
+|   032D869   |   09A8DA9  | Save+1D39 |     4 | BB_212_END              |      144A     |
+|   032D869   |   09A8DA9  | Save+1D39 |    40 | BB_111_OUT              |      144E     |
+|   032D869   |   09A8DA9  | Save+1D39 |    80 | BB_bb04_ms201           |      144F     |
+|   032D86A   |   09A8DAA  | Save+1D3A |     1 | BB_bb00_ms202           |      1450     |
+|   032D86A   |   09A8DAA  | Save+1D3A |     4 | BB_107_OUT              |      1452     |
+|   032D86A   |   09A8DAA  | Save+1D3A |     8 | BB_113_OUT              |      1453     |
+|   032D86A   |   09A8DAA  | Save+1D3A |    10 | BB_117_OUT              |      1454     |
+|   032D86A   |   09A8DAA  | Save+1D3A |    20 | BB_bb00_ms202_OUT       |      1455     |
 
 # Olympus Coliseum (Hercules)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name               |
-|:-----------:|:----------:|:---------:|------:|-------------------------|
-|   032D880   |   09A8DC0  | Save+1D50 |     1 | HE_START                |
-|   032D880   |   09A8DC0  | Save+1D50 |     2 | HE_101_END              |
-|   032D880   |   09A8DC0  | Save+1D50 |    10 | HE_104_END              |
-|   032D880   |   09A8DC0  | Save+1D50 |    40 | HE_HE_EvEMT_106         |
-|   032D880   |   09A8DC0  | Save+1D50 |    80 | HE_START2A              |
-|   032D881   |   09A8DC1  | Save+1D51 |     1 | HE_108_END              |
-|   032D881   |   09A8DC1  | Save+1D51 |     2 | HE_START2B              |
-|   032D881   |   09A8DC1  | Save+1D51 |    40 | HE_HE_EvENT_114         |
-|   032D881   |   09A8DC1  | Save+1D51 |    80 | HE_115_END              |
-|   032D882   |   09A8DC2  | Save+1D52 |     2 | HE_117_END              |
-|   032D882   |   09A8DC2  | Save+1D52 |     8 | HE_HE_EvENT_119         |
-|   032D882   |   09A8DC2  | Save+1D52 |    10 | HE_120_END              |
-|   032D882   |   09A8DC2  | Save+1D52 |    40 | HE_122_END              |
-|   032D882   |   09A8DC2  | Save+1D52 |    80 | HE_he00_ms104a          |
-|   032D883   |   09A8DC3  | Save+1D53 |     1 | HE_123_END              |
-|   032D883   |   09A8DC3  | Save+1D53 |     2 | HE_ms104a_FAILED        |
-|   032D883   |   09A8DC3  | Save+1D53 |     4 | HE_he00_ms104b          |
-|   032D883   |   09A8DC3  | Save+1D53 |     8 | HE_ms104b_FAILED        |
-|   032D883   |   09A8DC3  | Save+1D53 |    10 | HE_HE_EvENT_127         |
-|   032D883   |   09A8DC3  | Save+1D53 |    20 | HE_INIT                 |
-|   032D883   |   09A8DC3  | Save+1D53 |    40 | HE_129_END              |
-|   032D883   |   09A8DC3  | Save+1D53 |    80 | HE_SCENARIO_1_OPEN      |
-|   032D884   |   09A8DC4  | Save+1D54 |     1 | HE_SCENARIO_1_START     |
-|   032D884   |   09A8DC4  | Save+1D54 |     2 | HE_132_END              |
-|   032D884   |   09A8DC4  | Save+1D54 |     4 | HE_SCENARIO_1_END       |
-|   032D884   |   09A8DC4  | Save+1D54 |     8 | HE_SCENARIO_2_OPEN      |
-|   032D884   |   09A8DC4  | Save+1D54 |    10 | HE_135_END              |
-|   032D884   |   09A8DC4  | Save+1D54 |    20 | HE_SCENARIO_2_START     |
-|   032D884   |   09A8DC4  | Save+1D54 |    40 | HE_SCENARIO_2_END       |
-|   032D884   |   09A8DC4  | Save+1D54 |    80 | HE_138_END              |
-|   032D885   |   09A8DC5  | Save+1D55 |     2 | HE_W_COL_ON             |
-|   032D885   |   09A8DC5  | Save+1D55 |    80 | HE_he18_ms108           |
-|   032D886   |   09A8DC6  | Save+1D56 |     2 | HE_205_END              |
-|   032D886   |   09A8DC6  | Save+1D56 |     8 | HE_HE_EVENT_102         |
-|   032D886   |   09A8DC6  | Save+1D56 |    10 | HE_HE_EVENT_118         |
-|   032D886   |   09A8DC6  | Save+1D56 |    20 | HE_HE_EVENT_216         |
-|   032D886   |   09A8DC6  | Save+1D56 |    40 | HE_NO_AURON01_START     |
-|   032D886   |   09A8DC6  | Save+1D56 |    80 | HE_NO_AURON01_END       |
-|   032D887   |   09A8DC7  | Save+1D57 |     1 | HE_HE_EvENT_210         |
-|   032D887   |   09A8DC7  | Save+1D57 |     2 | HE_211_END              |
-|   032D887   |   09A8DC7  | Save+1D57 |     4 | HE_NO_AURON02_START     |
-|   032D887   |   09A8DC7  | Save+1D57 |     8 | HE_213_END              |
-|   032D887   |   09A8DC7  | Save+1D57 |    10 | HE_NO_AURON02_END       |
-|   032D887   |   09A8DC7  | Save+1D57 |    20 | HE_214_END              |
-|   032D887   |   09A8DC7  | Save+1D57 |    40 | HE_he_colosseum_1_CLEAR |
-|   032D888   |   09A8DC8  | Save+1D58 |     1 | HE_he_colosseum_2_CLEAR |
-|   032D888   |   09A8DC8  | Save+1D58 |     2 | HE_he_colosseum_3_CLEAR |
-|   032D888   |   09A8DC8  | Save+1D58 |     8 | HE_103_END              |
-|   032D888   |   09A8DC8  | Save+1D58 |    10 | HE_he_colosseum_4_CLEAR |
-|   032D888   |   09A8DC8  | Save+1D58 |    20 | HE_105_END              |
-|   032D888   |   09A8DC8  | Save+1D58 |    40 | HE_107_END              |
-|   032D888   |   09A8DC8  | Save+1D58 |    80 | HE_he_colosseum_5_CLEAR |
-|   032D889   |   09A8DC9  | Save+1D59 |     1 | HE_109_END              |
-|   032D889   |   09A8DC9  | Save+1D59 |     2 | HE_he06_ms101           |
-|   032D889   |   09A8DC9  | Save+1D59 |     4 | HE_112_END              |
-|   032D889   |   09A8DC9  | Save+1D59 |     8 | HE_he05_ms102           |
-|   032D889   |   09A8DC9  | Save+1D59 |    10 | HE_113_END              |
-|   032D889   |   09A8DC9  | Save+1D59 |    20 | HE_he_colosseum_6_CLEAR |
-|   032D889   |   09A8DC9  | Save+1D59 |    40 | HE_he07_ms103           |
-|   032D889   |   09A8DC9  | Save+1D59 |    80 | HE_he_colosseum_7_CLEAR |
-|   032D88A   |   09A8DCA  | Save+1D5A |     2 | HE_he_colosseum_8_CLEAR |
-|   032D88A   |   09A8DCA  | Save+1D5A |     4 | HE_121_END              |
-|   032D88A   |   09A8DCA  | Save+1D5A |     8 | HE_he19_ms204           |
-|   032D88A   |   09A8DCA  | Save+1D5A |    10 | HE_140_END              |
-|   032D88A   |   09A8DCA  | Save+1D5A |    20 | HE_he19_ms205           |
-|   032D88A   |   09A8DCA  | Save+1D5A |    80 | HE_125_END              |
-|   032D88B   |   09A8DCB  | Save+1D5B |     1 | HE_126_END              |
-|   032D88B   |   09A8DCB  | Save+1D5B |     2 | HE_128_END              |
-|   032D88B   |   09A8DCB  | Save+1D5B |     8 | HE_he17_ms105           |
-|   032D88B   |   09A8DCB  | Save+1D5B |    10 | HE_131_END              |
-|   032D88B   |   09A8DCB  | Save+1D5B |    40 | HE_he08_ms106           |
-|   032D88B   |   09A8DCB  | Save+1D5B |    80 | HE_134_END              |
-|   032D88C   |   09A8DCC  | Save+1D5C |     2 | HE_he08_ms107           |
-|   032D88C   |   09A8DCC  | Save+1D5C |     4 | HE_137_END              |
-|   032D88C   |   09A8DCC  | Save+1D5C |    20 | HE_201_END              |
-|   032D88C   |   09A8DCC  | Save+1D5C |    40 | HE_201202_END           |
-|   032D88C   |   09A8DCC  | Save+1D5C |    80 | HE_202_END              |
-|   032D88D   |   09A8DCD  | Save+1D5D |    20 | HE_207_END              |
-|   032D88D   |   09A8DCD  | Save+1D5D |    40 | HE_208_END              |
-|   032D88D   |   09A8DCD  | Save+1D5D |    80 | HE_209_END              |
-|   032D88E   |   09A8DCE  | Save+1D5E |     4 | HE_HADES_ON             |
-|   032D88E   |   09A8DCE  | Save+1D5E |     8 | HE_125_OUT              |
-|   032D88E   |   09A8DCE  | Save+1D5E |    10 | HE_125_In               |
-|   032D88E   |   09A8DCE  | Save+1D5E |    20 | HE_FM_COM_OBJ_OFF       |
-|   032D88E   |   09A8DCE  | Save+1D5E |    40 | HE_FM_KINOKO_ZEX_PLAYED |
-|   032D88E   |   09A8DCE  | Save+1D5E |    80 | HE_217_END              |
-|   032D88F   |   09A8DCF  | Save+1D5F |     1 | HE_he09_ms201           |
-|   032D88F   |   09A8DCF  | Save+1D5F |     2 | HE_he09_ms202           |
-|   032D88F   |   09A8DCF  | Save+1D5F |     4 | HE_he06_ms203           |
-|   032D88F   |   09A8DCF  | Save+1D5F |    20 | HE_203_END              |
-|   032D88F   |   09A8DCF  | Save+1D5F |    40 | HE_204_LOSE             |
-|   032D88F   |   09A8DCF  | Save+1D5F |    80 | HE_206_LOSE             |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name               | Internal Code |
+|:-----------:|:----------:|:---------:|------:|-------------------------|:-------------:|
+|   032D880   |   09A8DC0  | Save+1D50 |     1 | HE_START                |      1800     |
+|   032D880   |   09A8DC0  | Save+1D50 |     2 | HE_101_END              |      1801     |
+|   032D880   |   09A8DC0  | Save+1D50 |    10 | HE_104_END              |      1804     |
+|   032D880   |   09A8DC0  | Save+1D50 |    40 | HE_HE_EvEMT_106         |      1806     |
+|   032D880   |   09A8DC0  | Save+1D50 |    80 | HE_START2A              |      1807     |
+|   032D881   |   09A8DC1  | Save+1D51 |     1 | HE_108_END              |      1808     |
+|   032D881   |   09A8DC1  | Save+1D51 |     2 | HE_START2B              |      1809     |
+|   032D881   |   09A8DC1  | Save+1D51 |    40 | HE_HE_EvENT_114         |      180E     |
+|   032D881   |   09A8DC1  | Save+1D51 |    80 | HE_115_END              |      180F     |
+|   032D882   |   09A8DC2  | Save+1D52 |     2 | HE_117_END              |      1811     |
+|   032D882   |   09A8DC2  | Save+1D52 |     8 | HE_HE_EvENT_119         |      1813     |
+|   032D882   |   09A8DC2  | Save+1D52 |    10 | HE_120_END              |      1814     |
+|   032D882   |   09A8DC2  | Save+1D52 |    40 | HE_122_END              |      1816     |
+|   032D882   |   09A8DC2  | Save+1D52 |    80 | HE_he00_ms104a          |      1817     |
+|   032D883   |   09A8DC3  | Save+1D53 |     1 | HE_123_END              |      1818     |
+|   032D883   |   09A8DC3  | Save+1D53 |     2 | HE_ms104a_FAILED        |      1819     |
+|   032D883   |   09A8DC3  | Save+1D53 |     4 | HE_he00_ms104b          |      181A     |
+|   032D883   |   09A8DC3  | Save+1D53 |     8 | HE_ms104b_FAILED        |      181B     |
+|   032D883   |   09A8DC3  | Save+1D53 |    10 | HE_HE_EvENT_127         |      181C     |
+|   032D883   |   09A8DC3  | Save+1D53 |    20 | HE_INIT                 |      181D     |
+|   032D883   |   09A8DC3  | Save+1D53 |    40 | HE_129_END              |      181E     |
+|   032D883   |   09A8DC3  | Save+1D53 |    80 | HE_SCENARIO_1_OPEN      |      181F     |
+|   032D884   |   09A8DC4  | Save+1D54 |     1 | HE_SCENARIO_1_START     |      1820     |
+|   032D884   |   09A8DC4  | Save+1D54 |     2 | HE_132_END              |      1821     |
+|   032D884   |   09A8DC4  | Save+1D54 |     4 | HE_SCENARIO_1_END       |      1822     |
+|   032D884   |   09A8DC4  | Save+1D54 |     8 | HE_SCENARIO_2_OPEN      |      1823     |
+|   032D884   |   09A8DC4  | Save+1D54 |    10 | HE_135_END              |      1824     |
+|   032D884   |   09A8DC4  | Save+1D54 |    20 | HE_SCENARIO_2_START     |      1825     |
+|   032D884   |   09A8DC4  | Save+1D54 |    40 | HE_SCENARIO_2_END       |      1826     |
+|   032D884   |   09A8DC4  | Save+1D54 |    80 | HE_138_END              |      1827     |
+|   032D885   |   09A8DC5  | Save+1D55 |     2 | HE_W_COL_ON             |      1829     |
+|   032D885   |   09A8DC5  | Save+1D55 |    80 | HE_he18_ms108           |      182F     |
+|   032D886   |   09A8DC6  | Save+1D56 |     2 | HE_205_END              |      1831     |
+|   032D886   |   09A8DC6  | Save+1D56 |     8 | HE_HE_EVENT_102         |      1833     |
+|   032D886   |   09A8DC6  | Save+1D56 |    10 | HE_HE_EVENT_118         |      1834     |
+|   032D886   |   09A8DC6  | Save+1D56 |    20 | HE_HE_EVENT_216         |      1835     |
+|   032D886   |   09A8DC6  | Save+1D56 |    40 | HE_NO_AURON01_START     |      1836     |
+|   032D886   |   09A8DC6  | Save+1D56 |    80 | HE_NO_AURON01_END       |      1837     |
+|   032D887   |   09A8DC7  | Save+1D57 |     1 | HE_HE_EvENT_210         |      1838     |
+|   032D887   |   09A8DC7  | Save+1D57 |     2 | HE_211_END              |      1839     |
+|   032D887   |   09A8DC7  | Save+1D57 |     4 | HE_NO_AURON02_START     |      183A     |
+|   032D887   |   09A8DC7  | Save+1D57 |     8 | HE_213_END              |      183B     |
+|   032D887   |   09A8DC7  | Save+1D57 |    10 | HE_NO_AURON02_END       |      183C     |
+|   032D887   |   09A8DC7  | Save+1D57 |    20 | HE_214_END              |      183D     |
+|   032D887   |   09A8DC7  | Save+1D57 |    40 | HE_he_colosseum_1_CLEAR |      183E     |
+|   032D888   |   09A8DC8  | Save+1D58 |     1 | HE_he_colosseum_2_CLEAR |      1840     |
+|   032D888   |   09A8DC8  | Save+1D58 |     2 | HE_he_colosseum_3_CLEAR |      1841     |
+|   032D888   |   09A8DC8  | Save+1D58 |     8 | HE_103_END              |      1843     |
+|   032D888   |   09A8DC8  | Save+1D58 |    10 | HE_he_colosseum_4_CLEAR |      1844     |
+|   032D888   |   09A8DC8  | Save+1D58 |    20 | HE_105_END              |      1845     |
+|   032D888   |   09A8DC8  | Save+1D58 |    40 | HE_107_END              |      1846     |
+|   032D888   |   09A8DC8  | Save+1D58 |    80 | HE_he_colosseum_5_CLEAR |      1847     |
+|   032D889   |   09A8DC9  | Save+1D59 |     1 | HE_109_END              |      1848     |
+|   032D889   |   09A8DC9  | Save+1D59 |     2 | HE_he06_ms101           |      1849     |
+|   032D889   |   09A8DC9  | Save+1D59 |     4 | HE_112_END              |      184A     |
+|   032D889   |   09A8DC9  | Save+1D59 |     8 | HE_he05_ms102           |      184B     |
+|   032D889   |   09A8DC9  | Save+1D59 |    10 | HE_113_END              |      184C     |
+|   032D889   |   09A8DC9  | Save+1D59 |    20 | HE_he_colosseum_6_CLEAR |      184D     |
+|   032D889   |   09A8DC9  | Save+1D59 |    40 | HE_he07_ms103           |      184E     |
+|   032D889   |   09A8DC9  | Save+1D59 |    80 | HE_he_colosseum_7_CLEAR |      184F     |
+|   032D88A   |   09A8DCA  | Save+1D5A |     2 | HE_he_colosseum_8_CLEAR |      1851     |
+|   032D88A   |   09A8DCA  | Save+1D5A |     4 | HE_121_END              |      1852     |
+|   032D88A   |   09A8DCA  | Save+1D5A |     8 | HE_he19_ms204           |      1853     |
+|   032D88A   |   09A8DCA  | Save+1D5A |    10 | HE_140_END              |      1854     |
+|   032D88A   |   09A8DCA  | Save+1D5A |    20 | HE_he19_ms205           |      1855     |
+|   032D88A   |   09A8DCA  | Save+1D5A |    80 | HE_125_END              |      1857     |
+|   032D88B   |   09A8DCB  | Save+1D5B |     1 | HE_126_END              |      1858     |
+|   032D88B   |   09A8DCB  | Save+1D5B |     2 | HE_128_END              |      1859     |
+|   032D88B   |   09A8DCB  | Save+1D5B |     8 | HE_he17_ms105           |      185B     |
+|   032D88B   |   09A8DCB  | Save+1D5B |    10 | HE_131_END              |      185C     |
+|   032D88B   |   09A8DCB  | Save+1D5B |    40 | HE_he08_ms106           |      185E     |
+|   032D88B   |   09A8DCB  | Save+1D5B |    80 | HE_134_END              |      185F     |
+|   032D88C   |   09A8DCC  | Save+1D5C |     2 | HE_he08_ms107           |      1861     |
+|   032D88C   |   09A8DCC  | Save+1D5C |     4 | HE_137_END              |      1862     |
+|   032D88C   |   09A8DCC  | Save+1D5C |    20 | HE_201_END              |      1865     |
+|   032D88C   |   09A8DCC  | Save+1D5C |    40 | HE_201202_END           |      1866     |
+|   032D88C   |   09A8DCC  | Save+1D5C |    80 | HE_202_END              |      1867     |
+|   032D88D   |   09A8DCD  | Save+1D5D |    20 | HE_207_END              |      186D     |
+|   032D88D   |   09A8DCD  | Save+1D5D |    40 | HE_208_END              |      186E     |
+|   032D88D   |   09A8DCD  | Save+1D5D |    80 | HE_209_END              |      186F     |
+|   032D88E   |   09A8DCE  | Save+1D5E |     4 | HE_HADES_ON             |      1872     |
+|   032D88E   |   09A8DCE  | Save+1D5E |     8 | HE_125_OUT              |      1873     |
+|   032D88E   |   09A8DCE  | Save+1D5E |    10 | HE_125_In               |      1874     |
+|   032D88E   |   09A8DCE  | Save+1D5E |    20 | HE_FM_COM_OBJ_OFF       |      1875     |
+|   032D88E   |   09A8DCE  | Save+1D5E |    40 | HE_FM_KINOKO_ZEX_PLAYED |      1876     |
+|   032D88E   |   09A8DCE  | Save+1D5E |    80 | HE_217_END              |      1877     |
+|   032D88F   |   09A8DCF  | Save+1D5F |     1 | HE_he09_ms201           |      1878     |
+|   032D88F   |   09A8DCF  | Save+1D5F |     2 | HE_he09_ms202           |      1879     |
+|   032D88F   |   09A8DCF  | Save+1D5F |     4 | HE_he06_ms203           |      187A     |
+|   032D88F   |   09A8DCF  | Save+1D5F |    20 | HE_203_END              |      187D     |
+|   032D88F   |   09A8DCF  | Save+1D5F |    40 | HE_204_LOSE             |      187E     |
+|   032D88F   |   09A8DCF  | Save+1D5F |    80 | HE_206_LOSE             |      187F     |
 
 # Agrabah (Aladdin)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name               |
-|:-----------:|:----------:|:---------:|------:|-------------------------|
-|   032D8A0   |   09A8DE0  | Save+1D70 |     1 | AL_START                |
-|   032D8A0   |   09A8DE0  | Save+1D70 |     2 | AL_CARPET_01_JUMP       |
-|   032D8A0   |   09A8DE0  | Save+1D70 |     4 | AL_102_END_L            |
-|   032D8A0   |   09A8DE0  | Save+1D70 |     8 | AL_CARPET_01_END        |
-|   032D8A0   |   09A8DE0  | Save+1D70 |    10 | AL_CARPET_02_END_L      |
-|   032D8A0   |   09A8DE0  | Save+1D70 |    20 | AL_CARPET_03_JUMP       |
-|   032D8A0   |   09A8DE0  | Save+1D70 |    40 | AL_106_END              |
-|   032D8A0   |   09A8DE0  | Save+1D70 |    80 | AL_CARPET_03_END        |
-|   032D8A1   |   09A8DE1  | Save+1D71 |     2 | AL_109_END              |
-|   032D8A1   |   09A8DE1  | Save+1D71 |     4 | AL_CARPET_04_JUMP       |
-|   032D8A1   |   09A8DE1  | Save+1D71 |     8 | AL_CARPET_04_END        |
-|   032D8A1   |   09A8DE1  | Save+1D71 |    10 | AL_110_END              |
-|   032D8A1   |   09A8DE1  | Save+1D71 |    20 | AL_CARPET_05_END_L      |
-|   032D8A2   |   09A8DE2  | Save+1D72 |     4 | AL_115_END_L            |
-|   032D8A2   |   09A8DE2  | Save+1D72 |     8 | AL_116_END              |
-|   032D8A2   |   09A8DE2  | Save+1D72 |    10 | AL_117_END              |
-|   032D8A2   |   09A8DE2  | Save+1D72 |    20 | AL_START2               |
-|   032D8A2   |   09A8DE2  | Save+1D72 |    40 | AL_201_END              |
-|   032D8A3   |   09A8DE3  | Save+1D73 |     2 | AL_INIT                 |
-|   032D8A3   |   09A8DE3  | Save+1D73 |     4 | AL_SCENARIO_1_OPEN      |
-|   032D8A3   |   09A8DE3  | Save+1D73 |     8 | AL_SCENARIO_1_START     |
-|   032D8A3   |   09A8DE3  | Save+1D73 |    10 | AL_SCENARIO_1_END       |
-|   032D8A3   |   09A8DE3  | Save+1D73 |    20 | AL_SCENARIO_2_OPEN      |
-|   032D8A3   |   09A8DE3  | Save+1D73 |    40 | AL_SCENARIO_2_START     |
-|   032D8A3   |   09A8DE3  | Save+1D73 |    80 | AL_207_END              |
-|   032D8A4   |   09A8DE4  | Save+1D74 |     1 | AL_SCENARIO_2_END       |
-|   032D8A4   |   09A8DE4  | Save+1D74 |     2 | AL_ESCAPE_END_L         |
-|   032D8A4   |   09A8DE4  | Save+1D74 |     4 | AL_111_END_L            |
-|   032D8A4   |   09A8DE4  | Save+1D74 |     8 | AL_101_END              |
-|   032D8A4   |   09A8DE4  | Save+1D74 |    10 | AL_103_END              |
-|   032D8A4   |   09A8DE4  | Save+1D74 |    20 | AL_104_END              |
-|   032D8A4   |   09A8DE4  | Save+1D74 |    40 | AL_105_END              |
-|   032D8A4   |   09A8DE4  | Save+1D74 |    80 | AL_107_END              |
-|   032D8A5   |   09A8DE5  | Save+1D75 |     1 | AL_108_END              |
-|   032D8A5   |   09A8DE5  | Save+1D75 |     2 | AL_109_OUT              |
-|   032D8A5   |   09A8DE5  | Save+1D75 |     4 | AL_GIMMICK_PRE          |
-|   032D8A5   |   09A8DE5  | Save+1D75 |     8 | AL_GIMMICK_START        |
-|   032D8A5   |   09A8DE5  | Save+1D75 |    10 | AL_GIMMICK_CLEAR        |
-|   032D8A5   |   09A8DE5  | Save+1D75 |    20 | AL_TRAP_CLEAR           |
-|   032D8A5   |   09A8DE5  | Save+1D75 |    40 | AL_TRAP_DOOR            |
-|   032D8A5   |   09A8DE5  | Save+1D75 |    80 | AL_112_END              |
-|   032D8A6   |   09A8DE6  | Save+1D76 |     1 | AL_113_END              |
-|   032D8A6   |   09A8DE6  | Save+1D76 |     2 | AL_114_END              |
-|   032D8A6   |   09A8DE6  | Save+1D76 |     4 | AL_202_END              |
-|   032D8A6   |   09A8DE6  | Save+1D76 |     8 | AL_203_END              |
-|   032D8A6   |   09A8DE6  | Save+1D76 |    10 | AL_204_END              |
-|   032D8A6   |   09A8DE6  | Save+1D76 |    40 | AL_205_END              |
-|   032D8A7   |   09A8DE7  | Save+1D77 |     1 | AL_206_END              |
-|   032D8A7   |   09A8DE7  | Save+1D77 |     2 | AL_212_END              |
-|   032D8A7   |   09A8DE7  | Save+1D77 |     4 | AL_208_END              |
-|   032D8A7   |   09A8DE7  | Save+1D77 |     8 | AL_209_END_L            |
-|   032D8A7   |   09A8DE7  | Save+1D77 |    10 | AL_210_END              |
-|   032D8A8   |   09A8DE8  | Save+1D78 |    80 | AL_152_END              |
-|   032D8A9   |   09A8DE9  | Save+1D79 |     4 | AL_CARPET_05_CLEAR      |
-|   032D8A9   |   09A8DE9  | Save+1D79 |     8 | AL_CARPET_06_CLEAR      |
-|   032D8A9   |   09A8DE9  | Save+1D79 |    10 | AL_al14_ms202_free      |
-|   032D8A9   |   09A8DE9  | Save+1D79 |    20 | AL_al13_trap_free       |
-|   032D8A9   |   09A8DE9  | Save+1D79 |    40 | AL_212_OUT              |
-|   032D8A9   |   09A8DE9  | Save+1D79 |    80 | AL_CARPET_05_OUT        |
-|   032D8AA   |   09A8DEA  | Save+1D7A |     1 | AL_FM_COM_OBJ_OFF       |
-|   032D8AA   |   09A8DEA  | Save+1D7A |     2 | AL_FM_KINOKO_LEX_PLAYED |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name               | Internal Code |
+|:-----------:|:----------:|:---------:|------:|-------------------------|:-------------:|
+|   032D8A0   |   09A8DE0  | Save+1D70 |     1 | AL_START                |      1C00     |
+|   032D8A0   |   09A8DE0  | Save+1D70 |     2 | AL_CARPET_01_JUMP       |      1C01     |
+|   032D8A0   |   09A8DE0  | Save+1D70 |     4 | AL_102_END_L            |      1C02     |
+|   032D8A0   |   09A8DE0  | Save+1D70 |     8 | AL_CARPET_01_END        |      1C03     |
+|   032D8A0   |   09A8DE0  | Save+1D70 |    10 | AL_CARPET_02_END_L      |      1C04     |
+|   032D8A0   |   09A8DE0  | Save+1D70 |    20 | AL_CARPET_03_JUMP       |      1C05     |
+|   032D8A0   |   09A8DE0  | Save+1D70 |    40 | AL_106_END              |      1C06     |
+|   032D8A0   |   09A8DE0  | Save+1D70 |    80 | AL_CARPET_03_END        |      1C07     |
+|   032D8A1   |   09A8DE1  | Save+1D71 |     2 | AL_109_END              |      1C09     |
+|   032D8A1   |   09A8DE1  | Save+1D71 |     4 | AL_CARPET_04_JUMP       |      1C0A     |
+|   032D8A1   |   09A8DE1  | Save+1D71 |     8 | AL_CARPET_04_END        |      1C0B     |
+|   032D8A1   |   09A8DE1  | Save+1D71 |    10 | AL_110_END              |      1C0C     |
+|   032D8A1   |   09A8DE1  | Save+1D71 |    20 | AL_CARPET_05_END_L      |      1C0D     |
+|   032D8A2   |   09A8DE2  | Save+1D72 |     4 | AL_115_END_L            |      1C12     |
+|   032D8A2   |   09A8DE2  | Save+1D72 |     8 | AL_116_END              |      1C13     |
+|   032D8A2   |   09A8DE2  | Save+1D72 |    10 | AL_117_END              |      1C14     |
+|   032D8A2   |   09A8DE2  | Save+1D72 |    20 | AL_START2               |      1C15     |
+|   032D8A2   |   09A8DE2  | Save+1D72 |    40 | AL_201_END              |      1C16     |
+|   032D8A3   |   09A8DE3  | Save+1D73 |     2 | AL_INIT                 |      1C19     |
+|   032D8A3   |   09A8DE3  | Save+1D73 |     4 | AL_SCENARIO_1_OPEN      |      1C1A     |
+|   032D8A3   |   09A8DE3  | Save+1D73 |     8 | AL_SCENARIO_1_START     |      1C1B     |
+|   032D8A3   |   09A8DE3  | Save+1D73 |    10 | AL_SCENARIO_1_END       |      1C1C     |
+|   032D8A3   |   09A8DE3  | Save+1D73 |    20 | AL_SCENARIO_2_OPEN      |      1C1D     |
+|   032D8A3   |   09A8DE3  | Save+1D73 |    40 | AL_SCENARIO_2_START     |      1C1E     |
+|   032D8A3   |   09A8DE3  | Save+1D73 |    80 | AL_207_END              |      1C1F     |
+|   032D8A4   |   09A8DE4  | Save+1D74 |     1 | AL_SCENARIO_2_END       |      1C20     |
+|   032D8A4   |   09A8DE4  | Save+1D74 |     2 | AL_ESCAPE_END_L         |      1C21     |
+|   032D8A4   |   09A8DE4  | Save+1D74 |     4 | AL_111_END_L            |      1C22     |
+|   032D8A4   |   09A8DE4  | Save+1D74 |     8 | AL_101_END              |      1C23     |
+|   032D8A4   |   09A8DE4  | Save+1D74 |    10 | AL_103_END              |      1C24     |
+|   032D8A4   |   09A8DE4  | Save+1D74 |    20 | AL_104_END              |      1C25     |
+|   032D8A4   |   09A8DE4  | Save+1D74 |    40 | AL_105_END              |      1C26     |
+|   032D8A4   |   09A8DE4  | Save+1D74 |    80 | AL_107_END              |      1C27     |
+|   032D8A5   |   09A8DE5  | Save+1D75 |     1 | AL_108_END              |      1C28     |
+|   032D8A5   |   09A8DE5  | Save+1D75 |     2 | AL_109_OUT              |      1C29     |
+|   032D8A5   |   09A8DE5  | Save+1D75 |     4 | AL_GIMMICK_PRE          |      1C2A     |
+|   032D8A5   |   09A8DE5  | Save+1D75 |     8 | AL_GIMMICK_START        |      1C2B     |
+|   032D8A5   |   09A8DE5  | Save+1D75 |    10 | AL_GIMMICK_CLEAR        |      1C2C     |
+|   032D8A5   |   09A8DE5  | Save+1D75 |    20 | AL_TRAP_CLEAR           |      1C2D     |
+|   032D8A5   |   09A8DE5  | Save+1D75 |    40 | AL_TRAP_DOOR            |      1C2E     |
+|   032D8A5   |   09A8DE5  | Save+1D75 |    80 | AL_112_END              |      1C2F     |
+|   032D8A6   |   09A8DE6  | Save+1D76 |     1 | AL_113_END              |      1C30     |
+|   032D8A6   |   09A8DE6  | Save+1D76 |     2 | AL_114_END              |      1C31     |
+|   032D8A6   |   09A8DE6  | Save+1D76 |     4 | AL_202_END              |      1C32     |
+|   032D8A6   |   09A8DE6  | Save+1D76 |     8 | AL_203_END              |      1C33     |
+|   032D8A6   |   09A8DE6  | Save+1D76 |    10 | AL_204_END              |      1C34     |
+|   032D8A6   |   09A8DE6  | Save+1D76 |    40 | AL_205_END              |      1C36     |
+|   032D8A7   |   09A8DE7  | Save+1D77 |     1 | AL_206_END              |      1C38     |
+|   032D8A7   |   09A8DE7  | Save+1D77 |     2 | AL_212_END              |      1C39     |
+|   032D8A7   |   09A8DE7  | Save+1D77 |     4 | AL_208_END              |      1C3A     |
+|   032D8A7   |   09A8DE7  | Save+1D77 |     8 | AL_209_END_L            |      1C3B     |
+|   032D8A7   |   09A8DE7  | Save+1D77 |    10 | AL_210_END              |      1C3C     |
+|   032D8A8   |   09A8DE8  | Save+1D78 |    80 | AL_152_END              |      1C47     |
+|   032D8A9   |   09A8DE9  | Save+1D79 |     4 | AL_CARPET_05_CLEAR      |      1C4A     |
+|   032D8A9   |   09A8DE9  | Save+1D79 |     8 | AL_CARPET_06_CLEAR      |      1C4B     |
+|   032D8A9   |   09A8DE9  | Save+1D79 |    10 | AL_al14_ms202_free      |      1C4C     |
+|   032D8A9   |   09A8DE9  | Save+1D79 |    20 | AL_al13_trap_free       |      1C4D     |
+|   032D8A9   |   09A8DE9  | Save+1D79 |    40 | AL_212_OUT              |      1C4E     |
+|   032D8A9   |   09A8DE9  | Save+1D79 |    80 | AL_CARPET_05_OUT        |      1C4F     |
+|   032D8AA   |   09A8DEA  | Save+1D7A |     1 | AL_FM_COM_OBJ_OFF       |      1C50     |
+|   032D8AA   |   09A8DEA  | Save+1D7A |     2 | AL_FM_KINOKO_LEX_PLAYED |      1C51     |
 
 # Land of Dragons (Mulan)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name               |
-|:-----------:|:----------:|:---------:|------:|-------------------------|
-|   032D8C0   |   09A8E00  | Save+1D90 |     1 | MU_START                |
-|   032D8C0   |   09A8E00  | Save+1D90 |     2 | MU_102_END              |
-|   032D8C0   |   09A8E00  | Save+1D90 |     4 | MU_119_END              |
-|   032D8C0   |   09A8E00  | Save+1D90 |     8 | MU_119_OUT              |
-|   032D8C1   |   09A8E01  | Save+1D91 |     1 | MU_INIT                 |
-|   032D8C1   |   09A8E01  | Save+1D91 |     2 | MU_SCENARIO_1_START     |
-|   032D8C1   |   09A8E01  | Save+1D91 |     4 | MU_SCENARIO_1_OPEN      |
-|   032D8C1   |   09A8E01  | Save+1D91 |     8 | MU_SCENARIO_1_END       |
-|   032D8C1   |   09A8E01  | Save+1D91 |    10 | MU_SCENARIO_2_START     |
-|   032D8C1   |   09A8E01  | Save+1D91 |    20 | MU_SCENARIO_2_OPEN      |
-|   032D8C1   |   09A8E01  | Save+1D91 |    40 | MU_114_END              |
-|   032D8C1   |   09A8E01  | Save+1D91 |    80 | MU_SCENARIO_2_END       |
-|   032D8C2   |   09A8E02  | Save+1D92 |     1 | MU_116_END_L            |
-|   032D8C2   |   09A8E02  | Save+1D92 |     4 | MU_118_END_L            |
-|   032D8C2   |   09A8E02  | Save+1D92 |     8 | MU_START2               |
-|   032D8C2   |   09A8E02  | Save+1D92 |    20 | MU_202_END              |
-|   032D8C2   |   09A8E02  | Save+1D92 |    80 | MU_204_END_L            |
-|   032D8C3   |   09A8E03  | Save+1D93 |     1 | MU_MULAN_START          |
-|   032D8C3   |   09A8E03  | Save+1D93 |     2 | MU_206_END              |
-|   032D8C3   |   09A8E03  | Save+1D93 |     8 | MU_208_END_L            |
-|   032D8C3   |   09A8E03  | Save+1D93 |    40 | MU_211_END_L            |
-|   032D8C4   |   09A8E04  | Save+1D94 |     1 | MU_213_END              |
-|   032D8C4   |   09A8E04  | Save+1D94 |     2 | MU_MS103A_CLEAR_END     |
-|   032D8C4   |   09A8E04  | Save+1D94 |     4 | MU_215_END_L            |
-|   032D8C4   |   09A8E04  | Save+1D94 |     8 | MU_216_END              |
-|   032D8C4   |   09A8E04  | Save+1D94 |    10 | MU_101_END              |
-|   032D8C4   |   09A8E04  | Save+1D94 |    20 | MU_103_END              |
-|   032D8C4   |   09A8E04  | Save+1D94 |    40 | MU_104_END_L            |
-|   032D8C5   |   09A8E05  | Save+1D95 |    10 | MU_MS103A_CLEAR         |
-|   032D8C6   |   09A8E06  | Save+1D96 |     1 | MU_MS103C_CLEAR         |
-|   032D8C6   |   09A8E06  | Save+1D96 |     2 | MU_MS103B_CLEAR_END     |
-|   032D8C6   |   09A8E06  | Save+1D96 |     4 | MU_MS103_COMPLETE       |
-|   032D8C6   |   09A8E06  | Save+1D96 |     8 | MU_105_END              |
-|   032D8C6   |   09A8E06  | Save+1D96 |    10 | MU_106_END              |
-|   032D8C6   |   09A8E06  | Save+1D96 |    20 | MU_107_END_L            |
-|   032D8C6   |   09A8E06  | Save+1D96 |    40 | MU_108_END              |
-|   032D8C6   |   09A8E06  | Save+1D96 |    80 | MU_109_END              |
-|   032D8C7   |   09A8E07  | Save+1D97 |     1 | MU_110_END_L            |
-|   032D8C7   |   09A8E07  | Save+1D97 |     2 | MU_111_END              |
-|   032D8C7   |   09A8E07  | Save+1D97 |     4 | MU_112_END              |
-|   032D8C7   |   09A8E07  | Save+1D97 |     8 | MU_113_END_L            |
-|   032D8C7   |   09A8E07  | Save+1D97 |    10 | MU_114_OUT              |
-|   032D8C7   |   09A8E07  | Save+1D97 |    20 | MU_115_END              |
-|   032D8C7   |   09A8E07  | Save+1D97 |    40 | MU_116_OUT              |
-|   032D8C7   |   09A8E07  | Save+1D97 |    80 | MU_117_END              |
-|   032D8C8   |   09A8E08  | Save+1D98 |     1 | MU_201_END              |
-|   032D8C8   |   09A8E08  | Save+1D98 |     2 | MU_203_END              |
-|   032D8C8   |   09A8E08  | Save+1D98 |     4 | MU_205_END              |
-|   032D8C8   |   09A8E08  | Save+1D98 |     8 | MU_207_END              |
-|   032D8C8   |   09A8E08  | Save+1D98 |    10 | MU_207A_END             |
-|   032D8C8   |   09A8E08  | Save+1D98 |    20 | MU_209_END              |
-|   032D8C8   |   09A8E08  | Save+1D98 |    40 | MU_210A_END             |
-|   032D8C8   |   09A8E08  | Save+1D98 |    80 | MU_210_END              |
-|   032D8C9   |   09A8E09  | Save+1D99 |     2 | MU_212_END              |
-|   032D8C9   |   09A8E09  | Save+1D99 |     4 | MU_214_END              |
-|   032D8C9   |   09A8E09  | Save+1D99 |    40 | MU_MS103B_CLEAR         |
-|   032D8CA   |   09A8E0A  | Save+1D9A |    20 | MU_202_OUT              |
-|   032D8CA   |   09A8E0A  | Save+1D9A |    80 | MU_113_OUT              |
-|   032D8CB   |   09A8E0B  | Save+1D9B |     1 | MU_FM_KINOKO_VEX_PLAYED |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name               | Internal Code |
+|:-----------:|:----------:|:---------:|------:|-------------------------|:-------------:|
+|   032D8C0   |   09A8E00  | Save+1D90 |     1 | MU_START                |      2000     |
+|   032D8C0   |   09A8E00  | Save+1D90 |     2 | MU_102_END              |      2001     |
+|   032D8C0   |   09A8E00  | Save+1D90 |     4 | MU_119_END              |      2002     |
+|   032D8C0   |   09A8E00  | Save+1D90 |     8 | MU_119_OUT              |      2003     |
+|   032D8C1   |   09A8E01  | Save+1D91 |     1 | MU_INIT                 |      2008     |
+|   032D8C1   |   09A8E01  | Save+1D91 |     2 | MU_SCENARIO_1_START     |      2009     |
+|   032D8C1   |   09A8E01  | Save+1D91 |     4 | MU_SCENARIO_1_OPEN      |      200A     |
+|   032D8C1   |   09A8E01  | Save+1D91 |     8 | MU_SCENARIO_1_END       |      200B     |
+|   032D8C1   |   09A8E01  | Save+1D91 |    10 | MU_SCENARIO_2_START     |      200C     |
+|   032D8C1   |   09A8E01  | Save+1D91 |    20 | MU_SCENARIO_2_OPEN      |      200D     |
+|   032D8C1   |   09A8E01  | Save+1D91 |    40 | MU_114_END              |      200E     |
+|   032D8C1   |   09A8E01  | Save+1D91 |    80 | MU_SCENARIO_2_END       |      200F     |
+|   032D8C2   |   09A8E02  | Save+1D92 |     1 | MU_116_END_L            |      2010     |
+|   032D8C2   |   09A8E02  | Save+1D92 |     4 | MU_118_END_L            |      2012     |
+|   032D8C2   |   09A8E02  | Save+1D92 |     8 | MU_START2               |      2013     |
+|   032D8C2   |   09A8E02  | Save+1D92 |    20 | MU_202_END              |      2015     |
+|   032D8C2   |   09A8E02  | Save+1D92 |    80 | MU_204_END_L            |      2017     |
+|   032D8C3   |   09A8E03  | Save+1D93 |     1 | MU_MULAN_START          |      2018     |
+|   032D8C3   |   09A8E03  | Save+1D93 |     2 | MU_206_END              |      2019     |
+|   032D8C3   |   09A8E03  | Save+1D93 |     8 | MU_208_END_L            |      201B     |
+|   032D8C3   |   09A8E03  | Save+1D93 |    40 | MU_211_END_L            |      201E     |
+|   032D8C4   |   09A8E04  | Save+1D94 |     1 | MU_213_END              |      2020     |
+|   032D8C4   |   09A8E04  | Save+1D94 |     2 | MU_MS103A_CLEAR_END     |      2021     |
+|   032D8C4   |   09A8E04  | Save+1D94 |     4 | MU_215_END_L            |      2022     |
+|   032D8C4   |   09A8E04  | Save+1D94 |     8 | MU_216_END              |      2023     |
+|   032D8C4   |   09A8E04  | Save+1D94 |    10 | MU_101_END              |      2024     |
+|   032D8C4   |   09A8E04  | Save+1D94 |    20 | MU_103_END              |      2025     |
+|   032D8C4   |   09A8E04  | Save+1D94 |    40 | MU_104_END_L            |      2026     |
+|   032D8C5   |   09A8E05  | Save+1D95 |    10 | MU_MS103A_CLEAR         |      202C     |
+|   032D8C6   |   09A8E06  | Save+1D96 |     1 | MU_MS103C_CLEAR         |      2030     |
+|   032D8C6   |   09A8E06  | Save+1D96 |     2 | MU_MS103B_CLEAR_END     |      2031     |
+|   032D8C6   |   09A8E06  | Save+1D96 |     4 | MU_MS103_COMPLETE       |      2032     |
+|   032D8C6   |   09A8E06  | Save+1D96 |     8 | MU_105_END              |      2033     |
+|   032D8C6   |   09A8E06  | Save+1D96 |    10 | MU_106_END              |      2034     |
+|   032D8C6   |   09A8E06  | Save+1D96 |    20 | MU_107_END_L            |      2035     |
+|   032D8C6   |   09A8E06  | Save+1D96 |    40 | MU_108_END              |      2036     |
+|   032D8C6   |   09A8E06  | Save+1D96 |    80 | MU_109_END              |      2037     |
+|   032D8C7   |   09A8E07  | Save+1D97 |     1 | MU_110_END_L            |      2038     |
+|   032D8C7   |   09A8E07  | Save+1D97 |     2 | MU_111_END              |      2039     |
+|   032D8C7   |   09A8E07  | Save+1D97 |     4 | MU_112_END              |      203A     |
+|   032D8C7   |   09A8E07  | Save+1D97 |     8 | MU_113_END_L            |      203B     |
+|   032D8C7   |   09A8E07  | Save+1D97 |    10 | MU_114_OUT              |      203C     |
+|   032D8C7   |   09A8E07  | Save+1D97 |    20 | MU_115_END              |      203D     |
+|   032D8C7   |   09A8E07  | Save+1D97 |    40 | MU_116_OUT              |      203E     |
+|   032D8C7   |   09A8E07  | Save+1D97 |    80 | MU_117_END              |      203F     |
+|   032D8C8   |   09A8E08  | Save+1D98 |     1 | MU_201_END              |      2040     |
+|   032D8C8   |   09A8E08  | Save+1D98 |     2 | MU_203_END              |      2041     |
+|   032D8C8   |   09A8E08  | Save+1D98 |     4 | MU_205_END              |      2042     |
+|   032D8C8   |   09A8E08  | Save+1D98 |     8 | MU_207_END              |      2043     |
+|   032D8C8   |   09A8E08  | Save+1D98 |    10 | MU_207A_END             |      2044     |
+|   032D8C8   |   09A8E08  | Save+1D98 |    20 | MU_209_END              |      2045     |
+|   032D8C8   |   09A8E08  | Save+1D98 |    40 | MU_210A_END             |      2046     |
+|   032D8C8   |   09A8E08  | Save+1D98 |    80 | MU_210_END              |      2047     |
+|   032D8C9   |   09A8E09  | Save+1D99 |     2 | MU_212_END              |      2049     |
+|   032D8C9   |   09A8E09  | Save+1D99 |     4 | MU_214_END              |      204A     |
+|   032D8C9   |   09A8E09  | Save+1D99 |    40 | MU_MS103B_CLEAR         |      204E     |
+|   032D8CA   |   09A8E0A  | Save+1D9A |    20 | MU_202_OUT              |      2055     |
+|   032D8CA   |   09A8E0A  | Save+1D9A |    80 | MU_113_OUT              |      2057     |
+|   032D8CB   |   09A8E0B  | Save+1D9B |     1 | MU_FM_KINOKO_VEX_PLAYED |      2058     |
 
 # 100 Acre Wood (Winnie the Pooh)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name           |
-|:-----------:|:----------:|:---------:|------:|---------------------|
-|   032D8E0   |   09A8E20  | Save+1DB0 |     1 | PO_START            |
-|   032D8E0   |   09A8E20  | Save+1DB0 |     2 | PO_001_END          |
-|   032D8E0   |   09A8E20  | Save+1DB0 |     4 | PO_003_END          |
-|   032D8E0   |   09A8E20  | Save+1DB0 |     8 | PO_004_END          |
-|   032D8E0   |   09A8E20  | Save+1DB0 |    10 | PO_HB_BATTLE_END    |
-|   032D8E0   |   09A8E20  | Save+1DB0 |    20 | PO_005_END          |
-|   032D8E0   |   09A8E20  | Save+1DB0 |    40 | PO_007_END          |
-|   032D8E0   |   09A8E20  | Save+1DB0 |    80 | PO_008_END          |
-|   032D8E1   |   09A8E21  | Save+1DB1 |     1 | PO_PAGE_1           |
-|   032D8E1   |   09A8E21  | Save+1DB1 |     2 | PO_101_END          |
-|   032D8E1   |   09A8E21  | Save+1DB1 |     4 | PO_102_END          |
-|   032D8E1   |   09A8E21  | Save+1DB1 |     8 | PO_103_END          |
-|   032D8E1   |   09A8E21  | Save+1DB1 |    40 | PO_MS101_END_L      |
-|   032D8E1   |   09A8E21  | Save+1DB1 |    80 | PO_105_END          |
-|   032D8E2   |   09A8E22  | Save+1DB2 |     1 | PO_PAGE_2           |
-|   032D8E2   |   09A8E22  | Save+1DB2 |     2 | PO_201_END          |
-|   032D8E2   |   09A8E22  | Save+1DB2 |     4 | PO_202_END          |
-|   032D8E2   |   09A8E22  | Save+1DB2 |     8 | PO_203_END          |
-|   032D8E2   |   09A8E22  | Save+1DB2 |    40 | PO_MS201_END_L      |
-|   032D8E2   |   09A8E22  | Save+1DB2 |    80 | PO_205_END          |
-|   032D8E3   |   09A8E23  | Save+1DB3 |     1 | PO_PAGE_3           |
-|   032D8E3   |   09A8E23  | Save+1DB3 |     2 | PO_301_END          |
-|   032D8E3   |   09A8E23  | Save+1DB3 |     4 | PO_302_END          |
-|   032D8E3   |   09A8E23  | Save+1DB3 |     8 | PO_303_END          |
-|   032D8E3   |   09A8E23  | Save+1DB3 |    40 | PO_MS301_END_L      |
-|   032D8E3   |   09A8E23  | Save+1DB3 |    80 | PO_305_END          |
-|   032D8E4   |   09A8E24  | Save+1DB4 |     1 | PO_PAGE_4           |
-|   032D8E4   |   09A8E24  | Save+1DB4 |     2 | PO_401_END          |
-|   032D8E4   |   09A8E24  | Save+1DB4 |     4 | PO_402_END          |
-|   032D8E4   |   09A8E24  | Save+1DB4 |    20 | PO_MS401_END_L      |
-|   032D8E4   |   09A8E24  | Save+1DB4 |    40 | PO_404_END          |
-|   032D8E4   |   09A8E24  | Save+1DB4 |    80 | PO_PAGE_5           |
-|   032D8E5   |   09A8E25  | Save+1DB5 |     1 | PO_501_END          |
-|   032D8E5   |   09A8E25  | Save+1DB5 |     2 | PO_502_END          |
-|   032D8E5   |   09A8E25  | Save+1DB5 |    10 | PO_MS501_END_L      |
-|   032D8E5   |   09A8E25  | Save+1DB5 |    20 | PO_504_END          |
-|   032D8E6   |   09A8E26  | Save+1DB6 |    10 | PO_106_END          |
-|   032D8E6   |   09A8E26  | Save+1DB6 |    20 | PO_206_END          |
-|   032D8E6   |   09A8E26  | Save+1DB6 |    40 | PO_307_END          |
-|   032D8E6   |   09A8E26  | Save+1DB6 |    80 | PO_405_END          |
-|   032D8E7   |   09A8E27  | Save+1DB7 |     1 | PO_INIT             |
-|   032D8E7   |   09A8E27  | Save+1DB7 |     2 | PO_SCENARIO_0_START |
-|   032D8E7   |   09A8E27  | Save+1DB7 |     4 | PO_SCENARIO_0_OPEN  |
-|   032D8E7   |   09A8E27  | Save+1DB7 |     8 | PO_SCENARIO_0_END   |
-|   032D8E7   |   09A8E27  | Save+1DB7 |    10 | PO_SCENARIO_1_START |
-|   032D8E7   |   09A8E27  | Save+1DB7 |    20 | PO_SCENARIO_1_OPEN  |
-|   032D8E7   |   09A8E27  | Save+1DB7 |    40 | PO_SCENARIO_1_END   |
-|   032D8E7   |   09A8E27  | Save+1DB7 |    80 | PO_SCENARIO_2_START |
-|   032D8E8   |   09A8E28  | Save+1DB8 |     1 | PO_SCENARIO_2_OPEN  |
-|   032D8E8   |   09A8E28  | Save+1DB8 |     2 | PO_SCENARIO_3_END   |
-|   032D8E8   |   09A8E28  | Save+1DB8 |     4 | PO_SCENARIO_3_START |
-|   032D8E8   |   09A8E28  | Save+1DB8 |     8 | PO_SCENARIO_3_OPEN  |
-|   032D8E8   |   09A8E28  | Save+1DB8 |    10 | PO_SCENARIO_4_START |
-|   032D8E8   |   09A8E28  | Save+1DB8 |    20 | PO_SCENARIO_4_OPEN  |
-|   032D8E8   |   09A8E28  | Save+1DB8 |    40 | PO_SCENARIO_4_END   |
-|   032D8E8   |   09A8E28  | Save+1DB8 |    80 | PO_SCENARIO_5_START |
-|   032D8E9   |   09A8E29  | Save+1DB9 |     1 | PO_SCENARIO_5_OPEN  |
-|   032D8E9   |   09A8E29  | Save+1DB9 |     2 | PO_SCENARIO_5_END   |
-|   032D8E9   |   09A8E29  | Save+1DB9 |     4 | PO_SCENARIO_2_END   |
-|   032D8EA   |   09A8E2A  | Save+1DBA |     1 | PO_402_END_L        |
-|   032D8EA   |   09A8E2A  | Save+1DBA |     2 | PO_402_END_ON       |
-|   032D8EA   |   09A8E2A  | Save+1DBA |     4 | PO_FREE_ON          |
-|   032D8EA   |   09A8E2A  | Save+1DBA |     8 | PO_FREE_OFF         |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name           | Internal Code |
+|:-----------:|:----------:|:---------:|------:|---------------------|:-------------:|
+|   032D8E0   |   09A8E20  | Save+1DB0 |     1 | PO_START            |      2400     |
+|   032D8E0   |   09A8E20  | Save+1DB0 |     2 | PO_001_END          |      2401     |
+|   032D8E0   |   09A8E20  | Save+1DB0 |     4 | PO_003_END          |      2402     |
+|   032D8E0   |   09A8E20  | Save+1DB0 |     8 | PO_004_END          |      2403     |
+|   032D8E0   |   09A8E20  | Save+1DB0 |    10 | PO_HB_BATTLE_END    |      2404     |
+|   032D8E0   |   09A8E20  | Save+1DB0 |    20 | PO_005_END          |      2405     |
+|   032D8E0   |   09A8E20  | Save+1DB0 |    40 | PO_007_END          |      2406     |
+|   032D8E0   |   09A8E20  | Save+1DB0 |    80 | PO_008_END          |      2407     |
+|   032D8E1   |   09A8E21  | Save+1DB1 |     1 | PO_PAGE_1           |      2408     |
+|   032D8E1   |   09A8E21  | Save+1DB1 |     2 | PO_101_END          |      2409     |
+|   032D8E1   |   09A8E21  | Save+1DB1 |     4 | PO_102_END          |      240A     |
+|   032D8E1   |   09A8E21  | Save+1DB1 |     8 | PO_103_END          |      240B     |
+|   032D8E1   |   09A8E21  | Save+1DB1 |    40 | PO_MS101_END_L      |      240E     |
+|   032D8E1   |   09A8E21  | Save+1DB1 |    80 | PO_105_END          |      240F     |
+|   032D8E2   |   09A8E22  | Save+1DB2 |     1 | PO_PAGE_2           |      2410     |
+|   032D8E2   |   09A8E22  | Save+1DB2 |     2 | PO_201_END          |      2411     |
+|   032D8E2   |   09A8E22  | Save+1DB2 |     4 | PO_202_END          |      2412     |
+|   032D8E2   |   09A8E22  | Save+1DB2 |     8 | PO_203_END          |      2413     |
+|   032D8E2   |   09A8E22  | Save+1DB2 |    40 | PO_MS201_END_L      |      2416     |
+|   032D8E2   |   09A8E22  | Save+1DB2 |    80 | PO_205_END          |      2417     |
+|   032D8E3   |   09A8E23  | Save+1DB3 |     1 | PO_PAGE_3           |      2418     |
+|   032D8E3   |   09A8E23  | Save+1DB3 |     2 | PO_301_END          |      2419     |
+|   032D8E3   |   09A8E23  | Save+1DB3 |     4 | PO_302_END          |      241A     |
+|   032D8E3   |   09A8E23  | Save+1DB3 |     8 | PO_303_END          |      241B     |
+|   032D8E3   |   09A8E23  | Save+1DB3 |    40 | PO_MS301_END_L      |      241E     |
+|   032D8E3   |   09A8E23  | Save+1DB3 |    80 | PO_305_END          |      241F     |
+|   032D8E4   |   09A8E24  | Save+1DB4 |     1 | PO_PAGE_4           |      2420     |
+|   032D8E4   |   09A8E24  | Save+1DB4 |     2 | PO_401_END          |      2421     |
+|   032D8E4   |   09A8E24  | Save+1DB4 |     4 | PO_402_END          |      2422     |
+|   032D8E4   |   09A8E24  | Save+1DB4 |    20 | PO_MS401_END_L      |      2425     |
+|   032D8E4   |   09A8E24  | Save+1DB4 |    40 | PO_404_END          |      2426     |
+|   032D8E4   |   09A8E24  | Save+1DB4 |    80 | PO_PAGE_5           |      2427     |
+|   032D8E5   |   09A8E25  | Save+1DB5 |     1 | PO_501_END          |      2428     |
+|   032D8E5   |   09A8E25  | Save+1DB5 |     2 | PO_502_END          |      2429     |
+|   032D8E5   |   09A8E25  | Save+1DB5 |    10 | PO_MS501_END_L      |      242C     |
+|   032D8E5   |   09A8E25  | Save+1DB5 |    20 | PO_504_END          |      242D     |
+|   032D8E6   |   09A8E26  | Save+1DB6 |    10 | PO_106_END          |      2434     |
+|   032D8E6   |   09A8E26  | Save+1DB6 |    20 | PO_206_END          |      2435     |
+|   032D8E6   |   09A8E26  | Save+1DB6 |    40 | PO_307_END          |      2436     |
+|   032D8E6   |   09A8E26  | Save+1DB6 |    80 | PO_405_END          |      2437     |
+|   032D8E7   |   09A8E27  | Save+1DB7 |     1 | PO_INIT             |      2438     |
+|   032D8E7   |   09A8E27  | Save+1DB7 |     2 | PO_SCENARIO_0_START |      2439     |
+|   032D8E7   |   09A8E27  | Save+1DB7 |     4 | PO_SCENARIO_0_OPEN  |      243A     |
+|   032D8E7   |   09A8E27  | Save+1DB7 |     8 | PO_SCENARIO_0_END   |      243B     |
+|   032D8E7   |   09A8E27  | Save+1DB7 |    10 | PO_SCENARIO_1_START |      243C     |
+|   032D8E7   |   09A8E27  | Save+1DB7 |    20 | PO_SCENARIO_1_OPEN  |      243D     |
+|   032D8E7   |   09A8E27  | Save+1DB7 |    40 | PO_SCENARIO_1_END   |      243E     |
+|   032D8E7   |   09A8E27  | Save+1DB7 |    80 | PO_SCENARIO_2_START |      243F     |
+|   032D8E8   |   09A8E28  | Save+1DB8 |     1 | PO_SCENARIO_2_OPEN  |      2440     |
+|   032D8E8   |   09A8E28  | Save+1DB8 |     2 | PO_SCENARIO_3_END   |      2441     |
+|   032D8E8   |   09A8E28  | Save+1DB8 |     4 | PO_SCENARIO_3_START |      2442     |
+|   032D8E8   |   09A8E28  | Save+1DB8 |     8 | PO_SCENARIO_3_OPEN  |      2443     |
+|   032D8E8   |   09A8E28  | Save+1DB8 |    10 | PO_SCENARIO_4_START |      2444     |
+|   032D8E8   |   09A8E28  | Save+1DB8 |    20 | PO_SCENARIO_4_OPEN  |      2445     |
+|   032D8E8   |   09A8E28  | Save+1DB8 |    40 | PO_SCENARIO_4_END   |      2446     |
+|   032D8E8   |   09A8E28  | Save+1DB8 |    80 | PO_SCENARIO_5_START |      2447     |
+|   032D8E9   |   09A8E29  | Save+1DB9 |     1 | PO_SCENARIO_5_OPEN  |      2448     |
+|   032D8E9   |   09A8E29  | Save+1DB9 |     2 | PO_SCENARIO_5_END   |      2449     |
+|   032D8E9   |   09A8E29  | Save+1DB9 |     4 | PO_SCENARIO_2_END   |      244A     |
+|   032D8EA   |   09A8E2A  | Save+1DBA |     1 | PO_402_END_L        |      2450     |
+|   032D8EA   |   09A8E2A  | Save+1DBA |     2 | PO_402_END_ON       |      2451     |
+|   032D8EA   |   09A8E2A  | Save+1DBA |     4 | PO_FREE_ON          |      2452     |
+|   032D8EA   |   09A8E2A  | Save+1DBA |     8 | PO_FREE_OFF         |      2453     |
 
 # Pride Lands (Lion King)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name           |
-|:-----------:|:----------:|:---------:|------:|---------------------|
-|   032D900   |   09A8E40  | Save+1DD0 |     1 | LK_START            |
-|   032D900   |   09A8E40  | Save+1DD0 |     2 | LK_101_END          |
-|   032D900   |   09A8E40  | Save+1DD0 |     4 | LK_102_END          |
-|   032D900   |   09A8E40  | Save+1DD0 |     8 | LK_103_END          |
-|   032D900   |   09A8E40  | Save+1DD0 |    10 | LK_104_END          |
-|   032D900   |   09A8E40  | Save+1DD0 |    20 | LK_lk05_ms101       |
-|   032D900   |   09A8E40  | Save+1DD0 |    40 | LK_106_END          |
-|   032D900   |   09A8E40  | Save+1DD0 |    80 | LK_107_END          |
-|   032D901   |   09A8E41  | Save+1DD1 |     1 | LK_108_END          |
-|   032D901   |   09A8E41  | Save+1DD1 |     2 | LK_109_END          |
-|   032D901   |   09A8E41  | Save+1DD1 |     4 | LK_110_END          |
-|   032D901   |   09A8E41  | Save+1DD1 |     8 | LK_111_END          |
-|   032D901   |   09A8E41  | Save+1DD1 |    10 | LK_112_END          |
-|   032D901   |   09A8E41  | Save+1DD1 |    20 | LK_113_END          |
-|   032D901   |   09A8E41  | Save+1DD1 |    40 | LK_114_END          |
-|   032D901   |   09A8E41  | Save+1DD1 |    80 | LK_115_END          |
-|   032D902   |   09A8E42  | Save+1DD2 |     1 | LK_116_END          |
-|   032D902   |   09A8E42  | Save+1DD2 |     2 | LK_117_END          |
-|   032D902   |   09A8E42  | Save+1DD2 |     4 | LK_118_END          |
-|   032D902   |   09A8E42  | Save+1DD2 |     8 | LK_119_END          |
-|   032D902   |   09A8E42  | Save+1DD2 |    10 | LK_lk02_ms102       |
-|   032D902   |   09A8E42  | Save+1DD2 |    20 | LK_121_END          |
-|   032D902   |   09A8E42  | Save+1DD2 |    40 | LK_lk14_ms103       |
-|   032D903   |   09A8E43  | Save+1DD3 |     1 | LK_START2           |
-|   032D903   |   09A8E43  | Save+1DD3 |     2 | LK_201_END          |
-|   032D903   |   09A8E43  | Save+1DD3 |     4 | LK_202_END          |
-|   032D903   |   09A8E43  | Save+1DD3 |     8 | LK_203_END          |
-|   032D903   |   09A8E43  | Save+1DD3 |    10 | LK_204_END          |
-|   032D903   |   09A8E43  | Save+1DD3 |    20 | LK_205_END          |
-|   032D903   |   09A8E43  | Save+1DD3 |    40 | LK_206_END          |
-|   032D904   |   09A8E44  | Save+1DD4 |     1 | LK_208_END          |
-|   032D904   |   09A8E44  | Save+1DD4 |     2 | LK_209_END          |
-|   032D904   |   09A8E44  | Save+1DD4 |     4 | LK_210_END          |
-|   032D904   |   09A8E44  | Save+1DD4 |     8 | LK_211_END          |
-|   032D904   |   09A8E44  | Save+1DD4 |    20 | LK_212_END          |
-|   032D904   |   09A8E44  | Save+1DD4 |    80 | LK_123_END          |
-|   032D905   |   09A8E45  | Save+1DD5 |     1 | LK_lk05_ms201       |
-|   032D905   |   09A8E45  | Save+1DD5 |     4 | LK_INIT             |
-|   032D905   |   09A8E45  | Save+1DD5 |     8 | LK_SCENARIO_1_OPEN  |
-|   032D905   |   09A8E45  | Save+1DD5 |    10 | LK_SCENARIO_1_START |
-|   032D905   |   09A8E45  | Save+1DD5 |    20 | LK_SCENARIO_1_END   |
-|   032D905   |   09A8E45  | Save+1DD5 |    40 | LK_SCENARIO_2_OPEN  |
-|   032D905   |   09A8E45  | Save+1DD5 |    80 | LK_SCENARIO_2_START |
-|   032D906   |   09A8E46  | Save+1DD6 |     1 | LK_SCENARIO_2_END   |
-|   032D906   |   09A8E46  | Save+1DD6 |     2 | LK_214_END          |
-|   032D906   |   09A8E46  | Save+1DD6 |     4 | LK_lk06_ms100       |
-|   032D906   |   09A8E46  | Save+1DD6 |     8 | LK_lk15_ms202       |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name           | Internal Code |
+|:-----------:|:----------:|:---------:|------:|---------------------|:-------------:|
+|   032D900   |   09A8E40  | Save+1DD0 |     1 | LK_START            |      2800     |
+|   032D900   |   09A8E40  | Save+1DD0 |     2 | LK_101_END          |      2801     |
+|   032D900   |   09A8E40  | Save+1DD0 |     4 | LK_102_END          |      2802     |
+|   032D900   |   09A8E40  | Save+1DD0 |     8 | LK_103_END          |      2803     |
+|   032D900   |   09A8E40  | Save+1DD0 |    10 | LK_104_END          |      2804     |
+|   032D900   |   09A8E40  | Save+1DD0 |    20 | LK_lk05_ms101       |      2805     |
+|   032D900   |   09A8E40  | Save+1DD0 |    40 | LK_106_END          |      2806     |
+|   032D900   |   09A8E40  | Save+1DD0 |    80 | LK_107_END          |      2807     |
+|   032D901   |   09A8E41  | Save+1DD1 |     1 | LK_108_END          |      2808     |
+|   032D901   |   09A8E41  | Save+1DD1 |     2 | LK_109_END          |      2809     |
+|   032D901   |   09A8E41  | Save+1DD1 |     4 | LK_110_END          |      280A     |
+|   032D901   |   09A8E41  | Save+1DD1 |     8 | LK_111_END          |      280B     |
+|   032D901   |   09A8E41  | Save+1DD1 |    10 | LK_112_END          |      280C     |
+|   032D901   |   09A8E41  | Save+1DD1 |    20 | LK_113_END          |      280D     |
+|   032D901   |   09A8E41  | Save+1DD1 |    40 | LK_114_END          |      280E     |
+|   032D901   |   09A8E41  | Save+1DD1 |    80 | LK_115_END          |      280F     |
+|   032D902   |   09A8E42  | Save+1DD2 |     1 | LK_116_END          |      2810     |
+|   032D902   |   09A8E42  | Save+1DD2 |     2 | LK_117_END          |      2811     |
+|   032D902   |   09A8E42  | Save+1DD2 |     4 | LK_118_END          |      2812     |
+|   032D902   |   09A8E42  | Save+1DD2 |     8 | LK_119_END          |      2813     |
+|   032D902   |   09A8E42  | Save+1DD2 |    10 | LK_lk02_ms102       |      2814     |
+|   032D902   |   09A8E42  | Save+1DD2 |    20 | LK_121_END          |      2815     |
+|   032D902   |   09A8E42  | Save+1DD2 |    40 | LK_lk14_ms103       |      2816     |
+|   032D903   |   09A8E43  | Save+1DD3 |     1 | LK_START2           |      2818     |
+|   032D903   |   09A8E43  | Save+1DD3 |     2 | LK_201_END          |      2819     |
+|   032D903   |   09A8E43  | Save+1DD3 |     4 | LK_202_END          |      281A     |
+|   032D903   |   09A8E43  | Save+1DD3 |     8 | LK_203_END          |      281B     |
+|   032D903   |   09A8E43  | Save+1DD3 |    10 | LK_204_END          |      281C     |
+|   032D903   |   09A8E43  | Save+1DD3 |    20 | LK_205_END          |      281D     |
+|   032D903   |   09A8E43  | Save+1DD3 |    40 | LK_206_END          |      281E     |
+|   032D904   |   09A8E44  | Save+1DD4 |     1 | LK_208_END          |      2820     |
+|   032D904   |   09A8E44  | Save+1DD4 |     2 | LK_209_END          |      2821     |
+|   032D904   |   09A8E44  | Save+1DD4 |     4 | LK_210_END          |      2822     |
+|   032D904   |   09A8E44  | Save+1DD4 |     8 | LK_211_END          |      2823     |
+|   032D904   |   09A8E44  | Save+1DD4 |    20 | LK_212_END          |      2825     |
+|   032D904   |   09A8E44  | Save+1DD4 |    80 | LK_123_END          |      2827     |
+|   032D905   |   09A8E45  | Save+1DD5 |     1 | LK_lk05_ms201       |      2828     |
+|   032D905   |   09A8E45  | Save+1DD5 |     4 | LK_INIT             |      282A     |
+|   032D905   |   09A8E45  | Save+1DD5 |     8 | LK_SCENARIO_1_OPEN  |      282B     |
+|   032D905   |   09A8E45  | Save+1DD5 |    10 | LK_SCENARIO_1_START |      282C     |
+|   032D905   |   09A8E45  | Save+1DD5 |    20 | LK_SCENARIO_1_END   |      282D     |
+|   032D905   |   09A8E45  | Save+1DD5 |    40 | LK_SCENARIO_2_OPEN  |      282E     |
+|   032D905   |   09A8E45  | Save+1DD5 |    80 | LK_SCENARIO_2_START |      282F     |
+|   032D906   |   09A8E46  | Save+1DD6 |     1 | LK_SCENARIO_2_END   |      2830     |
+|   032D906   |   09A8E46  | Save+1DD6 |     2 | LK_214_END          |      2831     |
+|   032D906   |   09A8E46  | Save+1DD6 |     4 | LK_lk06_ms100       |      2832     |
+|   032D906   |   09A8E46  | Save+1DD6 |     8 | LK_lk15_ms202       |      2833     |
 
 # Atlantica (Little Mermaid)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name            |
-|:-----------:|:----------:|:---------:|------:|----------------------|
-|   032D920   |   09A8E60  | Save+1DF0 |     1 | LM_START             |
-|   032D920   |   09A8E60  | Save+1DF0 |     2 | LM_101_END           |
-|   032D920   |   09A8E60  | Save+1DF0 |     4 | LM_102_END           |
-|   032D920   |   09A8E60  | Save+1DF0 |     8 | LM_103_END_L         |
-|   032D920   |   09A8E60  | Save+1DF0 |    10 | LM_START_1           |
-|   032D921   |   09A8E61  | Save+1DF1 |     1 | LM_107_END           |
-|   032D921   |   09A8E61  | Save+1DF1 |     2 | LM_108_END           |
-|   032D921   |   09A8E61  | Save+1DF1 |     4 | LM_START_2           |
-|   032D921   |   09A8E61  | Save+1DF1 |     8 | LM_201_END           |
-|   032D921   |   09A8E61  | Save+1DF1 |    10 | LM_202_END           |
-|   032D921   |   09A8E61  | Save+1DF1 |    20 | LM_203_END_L         |
-|   032D921   |   09A8E61  | Save+1DF1 |    40 | LM_204_END           |
-|   032D921   |   09A8E61  | Save+1DF1 |    80 | LM_205_END           |
-|   032D922   |   09A8E62  | Save+1DF2 |     1 | LM_START_3           |
-|   032D922   |   09A8E62  | Save+1DF2 |     2 | LM_301_END           |
-|   032D922   |   09A8E62  | Save+1DF2 |     4 | LM_302_END_L         |
-|   032D922   |   09A8E62  | Save+1DF2 |     8 | LM_303_END           |
-|   032D922   |   09A8E62  | Save+1DF2 |    10 | LM_START_4           |
-|   032D922   |   09A8E62  | Save+1DF2 |    20 | LM_401_END           |
-|   032D922   |   09A8E62  | Save+1DF2 |    40 | LM_402_END           |
-|   032D922   |   09A8E62  | Save+1DF2 |    80 | LM_403_END           |
-|   032D923   |   09A8E63  | Save+1DF3 |     1 | LM_404_END           |
-|   032D923   |   09A8E63  | Save+1DF3 |     4 | LM_405_END           |
-|   032D923   |   09A8E63  | Save+1DF3 |     8 | LM_406_END           |
-|   032D923   |   09A8E63  | Save+1DF3 |    20 | LM_408_END           |
-|   032D923   |   09A8E63  | Save+1DF3 |    80 | LM_START_5           |
-|   032D924   |   09A8E64  | Save+1DF4 |     1 | LM_501_END           |
-|   032D924   |   09A8E64  | Save+1DF4 |     2 | LM_502_END_L         |
-|   032D924   |   09A8E64  | Save+1DF4 |     4 | LM_104_END_L         |
-|   032D924   |   09A8E64  | Save+1DF4 |     8 | LM_105_END           |
-|   032D924   |   09A8E64  | Save+1DF4 |    10 | LM_106_END_L         |
-|   032D924   |   09A8E64  | Save+1DF4 |    20 | LM_109_END           |
-|   032D924   |   09A8E64  | Save+1DF4 |    40 | LM_GET_ITEM_2        |
-|   032D924   |   09A8E64  | Save+1DF4 |    80 | LM_GET_ITEM_3        |
-|   032D925   |   09A8E65  | Save+1DF5 |     1 | LM_GET_ITEM_4        |
-|   032D925   |   09A8E65  | Save+1DF5 |     2 | LM_407_END           |
-|   032D925   |   09A8E65  | Save+1DF5 |     4 | LM_409_END_L         |
-|   032D925   |   09A8E65  | Save+1DF5 |     8 | LM_410_END           |
-|   032D925   |   09A8E65  | Save+1DF5 |    10 | LM_411_END           |
-|   032D925   |   09A8E65  | Save+1DF5 |    20 | LM_GET_ITEM_5        |
-|   032D925   |   09A8E65  | Save+1DF5 |    40 | LM_INIT              |
-|   032D925   |   09A8E65  | Save+1DF5 |    80 | LM_SCENARIO_1_START  |
-|   032D926   |   09A8E66  | Save+1DF6 |     1 | LM_SCENARIO_1_OPEN   |
-|   032D926   |   09A8E66  | Save+1DF6 |     2 | LM_SCENARIO_1_END    |
-|   032D926   |   09A8E66  | Save+1DF6 |     4 | LM_SCENARIO_2_START  |
-|   032D926   |   09A8E66  | Save+1DF6 |     8 | LM_SCENARIO_2_OPEN   |
-|   032D926   |   09A8E66  | Save+1DF6 |    10 | LM_SCENARIO_2_END    |
-|   032D926   |   09A8E66  | Save+1DF6 |    20 | LM_SCENARIO_3_START  |
-|   032D926   |   09A8E66  | Save+1DF6 |    40 | LM_SCENARIO_3_OPEN   |
-|   032D926   |   09A8E66  | Save+1DF6 |    80 | LM_SCENARIO_3_END    |
-|   032D927   |   09A8E67  | Save+1DF7 |     1 | LM_SCENARIO_4_START  |
-|   032D927   |   09A8E67  | Save+1DF7 |     2 | LM_SCENARIO_4_OPEN   |
-|   032D927   |   09A8E67  | Save+1DF7 |     4 | LM_SCENARIO_4_END    |
-|   032D927   |   09A8E67  | Save+1DF7 |     8 | LM_SCENARIO_5_START  |
-|   032D927   |   09A8E67  | Save+1DF7 |    10 | LM_SCENARIO_5_OPEN   |
-|   032D927   |   09A8E67  | Save+1DF7 |    20 | LM_SCENARIO_5_END    |
-|   032D927   |   09A8E67  | Save+1DF7 |    40 | LM_lm04_ms103_failed |
-|   032D927   |   09A8E67  | Save+1DF7 |    80 | LM_lm01_ms201_failed |
-|   032D928   |   09A8E68  | Save+1DF8 |     1 | LM_lm03_ms301_failed |
-|   032D928   |   09A8E68  | Save+1DF8 |     2 | LM_lm09_ms401_failed |
-|   032D928   |   09A8E68  | Save+1DF8 |     4 | LM_lm04_ms501_failed |
-|   032D928   |   09A8E68  | Save+1DF8 |     8 | LM_lm04_ms103_FREE   |
-|   032D928   |   09A8E68  | Save+1DF8 |    10 | LM_lm01_ms201_FREE   |
-|   032D928   |   09A8E68  | Save+1DF8 |    20 | LM_lm03_ms301_FREE   |
-|   032D928   |   09A8E68  | Save+1DF8 |    40 | LM_lm09_ms401_FREE   |
-|   032D928   |   09A8E68  | Save+1DF8 |    80 | LM_lm04_ms501_FREE   |
-|   032D929   |   09A8E69  | Save+1DF9 |     1 | LM_lm02_ms102_failed |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name            | Internal Code |
+|:-----------:|:----------:|:---------:|------:|----------------------|:-------------:|
+|   032D920   |   09A8E60  | Save+1DF0 |     1 | LM_START             |      2C00     |
+|   032D920   |   09A8E60  | Save+1DF0 |     2 | LM_101_END           |      2C01     |
+|   032D920   |   09A8E60  | Save+1DF0 |     4 | LM_102_END           |      2C02     |
+|   032D920   |   09A8E60  | Save+1DF0 |     8 | LM_103_END_L         |      2C03     |
+|   032D920   |   09A8E60  | Save+1DF0 |    10 | LM_START_1           |      2C04     |
+|   032D921   |   09A8E61  | Save+1DF1 |     1 | LM_107_END           |      2C08     |
+|   032D921   |   09A8E61  | Save+1DF1 |     2 | LM_108_END           |      2C09     |
+|   032D921   |   09A8E61  | Save+1DF1 |     4 | LM_START_2           |      2C0A     |
+|   032D921   |   09A8E61  | Save+1DF1 |     8 | LM_201_END           |      2C0B     |
+|   032D921   |   09A8E61  | Save+1DF1 |    10 | LM_202_END           |      2C0C     |
+|   032D921   |   09A8E61  | Save+1DF1 |    20 | LM_203_END_L         |      2C0D     |
+|   032D921   |   09A8E61  | Save+1DF1 |    40 | LM_204_END           |      2C0E     |
+|   032D921   |   09A8E61  | Save+1DF1 |    80 | LM_205_END           |      2C0F     |
+|   032D922   |   09A8E62  | Save+1DF2 |     1 | LM_START_3           |      2C10     |
+|   032D922   |   09A8E62  | Save+1DF2 |     2 | LM_301_END           |      2C11     |
+|   032D922   |   09A8E62  | Save+1DF2 |     4 | LM_302_END_L         |      2C12     |
+|   032D922   |   09A8E62  | Save+1DF2 |     8 | LM_303_END           |      2C13     |
+|   032D922   |   09A8E62  | Save+1DF2 |    10 | LM_START_4           |      2C14     |
+|   032D922   |   09A8E62  | Save+1DF2 |    20 | LM_401_END           |      2C15     |
+|   032D922   |   09A8E62  | Save+1DF2 |    40 | LM_402_END           |      2C16     |
+|   032D922   |   09A8E62  | Save+1DF2 |    80 | LM_403_END           |      2C17     |
+|   032D923   |   09A8E63  | Save+1DF3 |     1 | LM_404_END           |      2C18     |
+|   032D923   |   09A8E63  | Save+1DF3 |     4 | LM_405_END           |      2C1A     |
+|   032D923   |   09A8E63  | Save+1DF3 |     8 | LM_406_END           |      2C1B     |
+|   032D923   |   09A8E63  | Save+1DF3 |    20 | LM_408_END           |      2C1D     |
+|   032D923   |   09A8E63  | Save+1DF3 |    80 | LM_START_5           |      2C1F     |
+|   032D924   |   09A8E64  | Save+1DF4 |     1 | LM_501_END           |      2C20     |
+|   032D924   |   09A8E64  | Save+1DF4 |     2 | LM_502_END_L         |      2C21     |
+|   032D924   |   09A8E64  | Save+1DF4 |     4 | LM_104_END_L         |      2C22     |
+|   032D924   |   09A8E64  | Save+1DF4 |     8 | LM_105_END           |      2C23     |
+|   032D924   |   09A8E64  | Save+1DF4 |    10 | LM_106_END_L         |      2C24     |
+|   032D924   |   09A8E64  | Save+1DF4 |    20 | LM_109_END           |      2C25     |
+|   032D924   |   09A8E64  | Save+1DF4 |    40 | LM_GET_ITEM_2        |      2C26     |
+|   032D924   |   09A8E64  | Save+1DF4 |    80 | LM_GET_ITEM_3        |      2C27     |
+|   032D925   |   09A8E65  | Save+1DF5 |     1 | LM_GET_ITEM_4        |      2C28     |
+|   032D925   |   09A8E65  | Save+1DF5 |     2 | LM_407_END           |      2C29     |
+|   032D925   |   09A8E65  | Save+1DF5 |     4 | LM_409_END_L         |      2C2A     |
+|   032D925   |   09A8E65  | Save+1DF5 |     8 | LM_410_END           |      2C2B     |
+|   032D925   |   09A8E65  | Save+1DF5 |    10 | LM_411_END           |      2C2C     |
+|   032D925   |   09A8E65  | Save+1DF5 |    20 | LM_GET_ITEM_5        |      2C2D     |
+|   032D925   |   09A8E65  | Save+1DF5 |    40 | LM_INIT              |      2C2E     |
+|   032D925   |   09A8E65  | Save+1DF5 |    80 | LM_SCENARIO_1_START  |      2C2F     |
+|   032D926   |   09A8E66  | Save+1DF6 |     1 | LM_SCENARIO_1_OPEN   |      2C30     |
+|   032D926   |   09A8E66  | Save+1DF6 |     2 | LM_SCENARIO_1_END    |      2C31     |
+|   032D926   |   09A8E66  | Save+1DF6 |     4 | LM_SCENARIO_2_START  |      2C32     |
+|   032D926   |   09A8E66  | Save+1DF6 |     8 | LM_SCENARIO_2_OPEN   |      2C33     |
+|   032D926   |   09A8E66  | Save+1DF6 |    10 | LM_SCENARIO_2_END    |      2C34     |
+|   032D926   |   09A8E66  | Save+1DF6 |    20 | LM_SCENARIO_3_START  |      2C35     |
+|   032D926   |   09A8E66  | Save+1DF6 |    40 | LM_SCENARIO_3_OPEN   |      2C36     |
+|   032D926   |   09A8E66  | Save+1DF6 |    80 | LM_SCENARIO_3_END    |      2C37     |
+|   032D927   |   09A8E67  | Save+1DF7 |     1 | LM_SCENARIO_4_START  |      2C38     |
+|   032D927   |   09A8E67  | Save+1DF7 |     2 | LM_SCENARIO_4_OPEN   |      2C39     |
+|   032D927   |   09A8E67  | Save+1DF7 |     4 | LM_SCENARIO_4_END    |      2C3A     |
+|   032D927   |   09A8E67  | Save+1DF7 |     8 | LM_SCENARIO_5_START  |      2C3B     |
+|   032D927   |   09A8E67  | Save+1DF7 |    10 | LM_SCENARIO_5_OPEN   |      2C3C     |
+|   032D927   |   09A8E67  | Save+1DF7 |    20 | LM_SCENARIO_5_END    |      2C3D     |
+|   032D927   |   09A8E67  | Save+1DF7 |    40 | LM_lm04_ms103_failed |      2C3E     |
+|   032D927   |   09A8E67  | Save+1DF7 |    80 | LM_lm01_ms201_failed |      2C3F     |
+|   032D928   |   09A8E68  | Save+1DF8 |     1 | LM_lm03_ms301_failed |      2C40     |
+|   032D928   |   09A8E68  | Save+1DF8 |     2 | LM_lm09_ms401_failed |      2C41     |
+|   032D928   |   09A8E68  | Save+1DF8 |     4 | LM_lm04_ms501_failed |      2C42     |
+|   032D928   |   09A8E68  | Save+1DF8 |     8 | LM_lm04_ms103_FREE   |      2C43     |
+|   032D928   |   09A8E68  | Save+1DF8 |    10 | LM_lm01_ms201_FREE   |      2C44     |
+|   032D928   |   09A8E68  | Save+1DF8 |    20 | LM_lm03_ms301_FREE   |      2C45     |
+|   032D928   |   09A8E68  | Save+1DF8 |    40 | LM_lm09_ms401_FREE   |      2C46     |
+|   032D928   |   09A8E68  | Save+1DF8 |    80 | LM_lm04_ms501_FREE   |      2C47     |
+|   032D929   |   09A8E69  | Save+1DF9 |     1 | LM_lm02_ms102_failed |      2C48     |
 
 # Disney Castle
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name            |
-|:-----------:|:----------:|:---------:|------:|----------------------|
-|   032D940   |   09A8E80  | Save+1E10 |     1 | DC_DC_OPEN_L         |
-|   032D940   |   09A8E80  | Save+1E10 |     2 | DC_START             |
-|   032D940   |   09A8E80  | Save+1E10 |     4 | DC_102_END           |
-|   032D940   |   09A8E80  | Save+1E10 |     8 | DC_103_END           |
-|   032D940   |   09A8E80  | Save+1E10 |    10 | DC_104_END           |
-|   032D940   |   09A8E80  | Save+1E10 |    20 | DC_MINNIE_CANCEL     |
-|   032D940   |   09A8E80  | Save+1E10 |    40 | DC_105_END           |
-|   032D941   |   09A8E81  | Save+1E11 |     1 | DC_106_END           |
-|   032D941   |   09A8E81  | Save+1E11 |     2 | DC_107_END_L         |
-|   032D941   |   09A8E81  | Save+1E11 |     4 | DC_108_END           |
-|   032D941   |   09A8E81  | Save+1E11 |     8 | DC_SCENARIO_1_OPEN   |
-|   032D941   |   09A8E81  | Save+1E11 |    10 | DC_109_END           |
-|   032D941   |   09A8E81  | Save+1E11 |    20 | DC_110_END           |
-|   032D941   |   09A8E81  | Save+1E11 |    40 | DC_WI_CLEAR          |
-|   032D941   |   09A8E81  | Save+1E11 |    80 | DC_111_END           |
-|   032D942   |   09A8E82  | Save+1E12 |     1 | DC_SCENARIO_1_START  |
-|   032D942   |   09A8E82  | Save+1E12 |     2 | DC_HB_MERLIN_MEET    |
-|   032D942   |   09A8E82  | Save+1E12 |     4 | DC_SCENARIO_1_END    |
-|   032D942   |   09A8E82  | Save+1E12 |     8 | DC_INIT              |
-|   032D943   |   09A8E83  | Save+1E13 |    20 | DC_MINNIE_GET        |
-|   032D943   |   09A8E83  | Save+1E13 |    40 | DC_105_OUT           |
-|   032D943   |   09A8E83  | Save+1E13 |    80 | DC_FM_NAZO_ON        |
-|   032D944   |   09A8E84  | Save+1E14 |     2 | DC_FM_NAZO_BTL_READY |
-|   032D944   |   09A8E84  | Save+1E14 |     4 | DC_FM_NAZO_BTL_CLEAR |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name            | Internal Code |
+|:-----------:|:----------:|:---------:|------:|----------------------|:-------------:|
+|   032D940   |   09A8E80  | Save+1E10 |     1 | DC_DC_OPEN_L         |      3000     |
+|   032D940   |   09A8E80  | Save+1E10 |     2 | DC_START             |      3001     |
+|   032D940   |   09A8E80  | Save+1E10 |     4 | DC_102_END           |      3002     |
+|   032D940   |   09A8E80  | Save+1E10 |     8 | DC_103_END           |      3003     |
+|   032D940   |   09A8E80  | Save+1E10 |    10 | DC_104_END           |      3004     |
+|   032D940   |   09A8E80  | Save+1E10 |    20 | DC_MINNIE_CANCEL     |      3005     |
+|   032D940   |   09A8E80  | Save+1E10 |    40 | DC_105_END           |      3006     |
+|   032D941   |   09A8E81  | Save+1E11 |     1 | DC_106_END           |      3008     |
+|   032D941   |   09A8E81  | Save+1E11 |     2 | DC_107_END_L         |      3009     |
+|   032D941   |   09A8E81  | Save+1E11 |     4 | DC_108_END           |      300A     |
+|   032D941   |   09A8E81  | Save+1E11 |     8 | DC_SCENARIO_1_OPEN   |      300B     |
+|   032D941   |   09A8E81  | Save+1E11 |    10 | DC_109_END           |      300C     |
+|   032D941   |   09A8E81  | Save+1E11 |    20 | DC_110_END           |      300D     |
+|   032D941   |   09A8E81  | Save+1E11 |    40 | DC_WI_CLEAR          |      300E     |
+|   032D941   |   09A8E81  | Save+1E11 |    80 | DC_111_END           |      300F     |
+|   032D942   |   09A8E82  | Save+1E12 |     1 | DC_SCENARIO_1_START  |      3010     |
+|   032D942   |   09A8E82  | Save+1E12 |     2 | DC_HB_MERLIN_MEET    |      3011     |
+|   032D942   |   09A8E82  | Save+1E12 |     4 | DC_SCENARIO_1_END    |      3012     |
+|   032D942   |   09A8E82  | Save+1E12 |     8 | DC_INIT              |      3013     |
+|   032D943   |   09A8E83  | Save+1E13 |    20 | DC_MINNIE_GET        |      301D     |
+|   032D943   |   09A8E83  | Save+1E13 |    40 | DC_105_OUT           |      301E     |
+|   032D943   |   09A8E83  | Save+1E13 |    80 | DC_FM_NAZO_ON        |      301F     |
+|   032D944   |   09A8E84  | Save+1E14 |     2 | DC_FM_NAZO_BTL_READY |      3021     |
+|   032D944   |   09A8E84  | Save+1E14 |     4 | DC_FM_NAZO_BTL_CLEAR |      3022     |
 
 # Timeless River (Steamboat Willie)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name               |
-|:-----------:|:----------:|:---------:|------:|-------------------------|
-|   032D960   |   09A8EA0  | Save+1E30 |     1 | WI_START                |
-|   032D960   |   09A8EA0  | Save+1E30 |     2 | WI_101_END              |
-|   032D960   |   09A8EA0  | Save+1E30 |     4 | WI_102_END              |
-|   032D960   |   09A8EA0  | Save+1E30 |     8 | WI_103_END_L            |
-|   032D960   |   09A8EA0  | Save+1E30 |    10 | WI_104_END              |
-|   032D960   |   09A8EA0  | Save+1E30 |    40 | WI_106_END_L            |
-|   032D961   |   09A8EA1  | Save+1E31 |     1 | WI_108_END_L            |
-|   032D961   |   09A8EA1  | Save+1E31 |     4 | WI_110_END_L            |
-|   032D961   |   09A8EA1  | Save+1E31 |    10 | WI_112_END_L            |
-|   032D961   |   09A8EA1  | Save+1E31 |    20 | WI_VISION_1_END_L       |
-|   032D961   |   09A8EA1  | Save+1E31 |    40 | WI_VISION_2_END_L       |
-|   032D961   |   09A8EA1  | Save+1E31 |    80 | WI_VISION_3_END_L       |
-|   032D962   |   09A8EA2  | Save+1E32 |     1 | WI_VISION_4_END_L       |
-|   032D962   |   09A8EA2  | Save+1E32 |     2 | WI_113_END              |
-|   032D962   |   09A8EA2  | Save+1E32 |     4 | WI_114_END              |
-|   032D962   |   09A8EA2  | Save+1E32 |     8 | WI_115_END              |
-|   032D962   |   09A8EA2  | Save+1E32 |    10 | WI_116_END              |
-|   032D962   |   09A8EA2  | Save+1E32 |    20 | WI_117_END              |
-|   032D962   |   09A8EA2  | Save+1E32 |    40 | WI_118_END_L            |
-|   032D962   |   09A8EA2  | Save+1E32 |    80 | WI_118_OUT              |
-|   032D963   |   09A8EA3  | Save+1E33 |     1 | WI_119_END              |
-|   032D963   |   09A8EA3  | Save+1E33 |     2 | WI_120_END_L            |
-|   032D963   |   09A8EA3  | Save+1E33 |     4 | WI_121_END              |
-|   032D963   |   09A8EA3  | Save+1E33 |     8 | WI_122_END              |
-|   032D963   |   09A8EA3  | Save+1E33 |    10 | WI_105_END_A            |
-|   032D963   |   09A8EA3  | Save+1E33 |    20 | WI_105_END_B            |
-|   032D963   |   09A8EA3  | Save+1E33 |    40 | WI_107_END_A            |
-|   032D963   |   09A8EA3  | Save+1E33 |    80 | WI_107_END_B            |
-|   032D964   |   09A8EA4  | Save+1E34 |     1 | WI_109_END_A            |
-|   032D964   |   09A8EA4  | Save+1E34 |     2 | WI_109_END_B            |
-|   032D964   |   09A8EA4  | Save+1E34 |     4 | WI_111_END_A            |
-|   032D964   |   09A8EA4  | Save+1E34 |     8 | WI_111_END_B            |
-|   032D964   |   09A8EA4  | Save+1E34 |    10 | WI_INIT                 |
-|   032D964   |   09A8EA4  | Save+1E34 |    20 | WI_SCENARIO_1_OPEN      |
-|   032D964   |   09A8EA4  | Save+1E34 |    40 | WI_SCENARIO_1_START     |
-|   032D964   |   09A8EA4  | Save+1E34 |    80 | WI_SCENARIO_1_END       |
-|   032D965   |   09A8EA5  | Save+1E35 |     1 | WI_START2               |
-|   032D965   |   09A8EA5  | Save+1E35 |     2 | WI_SCENARIO_2_OPEN      |
-|   032D965   |   09A8EA5  | Save+1E35 |     4 | WI_FM_KINOKO_MAR_PLAYED |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name               | Internal Code |
+|:-----------:|:----------:|:---------:|------:|-------------------------|:-------------:|
+|   032D960   |   09A8EA0  | Save+1E30 |     1 | WI_START                |      3400     |
+|   032D960   |   09A8EA0  | Save+1E30 |     2 | WI_101_END              |      3401     |
+|   032D960   |   09A8EA0  | Save+1E30 |     4 | WI_102_END              |      3402     |
+|   032D960   |   09A8EA0  | Save+1E30 |     8 | WI_103_END_L            |      3403     |
+|   032D960   |   09A8EA0  | Save+1E30 |    10 | WI_104_END              |      3404     |
+|   032D960   |   09A8EA0  | Save+1E30 |    40 | WI_106_END_L            |      3406     |
+|   032D961   |   09A8EA1  | Save+1E31 |     1 | WI_108_END_L            |      3408     |
+|   032D961   |   09A8EA1  | Save+1E31 |     4 | WI_110_END_L            |      340A     |
+|   032D961   |   09A8EA1  | Save+1E31 |    10 | WI_112_END_L            |      340C     |
+|   032D961   |   09A8EA1  | Save+1E31 |    20 | WI_VISION_1_END_L       |      340D     |
+|   032D961   |   09A8EA1  | Save+1E31 |    40 | WI_VISION_2_END_L       |      340E     |
+|   032D961   |   09A8EA1  | Save+1E31 |    80 | WI_VISION_3_END_L       |      340F     |
+|   032D962   |   09A8EA2  | Save+1E32 |     1 | WI_VISION_4_END_L       |      3410     |
+|   032D962   |   09A8EA2  | Save+1E32 |     2 | WI_113_END              |      3411     |
+|   032D962   |   09A8EA2  | Save+1E32 |     4 | WI_114_END              |      3412     |
+|   032D962   |   09A8EA2  | Save+1E32 |     8 | WI_115_END              |      3413     |
+|   032D962   |   09A8EA2  | Save+1E32 |    10 | WI_116_END              |      3414     |
+|   032D962   |   09A8EA2  | Save+1E32 |    20 | WI_117_END              |      3415     |
+|   032D962   |   09A8EA2  | Save+1E32 |    40 | WI_118_END_L            |      3416     |
+|   032D962   |   09A8EA2  | Save+1E32 |    80 | WI_118_OUT              |      3417     |
+|   032D963   |   09A8EA3  | Save+1E33 |     1 | WI_119_END              |      3418     |
+|   032D963   |   09A8EA3  | Save+1E33 |     2 | WI_120_END_L            |      3419     |
+|   032D963   |   09A8EA3  | Save+1E33 |     4 | WI_121_END              |      341A     |
+|   032D963   |   09A8EA3  | Save+1E33 |     8 | WI_122_END              |      341B     |
+|   032D963   |   09A8EA3  | Save+1E33 |    10 | WI_105_END_A            |      341C     |
+|   032D963   |   09A8EA3  | Save+1E33 |    20 | WI_105_END_B            |      341D     |
+|   032D963   |   09A8EA3  | Save+1E33 |    40 | WI_107_END_A            |      341E     |
+|   032D963   |   09A8EA3  | Save+1E33 |    80 | WI_107_END_B            |      341F     |
+|   032D964   |   09A8EA4  | Save+1E34 |     1 | WI_109_END_A            |      3420     |
+|   032D964   |   09A8EA4  | Save+1E34 |     2 | WI_109_END_B            |      3421     |
+|   032D964   |   09A8EA4  | Save+1E34 |     4 | WI_111_END_A            |      3422     |
+|   032D964   |   09A8EA4  | Save+1E34 |     8 | WI_111_END_B            |      3423     |
+|   032D964   |   09A8EA4  | Save+1E34 |    10 | WI_INIT                 |      3424     |
+|   032D964   |   09A8EA4  | Save+1E34 |    20 | WI_SCENARIO_1_OPEN      |      3425     |
+|   032D964   |   09A8EA4  | Save+1E34 |    40 | WI_SCENARIO_1_START     |      3426     |
+|   032D964   |   09A8EA4  | Save+1E34 |    80 | WI_SCENARIO_1_END       |      3427     |
+|   032D965   |   09A8EA5  | Save+1E35 |     1 | WI_START2               |      3428     |
+|   032D965   |   09A8EA5  | Save+1E35 |     2 | WI_SCENARIO_2_OPEN      |      3429     |
+|   032D965   |   09A8EA5  | Save+1E35 |     4 | WI_FM_KINOKO_MAR_PLAYED |      342A     |
 
 # Halloween Town (Nightmare Before Christmas)
 
-PS2 Address|PC Address|Anchor|Value|Flag Name
-:--:|:--:|:--:|---:|---
-032D980|09A8EC0|Save+1E50|    1 | NM_START                                       |
-032D980|09A8EC0|Save+1E50|    2 | NM_START2                                      |
-032D980|09A8EC0|Save+1E50|    4 | NM_102_END                                     |
-032D980|09A8EC0|Save+1E50|    8 | NM_103_END                                     |
-032D980|09A8EC0|Save+1E50|   10 | NM_104_END                                     |
-032D980|09A8EC0|Save+1E50|   20 | NM_105_END                                     |
-032D980|09A8EC0|Save+1E50|   40 | NM_nm00_ms101                                  |
-032D980|09A8EC0|Save+1E50|   80 | NM_107_END                                     |
-032D981|09A8EC1|Save+1E51|    1 | NM_108_END                                     |
-032D981|09A8EC1|Save+1E51|    2 | NM_109_END                                     |
-032D981|09A8EC1|Save+1E51|    4 | NM_110_END                                     |
-032D981|09A8EC1|Save+1E51|    8 | NM_111_END                                     |
-032D981|09A8EC1|Save+1E51|   10 | NM_201_END                                     |
-032D981|09A8EC1|Save+1E51|   20 | NM_113_END                                     |
-032D981|09A8EC1|Save+1E51|   40 | NM_114_END                                     |
-032D981|09A8EC1|Save+1E51|   80 | NM_115_END                                     |
-032D982|09A8EC2|Save+1E52|    1 | NM_NM_EVENT_116                                |
-032D982|09A8EC2|Save+1E52|    2 | NM_117_END                                     |
-032D982|09A8EC2|Save+1E52|    4 | NM_118_END                                     |
-032D982|09A8EC2|Save+1E52|    8 | NM_nm03_ms103                                  |
-032D982|09A8EC2|Save+1E52|   10 | NM_NM_EVENT_120                                |
-032D982|09A8EC2|Save+1E52|   20 | NM_121_END                                     |
-032D982|09A8EC2|Save+1E52|   40 | NM_NM_EVENT_122                                |
-032D982|09A8EC2|Save+1E52|   80 | NM_123_END                                     |
-032D983|09A8EC3|Save+1E53|    1 | NM_124_END                                     |
-032D983|09A8EC3|Save+1E53|    2 | NM_nm09_ms104                                  |
-032D983|09A8EC3|Save+1E53|    4 | NM_126_END                                     |
-032D983|09A8EC3|Save+1E53|    8 | NM_nm06_ms102                                  |
-032D983|09A8EC3|Save+1E53|   10 | NM_101_END                                     |
-032D983|09A8EC3|Save+1E53|   20 | NM_108_OUT                                     |
-032D984|09A8EC4|Save+1E54|    1 | NM_117_OUT                                     |
-032D984|09A8EC4|Save+1E54|    2 | NM_202_END                                     |
-032D984|09A8EC4|Save+1E54|    4 | NM_121_OUT                                     |
-032D984|09A8EC4|Save+1E54|    8 | NM_203_END                                     |
-032D984|09A8EC4|Save+1E54|   10 | NM_204_END                                     |
-032D984|09A8EC4|Save+1E54|   20 | NM_205_END                                     |
-032D984|09A8EC4|Save+1E54|   40 | NM_nm10_ms201                                  |
-032D984|09A8EC4|Save+1E54|   80 | NM_207_END                                     |
-032D985|09A8EC5|Save+1E55|    1 | NM_208_END                                     |
-032D985|09A8EC5|Save+1E55|    2 | NM_nm00_ms202                                  |
-032D985|09A8EC5|Save+1E55|    4 | NM_210_END                                     |
-032D985|09A8EC5|Save+1E55|    8 | NM_211_END                                     |
-032D985|09A8EC5|Save+1E55|   10 | NM_nm10_ms203                                  |
-032D985|09A8EC5|Save+1E55|   20 | NM_213_END                                     |
-032D985|09A8EC5|Save+1E55|   40 | NM_214_END                                     |
-032D985|09A8EC5|Save+1E55|   80 | NM_215_END                                     |
-032D986|09A8EC6|Save+1E56|    1 | NM_nm07_ms204                                  |
-032D986|09A8EC6|Save+1E56|    2 | NM_217_END                                     |
-032D986|09A8EC6|Save+1E56|    4 | NM_NM_EVENT_214                                |
-032D986|09A8EC6|Save+1E56|    8 | NM_INIT                                        |
-032D986|09A8EC6|Save+1E56|   10 | NM_SCENARIO_1_END                              |
-032D986|09A8EC6|Save+1E56|   20 | NM_SCENARIO_2_OPEN                             |
-032D986|09A8EC6|Save+1E56|   40 | NM_SCENARIO_2_START                            |
-032D986|09A8EC6|Save+1E56|   80 | NM_SCENARIO_2_END                              |
-032D987|09A8EC7|Save+1E57|    1 | NM_SCENARIO_1_OPEN                             |
-032D987|09A8EC7|Save+1E57|    2 | NM_SCENARIO_1_START                            |
-032D987|09A8EC7|Save+1E57|    4 | NM_SANTA_START                                 |
-032D987|09A8EC7|Save+1E57|   10 | NM_112_OUT                                     |
-032D987|09A8EC7|Save+1E57|   20 | NM_NM_EVENT_122_OUT                            |
-032D987|09A8EC7|Save+1E57|   40 | NM_NM_EVENT_122_IN                             |
-032D987|09A8EC7|Save+1E57|   80 | NM_FM_KINOKO_XIG_PLAYED                        |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name               | Internal Code |
+|:-----------:|:----------:|:---------:|------:|-------------------------|:-------------:|
+|   032D980   |   09A8EC0  | Save+1E50 |     1 | NM_START                |      3800     |
+|   032D980   |   09A8EC0  | Save+1E50 |     2 | NM_START2               |      3801     |
+|   032D980   |   09A8EC0  | Save+1E50 |     4 | NM_102_END              |      3802     |
+|   032D980   |   09A8EC0  | Save+1E50 |     8 | NM_103_END              |      3803     |
+|   032D980   |   09A8EC0  | Save+1E50 |    10 | NM_104_END              |      3804     |
+|   032D980   |   09A8EC0  | Save+1E50 |    20 | NM_105_END              |      3805     |
+|   032D980   |   09A8EC0  | Save+1E50 |    40 | NM_nm00_ms101           |      3806     |
+|   032D980   |   09A8EC0  | Save+1E50 |    80 | NM_107_END              |      3807     |
+|   032D981   |   09A8EC1  | Save+1E51 |     1 | NM_108_END              |      3808     |
+|   032D981   |   09A8EC1  | Save+1E51 |     2 | NM_109_END              |      3809     |
+|   032D981   |   09A8EC1  | Save+1E51 |     4 | NM_110_END              |      380A     |
+|   032D981   |   09A8EC1  | Save+1E51 |     8 | NM_111_END              |      380B     |
+|   032D981   |   09A8EC1  | Save+1E51 |    10 | NM_201_END              |      380C     |
+|   032D981   |   09A8EC1  | Save+1E51 |    20 | NM_113_END              |      380D     |
+|   032D981   |   09A8EC1  | Save+1E51 |    40 | NM_114_END              |      380E     |
+|   032D981   |   09A8EC1  | Save+1E51 |    80 | NM_115_END              |      380F     |
+|   032D982   |   09A8EC2  | Save+1E52 |     1 | NM_NM_EVENT_116         |      3810     |
+|   032D982   |   09A8EC2  | Save+1E52 |     2 | NM_117_END              |      3811     |
+|   032D982   |   09A8EC2  | Save+1E52 |     4 | NM_118_END              |      3812     |
+|   032D982   |   09A8EC2  | Save+1E52 |     8 | NM_nm03_ms103           |      3813     |
+|   032D982   |   09A8EC2  | Save+1E52 |    10 | NM_NM_EVENT_120         |      3814     |
+|   032D982   |   09A8EC2  | Save+1E52 |    20 | NM_121_END              |      3815     |
+|   032D982   |   09A8EC2  | Save+1E52 |    40 | NM_NM_EVENT_122         |      3816     |
+|   032D982   |   09A8EC2  | Save+1E52 |    80 | NM_123_END              |      3817     |
+|   032D983   |   09A8EC3  | Save+1E53 |     1 | NM_124_END              |      3818     |
+|   032D983   |   09A8EC3  | Save+1E53 |     2 | NM_nm09_ms104           |      3819     |
+|   032D983   |   09A8EC3  | Save+1E53 |     4 | NM_126_END              |      381A     |
+|   032D983   |   09A8EC3  | Save+1E53 |     8 | NM_nm06_ms102           |      381B     |
+|   032D983   |   09A8EC3  | Save+1E53 |    10 | NM_101_END              |      381C     |
+|   032D983   |   09A8EC3  | Save+1E53 |    20 | NM_108_OUT              |      381D     |
+|   032D984   |   09A8EC4  | Save+1E54 |     1 | NM_117_OUT              |      3820     |
+|   032D984   |   09A8EC4  | Save+1E54 |     2 | NM_202_END              |      3821     |
+|   032D984   |   09A8EC4  | Save+1E54 |     4 | NM_121_OUT              |      3822     |
+|   032D984   |   09A8EC4  | Save+1E54 |     8 | NM_203_END              |      3823     |
+|   032D984   |   09A8EC4  | Save+1E54 |    10 | NM_204_END              |      3824     |
+|   032D984   |   09A8EC4  | Save+1E54 |    20 | NM_205_END              |      3825     |
+|   032D984   |   09A8EC4  | Save+1E54 |    40 | NM_nm10_ms201           |      3826     |
+|   032D984   |   09A8EC4  | Save+1E54 |    80 | NM_207_END              |      3827     |
+|   032D985   |   09A8EC5  | Save+1E55 |     1 | NM_208_END              |      3828     |
+|   032D985   |   09A8EC5  | Save+1E55 |     2 | NM_nm00_ms202           |      3829     |
+|   032D985   |   09A8EC5  | Save+1E55 |     4 | NM_210_END              |      382A     |
+|   032D985   |   09A8EC5  | Save+1E55 |     8 | NM_211_END              |      382B     |
+|   032D985   |   09A8EC5  | Save+1E55 |    10 | NM_nm10_ms203           |      382C     |
+|   032D985   |   09A8EC5  | Save+1E55 |    20 | NM_213_END              |      382D     |
+|   032D985   |   09A8EC5  | Save+1E55 |    40 | NM_214_END              |      382E     |
+|   032D985   |   09A8EC5  | Save+1E55 |    80 | NM_215_END              |      382F     |
+|   032D986   |   09A8EC6  | Save+1E56 |     1 | NM_nm07_ms204           |      3830     |
+|   032D986   |   09A8EC6  | Save+1E56 |     2 | NM_217_END              |      3831     |
+|   032D986   |   09A8EC6  | Save+1E56 |     4 | NM_NM_EVENT_214         |      3832     |
+|   032D986   |   09A8EC6  | Save+1E56 |     8 | NM_INIT                 |      3833     |
+|   032D986   |   09A8EC6  | Save+1E56 |    10 | NM_SCENARIO_1_END       |      3834     |
+|   032D986   |   09A8EC6  | Save+1E56 |    20 | NM_SCENARIO_2_OPEN      |      3835     |
+|   032D986   |   09A8EC6  | Save+1E56 |    40 | NM_SCENARIO_2_START     |      3836     |
+|   032D986   |   09A8EC6  | Save+1E56 |    80 | NM_SCENARIO_2_END       |      3837     |
+|   032D987   |   09A8EC7  | Save+1E57 |     1 | NM_SCENARIO_1_OPEN      |      3838     |
+|   032D987   |   09A8EC7  | Save+1E57 |     2 | NM_SCENARIO_1_START     |      3839     |
+|   032D987   |   09A8EC7  | Save+1E57 |     4 | NM_SANTA_START          |      383A     |
+|   032D987   |   09A8EC7  | Save+1E57 |    10 | NM_112_OUT              |      383C     |
+|   032D987   |   09A8EC7  | Save+1E57 |    20 | NM_NM_EVENT_122_OUT     |      383D     |
+|   032D987   |   09A8EC7  | Save+1E57 |    40 | NM_NM_EVENT_122_IN      |      383E     |
+|   032D987   |   09A8EC7  | Save+1E57 |    80 | NM_FM_KINOKO_XIG_PLAYED |      383F     |
 
 # World Map
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name          |
-|:-----------:|:----------:|:---------:|------:|--------------------|
-|   032D9A0   |   09A8EE0  | Save+1E70 |     1 | WM_TT8_CLEAR       |
-|   032D9A0   |   09A8EE0  | Save+1E70 |     2 | WM_HB1_CLEAR       |
-|   032D9A0   |   09A8EE0  | Save+1E70 |     4 | WM_MU1_CLEAR       |
-|   032D9A0   |   09A8EE0  | Save+1E70 |     8 | WM_BB1_CLEAR       |
-|   032D9A0   |   09A8EE0  | Save+1E70 |    10 | WM_EVENT_DC_DARK   |
-|   032D9A0   |   09A8EE0  | Save+1E70 |    20 | WM_EVENT_DC_OPEN   |
-|   032D9A0   |   09A8EE0  | Save+1E70 |    40 | WM_DC_CLEAR        |
-|   032D9A0   |   09A8EE0  | Save+1E70 |    80 | WM_CA1_CLEAR       |
-|   032D9A1   |   09A8EE1  | Save+1E71 |     1 | WM_NM1_CLEAR       |
-|   032D9A1   |   09A8EE1  | Save+1E71 |     2 | WM_AL1_CLEAR       |
-|   032D9A1   |   09A8EE1  | Save+1E71 |     4 | WM_EVENT_HB_BATTLE |
-|   032D9A1   |   09A8EE1  | Save+1E71 |     8 | WM_HB2_CLEAR       |
-|   032D9A1   |   09A8EE1  | Save+1E71 |    10 | WM_MU2_CLEAR       |
-|   032D9A1   |   09A8EE1  | Save+1E71 |    20 | WM_CA2_CLEAR       |
-|   032D9A1   |   09A8EE1  | Save+1E71 |    40 | WM_NM2_CLEAR       |
-|   032D9A1   |   09A8EE1  | Save+1E71 |    80 | WM_AL2_CLEAR       |
-|   032D9A2   |   09A8EE2  | Save+1E72 |     1 | WM_EVENT_EH_APPEAR |
-|   032D9A2   |   09A8EE2  | Save+1E72 |     2 | FA_EVENT_DC_DARK   |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name          | Internal Code |
+|:-----------:|:----------:|:---------:|------:|--------------------|:-------------:|
+|   032D9A0   |   09A8EE0  | Save+1E70 |     1 | WM_TT8_CLEAR       |      3C00     |
+|   032D9A0   |   09A8EE0  | Save+1E70 |     2 | WM_HB1_CLEAR       |      3C01     |
+|   032D9A0   |   09A8EE0  | Save+1E70 |     4 | WM_MU1_CLEAR       |      3C02     |
+|   032D9A0   |   09A8EE0  | Save+1E70 |     8 | WM_BB1_CLEAR       |      3C03     |
+|   032D9A0   |   09A8EE0  | Save+1E70 |    10 | WM_EVENT_DC_DARK   |      3C04     |
+|   032D9A0   |   09A8EE0  | Save+1E70 |    20 | WM_EVENT_DC_OPEN   |      3C05     |
+|   032D9A0   |   09A8EE0  | Save+1E70 |    40 | WM_DC_CLEAR        |      3C06     |
+|   032D9A0   |   09A8EE0  | Save+1E70 |    80 | WM_CA1_CLEAR       |      3C07     |
+|   032D9A1   |   09A8EE1  | Save+1E71 |     1 | WM_NM1_CLEAR       |      3C08     |
+|   032D9A1   |   09A8EE1  | Save+1E71 |     2 | WM_AL1_CLEAR       |      3C09     |
+|   032D9A1   |   09A8EE1  | Save+1E71 |     4 | WM_EVENT_HB_BATTLE |      3C0A     |
+|   032D9A1   |   09A8EE1  | Save+1E71 |     8 | WM_HB2_CLEAR       |      3C0B     |
+|   032D9A1   |   09A8EE1  | Save+1E71 |    10 | WM_MU2_CLEAR       |      3C0C     |
+|   032D9A1   |   09A8EE1  | Save+1E71 |    20 | WM_CA2_CLEAR       |      3C0D     |
+|   032D9A1   |   09A8EE1  | Save+1E71 |    40 | WM_NM2_CLEAR       |      3C0E     |
+|   032D9A1   |   09A8EE1  | Save+1E71 |    80 | WM_AL2_CLEAR       |      3C0F     |
+|   032D9A2   |   09A8EE2  | Save+1E72 |     1 | WM_EVENT_EH_APPEAR |      3C10     |
+|   032D9A2   |   09A8EE2  | Save+1E72 |     2 | FA_EVENT_DC_DARK   |      3C11     |
 
 # Port Royal (Pirates of the Carribean)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name               |
-|:-----------:|:----------:|:---------:|------:|-------------------------|
-|   032D9C0   |   09A8F00  | Save+1E90 |     1 | CA_START                |
-|   032D9C0   |   09A8F00  | Save+1E90 |     4 | CA_START2               |
-|   032D9C0   |   09A8F00  | Save+1E90 |    10 | CA_101_END              |
-|   032D9C0   |   09A8F00  | Save+1E90 |    20 | CA_102_END              |
-|   032D9C0   |   09A8F00  | Save+1E90 |    40 | CA_ca01_ms101           |
-|   032D9C0   |   09A8F00  | Save+1E90 |    80 | CA_ca01_ms102           |
-|   032D9C1   |   09A8F01  | Save+1E91 |     1 | CA_105_END              |
-|   032D9C1   |   09A8F01  | Save+1E91 |     2 | CA_ca02_ms103           |
-|   032D9C1   |   09A8F01  | Save+1E91 |     4 | CA_107_END              |
-|   032D9C1   |   09A8F01  | Save+1E91 |     8 | CA_109_END              |
-|   032D9C2   |   09A8F02  | Save+1E92 |     1 | CA_112_END              |
-|   032D9C2   |   09A8F02  | Save+1E92 |     2 | CA_ca_event_113         |
-|   032D9C2   |   09A8F02  | Save+1E92 |     4 | CA_114_END              |
-|   032D9C2   |   09A8F02  | Save+1E92 |     8 | CA_ca09_ms104           |
-|   032D9C2   |   09A8F02  | Save+1E92 |    10 | CA_116_END              |
-|   032D9C2   |   09A8F02  | Save+1E92 |    40 | CA_118_END              |
-|   032D9C2   |   09A8F02  | Save+1E92 |    80 | CA_119_END              |
-|   032D9C3   |   09A8F03  | Save+1E93 |     1 | CA_ca07_ms105           |
-|   032D9C3   |   09A8F03  | Save+1E93 |     2 | CA_121_END              |
-|   032D9C3   |   09A8F03  | Save+1E93 |     4 | CA_ca03_ms106           |
-|   032D9C3   |   09A8F03  | Save+1E93 |     8 | CA_126_END              |
-|   032D9C3   |   09A8F03  | Save+1E93 |    10 | CA_123_END              |
-|   032D9C3   |   09A8F03  | Save+1E93 |    20 | CA_ca10_ms107           |
-|   032D9C3   |   09A8F03  | Save+1E93 |    40 | CA_125_END              |
-|   032D9C3   |   09A8F03  | Save+1E93 |    80 | CA_201_END              |
-|   032D9C4   |   09A8F04  | Save+1E94 |     1 | CA_202_END              |
-|   032D9C4   |   09A8F04  | Save+1E94 |     2 | CA_203_END              |
-|   032D9C4   |   09A8F04  | Save+1E94 |     4 | CA_ca01_ms201           |
-|   032D9C4   |   09A8F04  | Save+1E94 |    10 | CA_205_END              |
-|   032D9C4   |   09A8F04  | Save+1E94 |    20 | CA_206_END              |
-|   032D9C4   |   09A8F04  | Save+1E94 |    40 | CA_207_END              |
-|   032D9C5   |   09A8F05  | Save+1E95 |     1 | CA_209_END              |
-|   032D9C5   |   09A8F05  | Save+1E95 |     2 | CA_210_END              |
-|   032D9C5   |   09A8F05  | Save+1E95 |     4 | CA_ca14_ms203           |
-|   032D9C5   |   09A8F05  | Save+1E95 |     8 | CA_212_END              |
-|   032D9C5   |   09A8F05  | Save+1E95 |    20 | CA_213_END              |
-|   032D9C5   |   09A8F05  | Save+1E95 |    40 | CA_214_END              |
-|   032D9C5   |   09A8F05  | Save+1E95 |    80 | CA_ca01_ms204           |
-|   032D9C6   |   09A8F06  | Save+1E96 |     1 | CA_216_END              |
-|   032D9C6   |   09A8F06  | Save+1E96 |     4 | CA_ca09_ms_ht           |
-|   032D9C6   |   09A8F06  | Save+1E96 |    10 | CA_ca10_ms_ht           |
-|   032D9C6   |   09A8F06  | Save+1E96 |    40 | CA_ca12_ms_ht           |
-|   032D9C7   |   09A8F07  | Save+1E97 |     1 | CA_ca13_ms_ht           |
-|   032D9C7   |   09A8F07  | Save+1E97 |     4 | CA_ca14_ms_ht           |
-|   032D9C7   |   09A8F07  | Save+1E97 |    10 | CA_ca15_ms_ht           |
-|   032D9C7   |   09A8F07  | Save+1E97 |    20 | CA_mission_success      |
-|   032D9C8   |   09A8F08  | Save+1E98 |     1 | CA_ca01_on              |
-|   032D9C8   |   09A8F08  | Save+1E98 |     4 | CA_ca08_on              |
-|   032D9C8   |   09A8F08  | Save+1E98 |     8 | CA_ca14_on              |
-|   032D9C8   |   09A8F08  | Save+1E98 |    10 | CA_EVENT_111            |
-|   032D9C8   |   09A8F08  | Save+1E98 |    20 | CA_EVENT_117            |
-|   032D9C8   |   09A8F08  | Save+1E98 |    80 | CA_EVENT_205            |
-|   032D9C9   |   09A8F09  | Save+1E99 |     2 | CA_ca16_on              |
-|   032D9C9   |   09A8F09  | Save+1E99 |     4 | CA_INIT                 |
-|   032D9C9   |   09A8F09  | Save+1E99 |     8 | CA_SCENARIO_1_OPEN      |
-|   032D9C9   |   09A8F09  | Save+1E99 |    10 | CA_SCENARIO_1_START     |
-|   032D9C9   |   09A8F09  | Save+1E99 |    20 | CA_SCENARIO_1_END       |
-|   032D9C9   |   09A8F09  | Save+1E99 |    40 | CA_SCENARIO_2_OPEN      |
-|   032D9C9   |   09A8F09  | Save+1E99 |    80 | CA_SCENARIO_2_START     |
-|   032D9CA   |   09A8F0A  | Save+1E9A |     1 | CA_SCENARIO_2_END       |
-|   032D9CA   |   09A8F0A  | Save+1E9A |     2 | CA_104_OUT              |
-|   032D9CB   |   09A8F0B  | Save+1E9B |     4 | CA_JACK01_START         |
-|   032D9CB   |   09A8F0B  | Save+1E9B |     8 | CA_JACK01_END           |
-|   032D9CB   |   09A8F0B  | Save+1E9B |    10 | CA_JACK02_START         |
-|   032D9CB   |   09A8F0B  | Save+1E9B |    20 | CA_JACK02_END           |
-|   032D9CB   |   09A8F0B  | Save+1E9B |    40 | CA_NO_JACK01_START      |
-|   032D9CB   |   09A8F0B  | Save+1E9B |    80 | CA_NO_JACK01_END        |
-|   032D9CC   |   09A8F0C  | Save+1E9C |     1 | CA_NO_JACK02_START      |
-|   032D9CC   |   09A8F0C  | Save+1E9C |     2 | CA_NO_JACK02_END        |
-|   032D9CC   |   09A8F0C  | Save+1E9C |     4 | CA_ca18_ms202           |
-|   032D9CC   |   09A8F0C  | Save+1E9C |     8 | CA_FM_COM_OBJ_OFF       |
-|   032D9CC   |   09A8F0C  | Save+1E9C |    10 | CA_FM_KINOKO_LUX_PLAYED |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name               | Internal Code |
+|:-----------:|:----------:|:---------:|------:|-------------------------|:-------------:|
+|   032D9C0   |   09A8F00  | Save+1E90 |     1 | CA_START                |      4000     |
+|   032D9C0   |   09A8F00  | Save+1E90 |     4 | CA_START2               |      4002     |
+|   032D9C0   |   09A8F00  | Save+1E90 |    10 | CA_101_END              |      4004     |
+|   032D9C0   |   09A8F00  | Save+1E90 |    20 | CA_102_END              |      4005     |
+|   032D9C0   |   09A8F00  | Save+1E90 |    40 | CA_ca01_ms101           |      4006     |
+|   032D9C0   |   09A8F00  | Save+1E90 |    80 | CA_ca01_ms102           |      4007     |
+|   032D9C1   |   09A8F01  | Save+1E91 |     1 | CA_105_END              |      4008     |
+|   032D9C1   |   09A8F01  | Save+1E91 |     2 | CA_ca02_ms103           |      4009     |
+|   032D9C1   |   09A8F01  | Save+1E91 |     4 | CA_107_END              |      400A     |
+|   032D9C1   |   09A8F01  | Save+1E91 |     8 | CA_109_END              |      400B     |
+|   032D9C2   |   09A8F02  | Save+1E92 |     1 | CA_112_END              |      4010     |
+|   032D9C2   |   09A8F02  | Save+1E92 |     2 | CA_ca_event_113         |      4011     |
+|   032D9C2   |   09A8F02  | Save+1E92 |     4 | CA_114_END              |      4012     |
+|   032D9C2   |   09A8F02  | Save+1E92 |     8 | CA_ca09_ms104           |      4013     |
+|   032D9C2   |   09A8F02  | Save+1E92 |    10 | CA_116_END              |      4014     |
+|   032D9C2   |   09A8F02  | Save+1E92 |    40 | CA_118_END              |      4016     |
+|   032D9C2   |   09A8F02  | Save+1E92 |    80 | CA_119_END              |      4017     |
+|   032D9C3   |   09A8F03  | Save+1E93 |     1 | CA_ca07_ms105           |      4018     |
+|   032D9C3   |   09A8F03  | Save+1E93 |     2 | CA_121_END              |      4019     |
+|   032D9C3   |   09A8F03  | Save+1E93 |     4 | CA_ca03_ms106           |      401A     |
+|   032D9C3   |   09A8F03  | Save+1E93 |     8 | CA_126_END              |      401B     |
+|   032D9C3   |   09A8F03  | Save+1E93 |    10 | CA_123_END              |      401C     |
+|   032D9C3   |   09A8F03  | Save+1E93 |    20 | CA_ca10_ms107           |      401D     |
+|   032D9C3   |   09A8F03  | Save+1E93 |    40 | CA_125_END              |      401E     |
+|   032D9C3   |   09A8F03  | Save+1E93 |    80 | CA_201_END              |      401F     |
+|   032D9C4   |   09A8F04  | Save+1E94 |     1 | CA_202_END              |      4020     |
+|   032D9C4   |   09A8F04  | Save+1E94 |     2 | CA_203_END              |      4021     |
+|   032D9C4   |   09A8F04  | Save+1E94 |     4 | CA_ca01_ms201           |      4022     |
+|   032D9C4   |   09A8F04  | Save+1E94 |    10 | CA_205_END              |      4024     |
+|   032D9C4   |   09A8F04  | Save+1E94 |    20 | CA_206_END              |      4025     |
+|   032D9C4   |   09A8F04  | Save+1E94 |    40 | CA_207_END              |      4026     |
+|   032D9C5   |   09A8F05  | Save+1E95 |     1 | CA_209_END              |      4028     |
+|   032D9C5   |   09A8F05  | Save+1E95 |     2 | CA_210_END              |      4029     |
+|   032D9C5   |   09A8F05  | Save+1E95 |     4 | CA_ca14_ms203           |      402A     |
+|   032D9C5   |   09A8F05  | Save+1E95 |     8 | CA_212_END              |      402B     |
+|   032D9C5   |   09A8F05  | Save+1E95 |    20 | CA_213_END              |      402D     |
+|   032D9C5   |   09A8F05  | Save+1E95 |    40 | CA_214_END              |      402E     |
+|   032D9C5   |   09A8F05  | Save+1E95 |    80 | CA_ca01_ms204           |      402F     |
+|   032D9C6   |   09A8F06  | Save+1E96 |     1 | CA_216_END              |      4030     |
+|   032D9C6   |   09A8F06  | Save+1E96 |     4 | CA_ca09_ms_ht           |      4032     |
+|   032D9C6   |   09A8F06  | Save+1E96 |    10 | CA_ca10_ms_ht           |      4034     |
+|   032D9C6   |   09A8F06  | Save+1E96 |    40 | CA_ca12_ms_ht           |      4036     |
+|   032D9C7   |   09A8F07  | Save+1E97 |     1 | CA_ca13_ms_ht           |      4038     |
+|   032D9C7   |   09A8F07  | Save+1E97 |     4 | CA_ca14_ms_ht           |      403A     |
+|   032D9C7   |   09A8F07  | Save+1E97 |    10 | CA_ca15_ms_ht           |      403C     |
+|   032D9C7   |   09A8F07  | Save+1E97 |    20 | CA_mission_success      |      403D     |
+|   032D9C8   |   09A8F08  | Save+1E98 |     1 | CA_ca01_on              |      4040     |
+|   032D9C8   |   09A8F08  | Save+1E98 |     4 | CA_ca08_on              |      4042     |
+|   032D9C8   |   09A8F08  | Save+1E98 |     8 | CA_ca14_on              |      4043     |
+|   032D9C8   |   09A8F08  | Save+1E98 |    10 | CA_EVENT_111            |      4044     |
+|   032D9C8   |   09A8F08  | Save+1E98 |    20 | CA_EVENT_117            |      4045     |
+|   032D9C8   |   09A8F08  | Save+1E98 |    80 | CA_EVENT_205            |      4047     |
+|   032D9C9   |   09A8F09  | Save+1E99 |     2 | CA_ca16_on              |      4049     |
+|   032D9C9   |   09A8F09  | Save+1E99 |     4 | CA_INIT                 |      404A     |
+|   032D9C9   |   09A8F09  | Save+1E99 |     8 | CA_SCENARIO_1_OPEN      |      404B     |
+|   032D9C9   |   09A8F09  | Save+1E99 |    10 | CA_SCENARIO_1_START     |      404C     |
+|   032D9C9   |   09A8F09  | Save+1E99 |    20 | CA_SCENARIO_1_END       |      404D     |
+|   032D9C9   |   09A8F09  | Save+1E99 |    40 | CA_SCENARIO_2_OPEN      |      404E     |
+|   032D9C9   |   09A8F09  | Save+1E99 |    80 | CA_SCENARIO_2_START     |      404F     |
+|   032D9CA   |   09A8F0A  | Save+1E9A |     1 | CA_SCENARIO_2_END       |      4050     |
+|   032D9CA   |   09A8F0A  | Save+1E9A |     2 | CA_104_OUT              |      4051     |
+|   032D9CB   |   09A8F0B  | Save+1E9B |     4 | CA_JACK01_START         |      405A     |
+|   032D9CB   |   09A8F0B  | Save+1E9B |     8 | CA_JACK01_END           |      405B     |
+|   032D9CB   |   09A8F0B  | Save+1E9B |    10 | CA_JACK02_START         |      405C     |
+|   032D9CB   |   09A8F0B  | Save+1E9B |    20 | CA_JACK02_END           |      405D     |
+|   032D9CB   |   09A8F0B  | Save+1E9B |    40 | CA_NO_JACK01_START      |      405E     |
+|   032D9CB   |   09A8F0B  | Save+1E9B |    80 | CA_NO_JACK01_END        |      405F     |
+|   032D9CC   |   09A8F0C  | Save+1E9C |     1 | CA_NO_JACK02_START      |      4060     |
+|   032D9CC   |   09A8F0C  | Save+1E9C |     2 | CA_NO_JACK02_END        |      4061     |
+|   032D9CC   |   09A8F0C  | Save+1E9C |     4 | CA_ca18_ms202           |      4062     |
+|   032D9CC   |   09A8F0C  | Save+1E9C |     8 | CA_FM_COM_OBJ_OFF       |      4063     |
+|   032D9CC   |   09A8F0C  | Save+1E9C |    10 | CA_FM_KINOKO_LUX_PLAYED |      4064     |
 
 # Space Paranoids (Tron)
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name           |
-|:-----------:|:----------:|:---------:|------:|---------------------|
-|   032D9E0   |   09A8F20  | Save+1EB0 |     1 | TR_START            |
-|   032D9E0   |   09A8F20  | Save+1EB0 |     2 | TR_101_END          |
-|   032D9E0   |   09A8F20  | Save+1EB0 |     4 | TR_102_END          |
-|   032D9E0   |   09A8F20  | Save+1EB0 |     8 | TR_103_END          |
-|   032D9E0   |   09A8F20  | Save+1EB0 |    10 | TR_104_END          |
-|   032D9E0   |   09A8F20  | Save+1EB0 |    20 | TR_105_END          |
-|   032D9E0   |   09A8F20  | Save+1EB0 |    40 | TR_tr01_ms101       |
-|   032D9E0   |   09A8F20  | Save+1EB0 |    80 | TR_107_END          |
-|   032D9E1   |   09A8F21  | Save+1EB1 |     2 | TR_108_END          |
-|   032D9E1   |   09A8F21  | Save+1EB1 |     4 | TR_109_END          |
-|   032D9E1   |   09A8F21  | Save+1EB1 |    10 | TR_110_END          |
-|   032D9E1   |   09A8F21  | Save+1EB1 |    20 | TR_111_END          |
-|   032D9E1   |   09A8F21  | Save+1EB1 |    40 | TR_tr03_ms103       |
-|   032D9E1   |   09A8F21  | Save+1EB1 |    80 | TR_113_END          |
-|   032D9E2   |   09A8F22  | Save+1EB2 |     1 | TR_114_END          |
-|   032D9E2   |   09A8F22  | Save+1EB2 |     2 | TR_tr04_ms104       |
-|   032D9E2   |   09A8F22  | Save+1EB2 |     4 | TR_116_END          |
-|   032D9E2   |   09A8F22  | Save+1EB2 |     8 | TR_117_END          |
-|   032D9E2   |   09A8F22  | Save+1EB2 |    10 | TR_START2           |
-|   032D9E2   |   09A8F22  | Save+1EB2 |    20 | TR_201_END          |
-|   032D9E2   |   09A8F22  | Save+1EB2 |    40 | TR_202_END          |
-|   032D9E2   |   09A8F22  | Save+1EB2 |    80 | TR_203_END          |
-|   032D9E3   |   09A8F23  | Save+1EB3 |     1 | TR_tr02_ms210       |
-|   032D9E3   |   09A8F23  | Save+1EB3 |     2 | TR_204_END          |
-|   032D9E3   |   09A8F23  | Save+1EB3 |     4 | TR_205_END          |
-|   032D9E3   |   09A8F23  | Save+1EB3 |     8 | TR_tr04_ms202       |
-|   032D9E3   |   09A8F23  | Save+1EB3 |    10 | TR_206_END          |
-|   032D9E3   |   09A8F23  | Save+1EB3 |    20 | TR_207_END          |
-|   032D9E3   |   09A8F23  | Save+1EB3 |    40 | TR_208_END          |
-|   032D9E3   |   09A8F23  | Save+1EB3 |    80 | TR_tr07_ms203       |
-|   032D9E4   |   09A8F24  | Save+1EB4 |     1 | TR_209_END          |
-|   032D9E4   |   09A8F24  | Save+1EB4 |     2 | TR_210_END          |
-|   032D9E4   |   09A8F24  | Save+1EB4 |     4 | TR_tr09_ms204       |
-|   032D9E4   |   09A8F24  | Save+1EB4 |     8 | TR_tr09_ms205       |
-|   032D9E4   |   09A8F24  | Save+1EB4 |    10 | TR_hb_304_END       |
-|   032D9E4   |   09A8F24  | Save+1EB4 |    40 | TR_117_tr05_jump    |
-|   032D9E5   |   09A8F25  | Save+1EB5 |     1 | TR_hb_501_END       |
-|   032D9E5   |   09A8F25  | Save+1EB5 |     2 | TR_hb_502_END       |
-|   032D9E5   |   09A8F25  | Save+1EB5 |     4 | TR_503_END          |
-|   032D9E5   |   09A8F25  | Save+1EB5 |     8 | TR_tr02_ms102a      |
-|   032D9E5   |   09A8F25  | Save+1EB5 |    10 | TR_tr02_ms102b      |
-|   032D9E5   |   09A8F25  | Save+1EB5 |    20 | TR_INIT             |
-|   032D9E5   |   09A8F25  | Save+1EB5 |    40 | TR_SCENARIO_1_OPEN  |
-|   032D9E5   |   09A8F25  | Save+1EB5 |    80 | TR_SCENARIO_1_START |
-|   032D9E6   |   09A8F26  | Save+1EB6 |     1 | TR_SCENARIO_1_END   |
-|   032D9E6   |   09A8F26  | Save+1EB6 |     2 | TR_SCENARIO_2_OPEN  |
-|   032D9E6   |   09A8F26  | Save+1EB6 |     4 | TR_SCENARIO_2_START |
-|   032D9E6   |   09A8F26  | Save+1EB6 |     8 | TR_SCENARIO_2_END   |
-|   032D9E6   |   09A8F26  | Save+1EB6 |    10 | TR_tr01_ms101_EXIT  |
-|   032D9E6   |   09A8F26  | Save+1EB6 |    40 | TR_RTN_ON           |
-|   032D9E6   |   09A8F26  | Save+1EB6 |    80 | TR_113_OUT          |
-|   032D9E7   |   09A8F27  | Save+1EB7 |     1 | TR_113_IN           |
-|   032D9E7   |   09A8F27  | Save+1EB7 |     4 | TR_HB05_HIDDEN_OFF  |
-|   032D9E7   |   09A8F27  | Save+1EB7 |     8 | TR_FRAG_OFF         |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name           | Internal Code |
+|:-----------:|:----------:|:---------:|------:|---------------------|:-------------:|
+|   032D9E0   |   09A8F20  | Save+1EB0 |     1 | TR_START            |      4400     |
+|   032D9E0   |   09A8F20  | Save+1EB0 |     2 | TR_101_END          |      4401     |
+|   032D9E0   |   09A8F20  | Save+1EB0 |     4 | TR_102_END          |      4402     |
+|   032D9E0   |   09A8F20  | Save+1EB0 |     8 | TR_103_END          |      4403     |
+|   032D9E0   |   09A8F20  | Save+1EB0 |    10 | TR_104_END          |      4404     |
+|   032D9E0   |   09A8F20  | Save+1EB0 |    20 | TR_105_END          |      4405     |
+|   032D9E0   |   09A8F20  | Save+1EB0 |    40 | TR_tr01_ms101       |      4406     |
+|   032D9E0   |   09A8F20  | Save+1EB0 |    80 | TR_107_END          |      4407     |
+|   032D9E1   |   09A8F21  | Save+1EB1 |     2 | TR_108_END          |      4409     |
+|   032D9E1   |   09A8F21  | Save+1EB1 |     4 | TR_109_END          |      440A     |
+|   032D9E1   |   09A8F21  | Save+1EB1 |    10 | TR_110_END          |      440C     |
+|   032D9E1   |   09A8F21  | Save+1EB1 |    20 | TR_111_END          |      440D     |
+|   032D9E1   |   09A8F21  | Save+1EB1 |    40 | TR_tr03_ms103       |      440E     |
+|   032D9E1   |   09A8F21  | Save+1EB1 |    80 | TR_113_END          |      440F     |
+|   032D9E2   |   09A8F22  | Save+1EB2 |     1 | TR_114_END          |      4410     |
+|   032D9E2   |   09A8F22  | Save+1EB2 |     2 | TR_tr04_ms104       |      4411     |
+|   032D9E2   |   09A8F22  | Save+1EB2 |     4 | TR_116_END          |      4412     |
+|   032D9E2   |   09A8F22  | Save+1EB2 |     8 | TR_117_END          |      4413     |
+|   032D9E2   |   09A8F22  | Save+1EB2 |    10 | TR_START2           |      4414     |
+|   032D9E2   |   09A8F22  | Save+1EB2 |    20 | TR_201_END          |      4415     |
+|   032D9E2   |   09A8F22  | Save+1EB2 |    40 | TR_202_END          |      4416     |
+|   032D9E2   |   09A8F22  | Save+1EB2 |    80 | TR_203_END          |      4417     |
+|   032D9E3   |   09A8F23  | Save+1EB3 |     1 | TR_tr02_ms210       |      4418     |
+|   032D9E3   |   09A8F23  | Save+1EB3 |     2 | TR_204_END          |      4419     |
+|   032D9E3   |   09A8F23  | Save+1EB3 |     4 | TR_205_END          |      441A     |
+|   032D9E3   |   09A8F23  | Save+1EB3 |     8 | TR_tr04_ms202       |      441B     |
+|   032D9E3   |   09A8F23  | Save+1EB3 |    10 | TR_206_END          |      441C     |
+|   032D9E3   |   09A8F23  | Save+1EB3 |    20 | TR_207_END          |      441D     |
+|   032D9E3   |   09A8F23  | Save+1EB3 |    40 | TR_208_END          |      441E     |
+|   032D9E3   |   09A8F23  | Save+1EB3 |    80 | TR_tr07_ms203       |      441F     |
+|   032D9E4   |   09A8F24  | Save+1EB4 |     1 | TR_209_END          |      4420     |
+|   032D9E4   |   09A8F24  | Save+1EB4 |     2 | TR_210_END          |      4421     |
+|   032D9E4   |   09A8F24  | Save+1EB4 |     4 | TR_tr09_ms204       |      4422     |
+|   032D9E4   |   09A8F24  | Save+1EB4 |     8 | TR_tr09_ms205       |      4423     |
+|   032D9E4   |   09A8F24  | Save+1EB4 |    10 | TR_hb_304_END       |      4424     |
+|   032D9E4   |   09A8F24  | Save+1EB4 |    40 | TR_117_tr05_jump    |      4426     |
+|   032D9E5   |   09A8F25  | Save+1EB5 |     1 | TR_hb_501_END       |      4428     |
+|   032D9E5   |   09A8F25  | Save+1EB5 |     2 | TR_hb_502_END       |      4429     |
+|   032D9E5   |   09A8F25  | Save+1EB5 |     4 | TR_503_END          |      442A     |
+|   032D9E5   |   09A8F25  | Save+1EB5 |     8 | TR_tr02_ms102a      |      442B     |
+|   032D9E5   |   09A8F25  | Save+1EB5 |    10 | TR_tr02_ms102b      |      442C     |
+|   032D9E5   |   09A8F25  | Save+1EB5 |    20 | TR_INIT             |      442D     |
+|   032D9E5   |   09A8F25  | Save+1EB5 |    40 | TR_SCENARIO_1_OPEN  |      442E     |
+|   032D9E5   |   09A8F25  | Save+1EB5 |    80 | TR_SCENARIO_1_START |      442F     |
+|   032D9E6   |   09A8F26  | Save+1EB6 |     1 | TR_SCENARIO_1_END   |      4430     |
+|   032D9E6   |   09A8F26  | Save+1EB6 |     2 | TR_SCENARIO_2_OPEN  |      4431     |
+|   032D9E6   |   09A8F26  | Save+1EB6 |     4 | TR_SCENARIO_2_START |      4432     |
+|   032D9E6   |   09A8F26  | Save+1EB6 |     8 | TR_SCENARIO_2_END   |      4433     |
+|   032D9E6   |   09A8F26  | Save+1EB6 |    10 | TR_tr01_ms101_EXIT  |      4434     |
+|   032D9E6   |   09A8F26  | Save+1EB6 |    40 | TR_RTN_ON           |      4436     |
+|   032D9E6   |   09A8F26  | Save+1EB6 |    80 | TR_113_OUT          |      4437     |
+|   032D9E7   |   09A8F27  | Save+1EB7 |     1 | TR_113_IN           |      4438     |
+|   032D9E7   |   09A8F27  | Save+1EB7 |     4 | TR_HB05_HIDDEN_OFF  |      443A     |
+|   032D9E7   |   09A8F27  | Save+1EB7 |     8 | TR_FRAG_OFF         |      443B     |
 
 # The World that Never Was
 
-| PS2 Address | PC Address |   Anchor  | Value | Flag Name               |
-|:-----------:|:----------:|:---------:|------:|-------------------------|
-|   032DA00   |   09A8F40  | Save+1ED0 |     1 | EH_START                |
-|   032DA00   |   09A8F40  | Save+1ED0 |    10 | EH_INIT                 |
-|   032DA00   |   09A8F40  | Save+1ED0 |    20 | EH_eh_event_101         |
-|   032DA00   |   09A8F40  | Save+1ED0 |    40 | EH_eh_event_102         |
-|   032DA00   |   09A8F40  | Save+1ED0 |    80 | EH_eh_event_103         |
-|   032DA01   |   09A8F41  | Save+1ED1 |     2 | EH_eh_event_105         |
-|   032DA01   |   09A8F41  | Save+1ED1 |     4 | EH_eh_event_106         |
-|   032DA01   |   09A8F41  | Save+1ED1 |     8 | EH_eh_event_107         |
-|   032DA01   |   09A8F41  | Save+1ED1 |    10 | EH_eh_event_108         |
-|   032DA01   |   09A8F41  | Save+1ED1 |    20 | EH_eh_event_109         |
-|   032DA01   |   09A8F41  | Save+1ED1 |    40 | EH_eh_event_110         |
-|   032DA01   |   09A8F41  | Save+1ED1 |    80 | EH_eh_event_111         |
-|   032DA02   |   09A8F42  | Save+1ED2 |     1 | EH_eh_event_112         |
-|   032DA02   |   09A8F42  | Save+1ED2 |     2 | EH_eh_event_113         |
-|   032DA02   |   09A8F42  | Save+1ED2 |     4 | EH_eh10_ms102           |
-|   032DA02   |   09A8F42  | Save+1ED2 |     8 | EH_eh_event_115         |
-|   032DA02   |   09A8F42  | Save+1ED2 |    10 | EH_eh_event_116         |
-|   032DA02   |   09A8F42  | Save+1ED2 |    20 | EH_eh_event_117         |
-|   032DA02   |   09A8F42  | Save+1ED2 |    40 | EH_eh_event_118         |
-|   032DA02   |   09A8F42  | Save+1ED2 |    80 | EH_eh14_ms103           |
-|   032DA03   |   09A8F43  | Save+1ED3 |     1 | EH_eh_event_120         |
-|   032DA03   |   09A8F43  | Save+1ED3 |     2 | EH_eh_event_121         |
-|   032DA03   |   09A8F43  | Save+1ED3 |     4 | EH_eh15_ms104           |
-|   032DA03   |   09A8F43  | Save+1ED3 |     8 | EH_eh_event_123         |
-|   032DA03   |   09A8F43  | Save+1ED3 |    10 | EH_eh_event_124         |
-|   032DA03   |   09A8F43  | Save+1ED3 |    20 | EH_eh_event_125         |
-|   032DA03   |   09A8F43  | Save+1ED3 |    40 | EH_eh_event_126         |
-|   032DA03   |   09A8F43  | Save+1ED3 |    80 | EH_eh_event_127         |
-|   032DA04   |   09A8F44  | Save+1ED4 |     1 | EH_eh_event_128         |
-|   032DA04   |   09A8F44  | Save+1ED4 |     2 | EH_eh_event_129         |
-|   032DA04   |   09A8F44  | Save+1ED4 |     4 | EH_eh_event_130         |
-|   032DA04   |   09A8F44  | Save+1ED4 |     8 | EH_eh_event_131         |
-|   032DA04   |   09A8F44  | Save+1ED4 |    10 | EH_eh19_ms105           |
-|   032DA04   |   09A8F44  | Save+1ED4 |    20 | EH_eh_event_133         |
-|   032DA04   |   09A8F44  | Save+1ED4 |    40 | EH_eh_event_134         |
-|   032DA04   |   09A8F44  | Save+1ED4 |    80 | EH_eh_event_135         |
-|   032DA05   |   09A8F45  | Save+1ED5 |     2 | EH_eh_event_136         |
-|   032DA05   |   09A8F45  | Save+1ED5 |     8 | EH_eh_event_201         |
-|   032DA05   |   09A8F45  | Save+1ED5 |    10 | EH_eh_event_202         |
-|   032DA05   |   09A8F45  | Save+1ED5 |    20 | EH_eh_event_203         |
-|   032DA05   |   09A8F45  | Save+1ED5 |    40 | EH_eh_event_204         |
-|   032DA05   |   09A8F45  | Save+1ED5 |    80 | EH_SCENARIO_1_OPEN      |
-|   032DA06   |   09A8F46  | Save+1ED6 |     1 | EH_SCENARIO_1_START     |
-|   032DA06   |   09A8F46  | Save+1ED6 |     2 | EH_start_ev301          |
-|   032DA06   |   09A8F46  | Save+1ED6 |     4 | EH_eh01_ev301           |
-|   032DA06   |   09A8F46  | Save+1ED6 |    80 | EH_JIMMNY_FULL_OPEN     |
-|   032DA07   |   09A8F47  | Save+1ED7 |     4 | EH_eh27_ms106           |
-|   032DA07   |   09A8F47  | Save+1ED7 |     8 | EH_eh28_ms107           |
-|   032DA07   |   09A8F47  | Save+1ED7 |    10 | EH_eh26_ms108           |
-|   032DA07   |   09A8F47  | Save+1ED7 |    20 | EH_eh25_ms109           |
-|   032DA07   |   09A8F47  | Save+1ED7 |    40 | EH_eh24_ms110           |
-|   032DA07   |   09A8F47  | Save+1ED7 |    80 | EH_eh22_ms111           |
-|   032DA08   |   09A8F48  | Save+1ED8 |     1 | EH_eh23_ms112           |
-|   032DA08   |   09A8F48  | Save+1ED8 |     2 | EH_eh20_ms113           |
-|   032DA08   |   09A8F48  | Save+1ED8 |     4 | EH_FINAL_CHANCE_START   |
-|   032DA08   |   09A8F48  | Save+1ED8 |     8 | EH_NO_RIKU_START        |
-|   032DA08   |   09A8F48  | Save+1ED8 |    10 | EH_NO_RIKU_END          |
-|   032DA08   |   09A8F48  | Save+1ED8 |    20 | EH_RIKU_LAST_START      |
-|   032DA08   |   09A8F48  | Save+1ED8 |    40 | EH_EH_OUT               |
-|   032DA08   |   09A8F48  | Save+1ED8 |    80 | EH_EH_IN                |
-|   032DA09   |   09A8F49  | Save+1ED9 |     1 | EH_GAME_COMPLETE        |
-|   032DA09   |   09A8F49  | Save+1ED9 |     2 | EH_EH_LASTBOSS_RESET    |
-|   032DA09   |   09A8F49  | Save+1ED9 |     4 | EH_NO_RIKU_START_RE     |
-|   032DA09   |   09A8F49  | Save+1ED9 |     8 | EH_NO_RIKU_END_RE       |
-|   032DA09   |   09A8F49  | Save+1ED9 |    10 | EH_RIKU_LAST_RE         |
-|   032DA09   |   09A8F49  | Save+1ED9 |    20 | EH_RIKU_LAST_END_RE     |
-|   032DA09   |   09A8F49  | Save+1ED9 |    40 | EH_FM_ROX_RE_CLEAR      |
-|   032DA09   |   09A8F49  | Save+1ED9 |    80 | EH_FM_XIG_RE_CLEAR      |
-|   032DA0A   |   09A8F4A  | Save+1EDA |     1 | EH_FM_SAI_RE_CLEAR      |
-|   032DA0A   |   09A8F4A  | Save+1EDA |     2 | EH_FM_LUX_RE_CLEAR      |
-|   032DA0A   |   09A8F4A  | Save+1EDA |     4 | EH_FM_XEM_RE_CLEAR      |
-|   032DA0A   |   09A8F4A  | Save+1EDA |     8 | EH_FM_KINOKO_XEM_PLAYED |
+| PS2 Address | PC Address |   Anchor  | Value | Flag Name               | Internal Code |
+|:-----------:|:----------:|:---------:|------:|-------------------------|:-------------:|
+|   032DA00   |   09A8F40  | Save+1ED0 |     1 | EH_START                |      4800     |
+|   032DA00   |   09A8F40  | Save+1ED0 |    10 | EH_INIT                 |      4804     |
+|   032DA00   |   09A8F40  | Save+1ED0 |    20 | EH_eh_event_101         |      4805     |
+|   032DA00   |   09A8F40  | Save+1ED0 |    40 | EH_eh_event_102         |      4806     |
+|   032DA00   |   09A8F40  | Save+1ED0 |    80 | EH_eh_event_103         |      4807     |
+|   032DA01   |   09A8F41  | Save+1ED1 |     2 | EH_eh_event_105         |      4809     |
+|   032DA01   |   09A8F41  | Save+1ED1 |     4 | EH_eh_event_106         |      480A     |
+|   032DA01   |   09A8F41  | Save+1ED1 |     8 | EH_eh_event_107         |      480B     |
+|   032DA01   |   09A8F41  | Save+1ED1 |    10 | EH_eh_event_108         |      480C     |
+|   032DA01   |   09A8F41  | Save+1ED1 |    20 | EH_eh_event_109         |      480D     |
+|   032DA01   |   09A8F41  | Save+1ED1 |    40 | EH_eh_event_110         |      480E     |
+|   032DA01   |   09A8F41  | Save+1ED1 |    80 | EH_eh_event_111         |      480F     |
+|   032DA02   |   09A8F42  | Save+1ED2 |     1 | EH_eh_event_112         |      4810     |
+|   032DA02   |   09A8F42  | Save+1ED2 |     2 | EH_eh_event_113         |      4811     |
+|   032DA02   |   09A8F42  | Save+1ED2 |     4 | EH_eh10_ms102           |      4812     |
+|   032DA02   |   09A8F42  | Save+1ED2 |     8 | EH_eh_event_115         |      4813     |
+|   032DA02   |   09A8F42  | Save+1ED2 |    10 | EH_eh_event_116         |      4814     |
+|   032DA02   |   09A8F42  | Save+1ED2 |    20 | EH_eh_event_117         |      4815     |
+|   032DA02   |   09A8F42  | Save+1ED2 |    40 | EH_eh_event_118         |      4816     |
+|   032DA02   |   09A8F42  | Save+1ED2 |    80 | EH_eh14_ms103           |      4817     |
+|   032DA03   |   09A8F43  | Save+1ED3 |     1 | EH_eh_event_120         |      4818     |
+|   032DA03   |   09A8F43  | Save+1ED3 |     2 | EH_eh_event_121         |      4819     |
+|   032DA03   |   09A8F43  | Save+1ED3 |     4 | EH_eh15_ms104           |      481A     |
+|   032DA03   |   09A8F43  | Save+1ED3 |     8 | EH_eh_event_123         |      481B     |
+|   032DA03   |   09A8F43  | Save+1ED3 |    10 | EH_eh_event_124         |      481C     |
+|   032DA03   |   09A8F43  | Save+1ED3 |    20 | EH_eh_event_125         |      481D     |
+|   032DA03   |   09A8F43  | Save+1ED3 |    40 | EH_eh_event_126         |      481E     |
+|   032DA03   |   09A8F43  | Save+1ED3 |    80 | EH_eh_event_127         |      481F     |
+|   032DA04   |   09A8F44  | Save+1ED4 |     1 | EH_eh_event_128         |      4820     |
+|   032DA04   |   09A8F44  | Save+1ED4 |     2 | EH_eh_event_129         |      4821     |
+|   032DA04   |   09A8F44  | Save+1ED4 |     4 | EH_eh_event_130         |      4822     |
+|   032DA04   |   09A8F44  | Save+1ED4 |     8 | EH_eh_event_131         |      4823     |
+|   032DA04   |   09A8F44  | Save+1ED4 |    10 | EH_eh19_ms105           |      4824     |
+|   032DA04   |   09A8F44  | Save+1ED4 |    20 | EH_eh_event_133         |      4825     |
+|   032DA04   |   09A8F44  | Save+1ED4 |    40 | EH_eh_event_134         |      4826     |
+|   032DA04   |   09A8F44  | Save+1ED4 |    80 | EH_eh_event_135         |      4827     |
+|   032DA05   |   09A8F45  | Save+1ED5 |     2 | EH_eh_event_136         |      4829     |
+|   032DA05   |   09A8F45  | Save+1ED5 |     8 | EH_eh_event_201         |      482B     |
+|   032DA05   |   09A8F45  | Save+1ED5 |    10 | EH_eh_event_202         |      482C     |
+|   032DA05   |   09A8F45  | Save+1ED5 |    20 | EH_eh_event_203         |      482D     |
+|   032DA05   |   09A8F45  | Save+1ED5 |    40 | EH_eh_event_204         |      482E     |
+|   032DA05   |   09A8F45  | Save+1ED5 |    80 | EH_SCENARIO_1_OPEN      |      482F     |
+|   032DA06   |   09A8F46  | Save+1ED6 |     1 | EH_SCENARIO_1_START     |      4830     |
+|   032DA06   |   09A8F46  | Save+1ED6 |     2 | EH_start_ev301          |      4831     |
+|   032DA06   |   09A8F46  | Save+1ED6 |     4 | EH_eh01_ev301           |      4832     |
+|   032DA06   |   09A8F46  | Save+1ED6 |    80 | EH_JIMMNY_FULL_OPEN     |      4837     |
+|   032DA07   |   09A8F47  | Save+1ED7 |     4 | EH_eh27_ms106           |      483A     |
+|   032DA07   |   09A8F47  | Save+1ED7 |     8 | EH_eh28_ms107           |      483B     |
+|   032DA07   |   09A8F47  | Save+1ED7 |    10 | EH_eh26_ms108           |      483C     |
+|   032DA07   |   09A8F47  | Save+1ED7 |    20 | EH_eh25_ms109           |      483D     |
+|   032DA07   |   09A8F47  | Save+1ED7 |    40 | EH_eh24_ms110           |      483E     |
+|   032DA07   |   09A8F47  | Save+1ED7 |    80 | EH_eh22_ms111           |      483F     |
+|   032DA08   |   09A8F48  | Save+1ED8 |     1 | EH_eh23_ms112           |      4840     |
+|   032DA08   |   09A8F48  | Save+1ED8 |     2 | EH_eh20_ms113           |      4841     |
+|   032DA08   |   09A8F48  | Save+1ED8 |     4 | EH_FINAL_CHANCE_START   |      4842     |
+|   032DA08   |   09A8F48  | Save+1ED8 |     8 | EH_NO_RIKU_START        |      4843     |
+|   032DA08   |   09A8F48  | Save+1ED8 |    10 | EH_NO_RIKU_END          |      4844     |
+|   032DA08   |   09A8F48  | Save+1ED8 |    20 | EH_RIKU_LAST_START      |      4845     |
+|   032DA08   |   09A8F48  | Save+1ED8 |    40 | EH_EH_OUT               |      4846     |
+|   032DA08   |   09A8F48  | Save+1ED8 |    80 | EH_EH_IN                |      4847     |
+|   032DA09   |   09A8F49  | Save+1ED9 |     1 | EH_GAME_COMPLETE        |      4848     |
+|   032DA09   |   09A8F49  | Save+1ED9 |     2 | EH_EH_LASTBOSS_RESET    |      4849     |
+|   032DA09   |   09A8F49  | Save+1ED9 |     4 | EH_NO_RIKU_START_RE     |      484A     |
+|   032DA09   |   09A8F49  | Save+1ED9 |     8 | EH_NO_RIKU_END_RE       |      484B     |
+|   032DA09   |   09A8F49  | Save+1ED9 |    10 | EH_RIKU_LAST_RE         |      484C     |
+|   032DA09   |   09A8F49  | Save+1ED9 |    20 | EH_RIKU_LAST_END_RE     |      484D     |
+|   032DA09   |   09A8F49  | Save+1ED9 |    40 | EH_FM_ROX_RE_CLEAR      |      484E     |
+|   032DA09   |   09A8F49  | Save+1ED9 |    80 | EH_FM_XIG_RE_CLEAR      |      484F     |
+|   032DA0A   |   09A8F4A  | Save+1EDA |     1 | EH_FM_SAI_RE_CLEAR      |      4850     |
+|   032DA0A   |   09A8F4A  | Save+1EDA |     2 | EH_FM_LUX_RE_CLEAR      |      4851     |
+|   032DA0A   |   09A8F4A  | Save+1EDA |     4 | EH_FM_XEM_RE_CLEAR      |      4852     |
+|   032DA0A   |   09A8F4A  | Save+1EDA |     8 | EH_FM_KINOKO_XEM_PLAYED |      4853     |

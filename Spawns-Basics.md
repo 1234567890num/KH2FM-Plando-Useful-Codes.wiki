@@ -49,16 +49,17 @@ They are loaded dynamically, but they're usually within 1CXXXXX address.
 # Spawn ID
 
 The Door ID will always be set by the room transition script while the Spawn ID is usually checked from the save file upon entering the room.
-There are however some cases where the spawn ID is also controlled by the room transition script.
 The addresses for them can be found [here](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Spawn-ID-Addresses).
+There are however some cases where the spawn ID is also controlled by the room transition script. In this case, all 3 spawn IDs will have the same value and it will usually be at least 0x33.
 
-The values there are updated when story flags are set.
+The Spawn ID values in the save file are updated when story flags are set.
 Failure to update these might result in repeated/broken cutscenes, enemies appearing where they're not supposed to, barriers blocking your destinations, or other miscellaneous issues.
 
 # Progress Flags
 
 Progress flags are bitmasks that control different aspects of the game.
 Their addresses and values can be seen [here](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Progress-Flags).
+They have internal codes, which is what they're referred as by the game (in ARD, for example).
 
 Progress Flags are directly connected to spawn IDs and are attached to the save data of the game.
 Spawn IDs are updated at the same time that a progress flag is set.
@@ -66,5 +67,5 @@ If a progress flag is already set, the game believes the event already occurred,
 These progression-based flags will also affect Jiminy's Journal.
 Non-progression-based flags can affect party members or GoA portal colors.
 
-Some cutscenes won't work properly if the respective progression flags have been set.
+What *exactly* these flags do are determined in 00progress.bin, but documentation for that doesn't exist yet.
 These flags are honestly very weird, so it's not recommended to mess with them too much.

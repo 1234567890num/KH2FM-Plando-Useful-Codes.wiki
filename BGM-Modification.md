@@ -5,6 +5,8 @@
 | Field or Boss |   0347D34   |   0AB8504  |
 | Fight         |   0347D44   |   0AB8504  |
 
+Note: In PS2 if the field & fight theme are from different sets, the fight theme is prioritized while the field theme will be silent.
+
 # Music ID
 
 Note: (*) indicates that digit is exclusive to Kingdom Hearts 2 Final Mix+ only
@@ -50,7 +52,7 @@ Note: (*) indicates that digit is exclusive to Kingdom Hearts 2 Final Mix+ only
 | 64 | The Underworld                   |
 | 65 | Waltz of the Damned              |
 | 66 | What Lies Beneath                |
-| 67 | Olympus Coliseum Theme           |
+| 67 | Olympus Coliseum                 |
 | 68 | Dance of the Daring              |
 | 6A | Under the Sea                    |
 | 6B | Ursula's Revenge                 |

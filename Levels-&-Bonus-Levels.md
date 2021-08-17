@@ -105,6 +105,7 @@ Notes:
 | B  | Simba            |
 | C  | Tron             |
 | D  | Riku             |
+| E  | Roxas            |
 
 ## Fight ID
 

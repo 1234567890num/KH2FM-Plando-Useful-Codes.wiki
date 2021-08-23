@@ -355,7 +355,7 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 - **36.** Axel Approaches Kairi
 
 # 04. Hollow Bastion/Radiant Garden
-## 04.00. Villian's Vale
+## 04.00. Villain's Vale
 - **01.** Pete Enters the Castle
 - **02.** Maleficent's Return
 
@@ -1223,7 +1223,7 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 - **39.** Heartless Waves Battle
 - **46.** Mysterious Little Window 1
 
-## 0D.08. Villian's Vale (Monochrome)
+## 0D.08. Villain's Vale (Monochrome)
 - **01.** Time Window: Maleficent's Verdict
 - **02.** Time Window: The Good Old Days
 - **03.** Time Window: Door to the Past

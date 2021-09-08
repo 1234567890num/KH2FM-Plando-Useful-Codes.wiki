@@ -19,8 +19,8 @@ Note: (*) indicates that digit is exclusive to Kingdom Hearts 2 Final Mix+ only
 | 35 | Working Together                 |
 | 36 | Sacred Moon                      |
 | 37 | Deep Drive                       |
-| 38 | Nights of the Cursed             |
-| 39 | He's a Pirate                    |
+| 38 | Nights of the Cursed (unused)    |
+| 39 | He's a Pirate (unused)           |
 | 3B | A Fight to the Death             |
 | 3C | Darkness of the Unknown I        |
 | 3D | Darkness of the Unknown II       |

@@ -59,7 +59,7 @@
 | 0046 | Bump                          |
 | 0047 | Meteor Spike                  |
 | 0048 | Summon                        |
-| 0049 | Party (Crashes the game)      |
+| 0049 | Party                         |
 | 004A | Twin Howl                     |
 | 004B | Stalwart Fang                 |
 | 004C | Outcry                        |
@@ -114,7 +114,9 @@
 | 0081 | Banishing Blade               |
 | 0082 | -                             |
 | 0083 | -                             |
+| 0084 | Lock On (WM)                  |
 | 0087 | -                             |
+| 0088 | Hit (PO)                      |
 | 0089 | -                             |
 | 008A | -                             |
 | 008B | Red Rocket                    |
@@ -135,6 +137,19 @@
 | 009D | Approach                      |
 | 009E | Examine the book              |
 | 009F | -                             |
+| 00A0 | Land (WM)                     |
+| 00A1 | Land (WM)                     |
+| 00A2 | Land (WM)                     |
+| 00A3 | Land (WM)                     |
+| 00A4 | Land (WM)                     |
+| 00A5 | Land (WM)                     |
+| 00A6 | Land (WM)                     |
+| 00A7 | Land (WM)                     |
+| 00A8 | Land (WM)                     |
+| 00A9 | Land (WM)                     |
+| 00AA | Land (WM)                     |
+| 00AB | Land (WM)                     |
+| 00AC | Land (WM)                     |
 | 00AD | Release                       |
 | 00AE | Magnet                        |
 | 00AF | Magnera                       |
@@ -144,11 +159,20 @@
 | 00B3 | Reflega                       |
 | 00B4 | Riku                          |
 | 00B5 | Riku                          |
+| 00B6 | Proceed (WM)                  |
+| 00B7 | Proceed (WM)                  |
+| 00B8 | Proceed (WM)                  |
+| 00B9 | Proceed (WM)                  |
+| 00BA | Proceed (WM)                  |
+| 00BB | Proceed (WM)                  |
+| 00BC | Proceed (WM)                  |
+| 00BD | Proceed (WM)                  |
+| 00BE | Proceed (WM)                  |
 | 00BF | Ask for Help                  |
 | 00C0 | Approach                      |
 | 00C1 | Persuade                      |
 | 00C2 | Access Computer               |
-| 00C3 | Shop (All crashes the game)   |
+| 00C3 | Shop                          |
 | 00C4 | Shop                          |
 | 00C5 | Shop                          |
 | 00C6 | Shop                          |
@@ -166,7 +190,7 @@
 | 00D2 | Shop                          |
 | 00D3 | Shop                          |
 | 00D4 | Shop                          |
-| 00D5 | Synthesize (Crashes the game) |
+| 00D5 | Synthesize                    |
 | 00D6 | Ask about Missions            |
 | 00D7 | Report                        |
 | 00D8 | Hang on                       |
@@ -264,7 +288,7 @@
 | 0136 | Tornado Ride                  |
 | 0137 | Dodge Roll                    |
 | 0138 | Stop Dice                     |
-| 0139 | ◯                             |
+| 0139 | ◯                            |
 | 013A | Root Ravager                  |
 | 013B | Aura Guard                    |
 | 013C | Dismiss                       |
@@ -291,7 +315,7 @@
 | 0153 | Knocksmash                    |
 | 0154 | Duo Raid                      |
 | 0155 | Cosmo Boost                   |
-| 0156 | Attack (Does nothing)         |
+| 0156 | Attack                        |
 | 0157 | High Climb                    |
 | 0158 | Duck Flare                    |
 | 0159 | Reversal                      |
@@ -349,12 +373,18 @@
 | 018E | Spin                          |
 | 018F | Stop                          |
 | 0190 | Stop                          |
+| 0191 | Attack (TR)                   |
+| 0192 | Charge (TR)                   |
+| 0193 | Guard (TR)                    |
 | 0194 | -                             |
 | 0195 | Dance Call                    |
 | 0196 | Synchronization               |
 | 0197 | Downbeat                      |
 | 0198 | Finale                        |
 | 0199 | Stop                          |
+| 019A | Special Attack (TR)           |
+| 019B | Shoot (NM)                    |
+| 019C | Reload (NM)                   |
 | 019D | Examine                       |
 | 019E | -                             |
 | 019F | Setup                         |
@@ -363,6 +393,8 @@
 | 01A2 | Reprogram                     |
 | 01A3 | Stop                          |
 | 01A4 | Urninator                     |
+| 01A5 | Dolphin Kick                  |
+| 01A6 | Swim                          |
 | 01A7 | Stop                          |
 | 01A8 | -                             |
 | 01A9 | -                             |
@@ -392,13 +424,13 @@
 | 01C1 | Post                          |
 | 01C2 | Deliver                       |
 | 01C4 | Pearl                         |
-| 01C5 | Synthesize (Crashes the game) |
+| 01C5 | Synthesize                    |
 | 01C6 | Jump                          |
 | 01C7 | D-Charge                      |
 | 01C8 | Healing light                 |
 | 01C9 | D-Charge                      |
 | 01CA | Begin Game                    |
-| 01CB | ◯                             |
+| 01CB | ◯                            |
 | 01CC | ✕                             |
 | 01CD | Save                          |
 | 01CE | High Counter                  |
@@ -504,7 +536,7 @@
 | 0234 | Finish                        |
 | 0235 | Bounce                        |
 | 0236 | Begin Game                    |
-| 0237 | ◯                             |
+| 0237 | ◯                            |
 | 0238 | ✕                             |
 | 0239 | Session                       |
 | 023A | Last Saber                    |
@@ -519,21 +551,24 @@
 | 0243 | Giant Tornado                 |
 | 0244 | Sonic Dive                    |
 | 0245 | Twin Counter                  |
+| 0246 | Warp (WM)                     |
+| 0247 | Dash (WM)                     |
 | 0248 | -                             |
 | 0249 | Stop                          |
 | 024A | Magna Storm                   |
-| 024B | ◯                             |
+| 024B | ◯                            |
 | 024C | ✕                             |
-| 024D | ◯                             |
+| 024D | ◯                            |
 | 024E | ✕                             |
-| 024F | ◯                             |
+| 024F | ◯                            |
 | 0250 | ✕                             |
-| 0251 | ◯                             |
+| 0251 | ◯                            |
 | 0252 | ✕                             |
 | 0253 | Begin Game                    |
 | 0254 | Approach                      |
 | 0255 | Warp Snipe                    |
 | 0256 | Warp Snipe                    |
+| 0257 | Release (WM)                  |
 | 0258 | -                             |
 | 0259 | Loot Launch                   |
 | 025A | Vault                         |
@@ -545,10 +580,13 @@
 | 0264 | Stunt Dodge                   |
 | 0265 | Hit                           |
 | 0267 | Freeze                        |
+| 0268 | Dash (PO)                     |
+| 0269 | Laser (EH)                    |
+| 026A | Drain (EH)                    |
 | 026B | Stunt Dodge                   |
 | 026C | Trinity                       |
 | 026D | Break                         |
-| 026E | Shop (Crashes the game)       |
+| 026E | Shop                          |
 | 026F | Jump On                       |
 | 0270 | Flip                          |
 | 0271 | Slicer                        |
@@ -714,6 +752,5 @@
 | 031C | Detection                     |
 
 Notes:
-- Values above 0x333 are not tested.
-- Other values not shown here are all FAKE.
-- Most RC only work with the corresponding units around.
+- Some will be written as FAKE unless you're in the corresponding world (listed in their corresponding entry).
+- Most RC only work with the corresponding units around and may cause unintended side effect otherwise (including crashing).

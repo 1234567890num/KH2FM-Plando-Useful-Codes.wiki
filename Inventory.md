@@ -364,7 +364,7 @@ Bitmasks work by toggling states based on what Bits inside a Byte are 1s and whi
 |   032F1F3   |   09AA733  | Save+36C3 |    10 | Rabbit's Howse Map          |
 |   032F1F3   |   09AA733  | Save+36C3 |    20 | Piglet's Howse Map          |
 |   032F1F3   |   09AA733  | Save+36C3 |    40 | Kanga's Howse Map           |
-|   032F1F4   |   09AA734  | Save+36C4 |    80 | Spooky Cave Map             |
+|   032F1F3   |   09AA733  | Save+36C3 |    80 | Spooky Cave Map             |
 |   032F1F4   |   09AA734  | Save+36C4 |     1 | Palace Map                  |
 |   032F1F4   |   09AA734  | Save+36C4 |     2 | Coliseum Map                |
 |   032F1F4   |   09AA734  | Save+36C4 |     4 | Underworld Map              |

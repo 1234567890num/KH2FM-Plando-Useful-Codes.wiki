@@ -260,6 +260,8 @@ Notes:
 |     | <ul><li>00 - 2nd Visit                                |                             |
 |     | <ul><li>01 - Hades Paradox Cup                        |                             |
 | 15F | (Large Boss) Cerberus                                 | B_HE020                     |
+|     | <ul><li>00 - Normal                                   |                             |
+|     | <ul><li>01 - Cups                                     |                             |
 | 160 | (Large Boss) Hydra                                    | B_HE100                     |
 | 161 | (Boss) Thresholder                                    | B_BB100                     |
 | 162 | (Boss) Dark Thorn                                     | B_BB110                     |

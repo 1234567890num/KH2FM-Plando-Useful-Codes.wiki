@@ -1,5 +1,5 @@
 Notes:
-- All texts are based on the languagepack-en mod.
+- All texts are based on PC/languagepack-en mod.
 - This page includes only texts from `sys.yml`, which is always loaded while the other files are loaded only at the corresponding world.
 - Duplicate TextIDs between different worlds are permitted. In vanilla, Text ID 0x54BF and 0x54C0 are shared between 2 worlds.
 - For a complete list, see [Part 1](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/blob/main/TextID/TextID1.md) [Part 2](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/blob/main/TextID/TextID2.md)

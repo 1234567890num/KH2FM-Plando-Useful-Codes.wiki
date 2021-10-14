@@ -4,7 +4,7 @@
 - Item Modification
   - [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID)
   - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Modification)
-    - [Main Game Texts ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Texts-ID)
+    - [Main Game Text ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Text-ID)
   - [Inventory](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Inventory)
   - [Chests](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Chests)
   - [Shop Offers](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Shop-Offers)

@@ -23,9 +23,9 @@
   - [Battle Level](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Battle-Level)
   - [Party Composition](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party-Composition)
   - [World Availability](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/World-Availability)
-    - [Progress Flags](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Progress-Flags))
-    - [Menu Flags](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Menu-Flags)
+    - [Progress Flags](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Progress-Flags)
     - [Spawn ID Addresses](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Spawn-ID-Addresses)
+    - [Menu Flags](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Menu-Flags)
   - [Minigames](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Minigames)
 - Miscellaneous
   - [BGM Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/BGM-Modification)

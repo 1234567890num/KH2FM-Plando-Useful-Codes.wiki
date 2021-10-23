@@ -1479,7 +1479,7 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 ## 11.0A. Solar Sailor Simulation (from I/O Tower)
 - **0A.** The Solar Sailer's Departure
 
-## 11.07. Solar Sailor Simulation (from Central Computer)
+## 11.0B. Solar Sailor Simulation (from Central Computer)
 
 # 12. The World That Never Was
 ## 12.00. Where Nothing Gathers

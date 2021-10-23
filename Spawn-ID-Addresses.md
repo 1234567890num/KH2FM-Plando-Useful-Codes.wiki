@@ -256,8 +256,8 @@ These values are updated when an event happens and the corresponding [story flag
 |   032D4EA   |   09A8A2A  | Save+19BA |    11    |    07   | Solar Sailer Simulation                                    |
 |   032D4F0   |   09A8A30  | Save+19C0 |    11    |    08   | Central Computer Mesa                                      |
 |   032D4F6   |   09A8A36  | Save+19C6 |    11    |    09   | Central Computer Core                                      |
-|   032D4FC   |   09A8A3C  | Save+19CC |    11    |    0A   | Solar Sailer Simulation                                    |
-|   032D502   |   09A8A42  | Save+19D2 |    11    |    0B   | Solar Sailer Simulation                                    |
+|   032D4FC   |   09A8A3C  | Save+19CC |    11    |    0A   | Solar Sailer Simulation (from I/O Tower)                   |
+|   032D502   |   09A8A42  | Save+19D2 |    11    |    0B   | Solar Sailer Simulation (from Central Computer)            |
 |   032D640   |   09A8B80  | Save+1B10 |    12    |    00   | Where Nothing Gathers                                      |
 |   032D646   |   09A8B86  | Save+1B16 |    12    |    01   | Alley to Between                                           |
 |   032D64C   |   09A8B8C  | Save+1B1C |    12    |    02   | Fragment Crossing                                          |

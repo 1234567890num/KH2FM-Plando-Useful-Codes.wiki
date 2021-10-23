@@ -1476,8 +1476,10 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 - **6A.** All of the Function's Will.
 - **6B.** The MCP's Breakdown
 
-## 11.0A. Solar Sailor Simulation
+## 11.0A. Solar Sailor Simulation (from I/O Tower)
 - **0A.** The Solar Sailer's Departure
+
+## 11.07. Solar Sailor Simulation (from Central Computer)
 
 # 12. The World That Never Was
 ## 12.00. Where Nothing Gathers

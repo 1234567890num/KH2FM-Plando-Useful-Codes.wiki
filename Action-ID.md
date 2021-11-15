@@ -174,10 +174,10 @@
 | 00C2 | Access Computer               |
 | 00C3 | Shop (Monty-BB)               |
 | 00C4 | Shop (Mojito-AL)              |
-| 00C5 | Shop (Weapon-HB)              |
+| 00C5 | Shop (Louie-HB)               |
 | 00C6 | Shop (Wedge-TT)               |
-| 00C7 | Shop (Accessory-HB)           |
-| 00C8 | Shop (Item-HB)                |
+| 00C7 | Shop (Huey-HB)                |
+| 00C8 | Shop (Dewey-HB)               |
 | 00C9 | Shop (Kupo-MU)                |
 | 00CA | Shop (Mosh-HE)                |
 | 00CB | Shop (Mogjiro-DC)             |

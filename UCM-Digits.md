@@ -701,7 +701,7 @@ Notes:
 | 471 | (Object) Cursed Medallion                             | F_CA670                     |
 | 472 | (Object) Cursed Medallion (Bloody)                    | F_CA671                     |
 | 473 | (Object) Opened Present                               | F_NM540_ISHIDA              |
-| 487 | (Moogle) Moogle                                       | SHOP_POINT_SUB              |
+| 487 | (Shop) Moogle                                         | SHOP_POINT_SUB              |
 | 488 | (RTN) Peddler                                         | N_AL080_RTN                 |
 | 48A | (RTN) Past Pete                                       | N_WI010_RTN                 |
 | 48B | (RTN) Pete                                            | N_EX760_RTN                 |

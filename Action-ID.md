@@ -172,24 +172,24 @@
 | 00C0 | Approach                      |
 | 00C1 | Persuade                      |
 | 00C2 | Access Computer               |
-| 00C3 | Shop                          |
-| 00C4 | Shop                          |
-| 00C5 | Shop                          |
-| 00C6 | Shop                          |
-| 00C7 | Shop                          |
-| 00C8 | Shop                          |
-| 00C9 | Shop                          |
-| 00CA | Shop                          |
-| 00CB | Shop                          |
-| 00CC | Shop                          |
-| 00CD | Shop                          |
-| 00CE | Shop                          |
-| 00CF | Shop                          |
-| 00D0 | Shop                          |
-| 00D1 | Shop                          |
-| 00D2 | Shop                          |
-| 00D3 | Shop                          |
-| 00D4 | Shop                          |
+| 00C3 | Shop (Monty-BB)               |
+| 00C4 | Shop (Mojito-AL)              |
+| 00C5 | Shop (Weapon-HB)              |
+| 00C6 | Shop (Wedge-TT)               |
+| 00C7 | Shop (Accessory-HB)           |
+| 00C8 | Shop (Item-HB)                |
+| 00C9 | Shop (Kupo-MU)                |
+| 00CA | Shop (Mosh-HE)                |
+| 00CB | Shop (Mogjiro-DC)             |
+| 00CC | Shop (Morlock-CA)             |
+| 00CD | Shop (Gumo-NM)                |
+| 00CE | Shop (Kumop-LK)               |
+| 00CF | Shop (Artemicion-TR)          |
+| 00D0 | Shop (Mogtaro-WI)             |
+| 00D1 | Shop (Wallace-TT)             |
+| 00D2 | Shop (Biggs-TT)               |
+| 00D3 | Shop (Jessie-TT)              |
+| 00D4 | Shop (Wantz-TT)               |
 | 00D5 | Synthesize                    |
 | 00D6 | Ask about Missions            |
 | 00D7 | Report                        |
@@ -586,7 +586,7 @@
 | 026B | Stunt Dodge                   |
 | 026C | Trinity                       |
 | 026D | Break                         |
-| 026E | Shop                          |
+| 026E | Shop (Stiltzkin-EH)           |
 | 026F | Jump On                       |
 | 0270 | Flip                          |
 | 0271 | Slicer                        |

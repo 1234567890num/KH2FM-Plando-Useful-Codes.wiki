@@ -67,7 +67,7 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F0EC   |   09AA62C  | Save+35BC | Elven Bandanna                                        |
 |   032F0ED   |   09AA62D  | Save+35BD | Divine Bandanna                                       |
 |   032F0EE   |   09AA62E  | Save+35BE | Power Band                                            |
-|   032F0EF   |   09AA62F  | Save+35BF |  DO NOT TOUCH                                         |
+|   032F0EF   |   09AA62F  | Save+35BF | Antiform Dummy                                        |
 |   032F0F0   |   09AA630  | Save+35C0 | Scimitar (Aladdin's Weapon)                           |
 |   032F0F1   |   09AA631  | Save+35C1 | Way to the Dawn (Riku's Weapon)                       |
 |   032F0F2   |   09AA632  | Save+35C2 | Identity Disk (Tron's Weapon)                         |

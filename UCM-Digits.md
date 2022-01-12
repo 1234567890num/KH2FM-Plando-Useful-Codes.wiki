@@ -647,7 +647,7 @@ Notes:
 | 40C | (Boss) Blizzard Lord                                  | B_AL100_ICE                 |
 | 40D | (RTN) Jack Sparrow                                    | P_CA000_RTN                 |
 | 40E | (RTN) Elizabeth                                       | N_CA010_RTN                 |
-| 40F | (RTN) Will                                            | N_CA020_RTN                 |
+| 40F | (RTN) Will Turner                                     | N_CA020_RTN                 |
 | 411 | (Object) Coliseum Debris                              | F_HE560                     |
 | 412 | (Object) Marketstall                                  | F_AL520_MATSU               |
 | 413 | (NPC) Jack Sparrow (Undead)                           | H_CA030                     |

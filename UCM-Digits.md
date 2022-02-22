@@ -550,7 +550,7 @@ Notes:
 | 360 | (Object) Sark's Wall                                  | F_TR060                     |
 | 361 | (Large Boss) Pyramid                                  | B_EX200                     |
 | 362 | (NPC) Elizabeth                                       | H_CA020                     |
-| 384 | (Weapon) Anti Form Dummy                              | W_EX000                     |
+| 384 | (Weapon) Antiform Dummy                               | W_EX000                     |
 | 385 | (NPC) Sark                                            | N_TR010_TSURU               |
 | 386 | (Player) Sora (No Keyblade)                           | LAST_ATTACKER               |
 | 387 | (NPC) Ursula (Giant)                                  | N_LM270_MATSU               |

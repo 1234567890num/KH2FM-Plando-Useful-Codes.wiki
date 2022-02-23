@@ -644,7 +644,11 @@ Notes:
 | 409 | (Game Object) Port Royal Crane                        | F_CA030_DARK                |
 | 40A | (Game Object) Port Royal Crane                        | F_CA030_LIGHT               |
 | 40B | (Boss) Volcanic Lord                                  | B_AL100_FIRE                |
+|     | <ul><li>00 - Normal                                   |                             |
+|     | <ul><li>01 - Hades Paradox Cup                        |                             |
 | 40C | (Boss) Blizzard Lord                                  | B_AL100_ICE                 |
+|     | <ul><li>00 - Normal                                   |                             |
+|     | <ul><li>01 - Hades Paradox Cup                        |                             |
 | 40D | (RTN) Jack Sparrow                                    | P_CA000_RTN                 |
 | 40E | (RTN) Elizabeth                                       | N_CA010_RTN                 |
 | 40F | (RTN) Will Turner                                     | N_CA020_RTN                 |

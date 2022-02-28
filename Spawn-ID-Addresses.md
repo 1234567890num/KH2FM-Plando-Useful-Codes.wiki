@@ -237,12 +237,12 @@ These values are updated when an event happens and the corresponding [story flag
 |   032D394   |   09A88D4  | Save+1864 |    10    |    0E   | Ship Graveyard: Seadrift Keep                              |
 |   032D39A   |   09A88DA  | Save+186A |    10    |    0F   | Ship Graveyard: Seadrift Row                               |
 |   032D3A0   |   09A88E0  | Save+1870 |    10    |    10   | Isla de Muerta: Rock Face (2nd Visit)                      |
-|   032D3A6   |   09A88E6  | Save+1876 |    10    |    11   | Isla de Muerta: Treasure Heap                              |
-|   032D3AC   |   09A88EC  | Save+187C |    10    |    12   | The Black Pearl                                            |
-|   032D3B2   |   09A88F2  | Save+1882 |    10    |    13   | The Black Pearl                                            |
-|   032D3B8   |   09A88F8  | Save+1888 |    10    |    14   | The Black Pearl                                            |
-|   032D3BE   |   09A88FE  | Save+188E |    10    |    15   | The Interceptor                                            |
-|   032D3C4   |   09A8904  | Save+1894 |    10    |    16   | The Interceptor                                            |
+|   032D3A6   |   09A88E6  | Save+1876 |    10    |    11   | Isla de Muerta: Treasure Heap (with The Interceptor's stern) |
+|   032D3AC   |   09A88EC  | Save+187C |    10    |    12   | The Black Pearl (to Port Royal)                                          |
+|   032D3B2   |   09A88F2  | Save+1882 |    10    |    13   | The Black Pearl (to Isla de Muerta)                                          |
+|   032D3B8   |   09A88F8  | Save+1888 |    10    |    14   | The Black Pearl (to Ship Graveyard)                                           |
+|   032D3BE   |   09A88FE  | Save+188E |    10    |    15   | The Interceptor (to Port Royal)                                           |
+|   032D3C4   |   09A8904  | Save+1894 |    10    |    16   | The Interceptor (to Isla de Muerta)                                           |
 |   032D3CA   |   09A890A  | Save+189A |    10    |    17   | The Black Pearl: Captain's Stateroom                       |
 |   032D3D0   |   09A8910  | Save+18A0 |    10    |    18   | Harbor                                                     |
 |   032D3D6   |   09A8916  | Save+18A6 |    10    |    19   | Isla de Muerta: Rock Face (1st Visit with The Black Pearl) |

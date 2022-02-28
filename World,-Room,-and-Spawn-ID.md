@@ -1388,20 +1388,20 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 - **3D.** The Blood of Atonement
 - **67.** You Can't Trust a Pirate
 
-## 10.12. The Black Pearl
+## 10.12. The Black Pearl (to Port Royal)
 - **01.** Ambush Battle - Tornado Step x2, Cannon Gun x1, Shadow x4
 - **55.** Grim Reaper I Battle (Normal)
 
-## 10.13. The Black Pearl
+## 10.13. The Black Pearl (to Isla de Muerta)
 - **0A.** Ambush Battle 1 - Undead Pirate B x2, Lance Soldier x2
 - **0B.** Ambush Battle 2 - Undead Pirate B x3, Rabid Dog x5
 
-## 10.14. The Black Pearl
+## 10.14. The Black Pearl (to Ship Graveyard)
 
-## 10.15. The Interceptor
+## 10.15. The Interceptor (to Port Royal)
 - **02.** Ambush Battle - Undead Pirate A x2, Undead Pirate B x2
 
-## 10.16. The Interceptor
+## 10.16. The Interceptor (to Isla de Muerta)
 - **01.** Ambush Battle - Undead Pirate B x1, Air Pirate x1, Cannon Gun x2
 
 ## 10.17. The Black Pearl: Captain's Stateroom

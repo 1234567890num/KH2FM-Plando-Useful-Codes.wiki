@@ -88,7 +88,7 @@ These codes can be used to modify what the values above refers to by inputting n
 |:-----------:|:----------:|:----------:|-------------------------------------------|---------------------|
 |   1CE0B68   |   2A6F618  | Sys3+15868 | Default                                   | -                   |
 |   1CE0B9C   |   2A6F64C  | Sys3+1589C | Default                                   | HB_NEW_MICKEY_START |
-|   1CE0BD0   |   2A6F680  | Sys3+158D0 | Default                                   | ZZ_NEW_MICKEY_COME  |
+|   1CE0BD0   |   2A6F680  | Sys3+158D0 | Default (???)                             | ZZ_NEW_MICKEY_COME  |
 |   1CE0C04   |   2A6F6B4  | Sys3+15904 | Simulated Twilight Town (Roxas)           | TT_ROXAS            |
 |   1CE0C38   |   2A6F6E8  | Sys3+15938 | Simulated Twilight Town (DW Roxas)        | TT_ROXAS2           |
 |   1CE0C6C   |   2A6F71C  | Sys3+1596C | Twilight Town (KHI Sora)                  | TT_SORA_OLD         |
@@ -124,4 +124,4 @@ These codes can be used to modify what the values above refers to by inputting n
 |   1CE1284   |   2A6FD34  | Sys3+15F84 | Atlantica                                 | -                   |
 |   1CE12B8   |   2A6FD68  | Sys3+15FB8 | World Map (???)                           | -                   |
 
-Note: Entries with (???) are used for unknown purposes.
+Note: Entries with (???) might be unused.

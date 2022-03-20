@@ -1833,8 +1833,8 @@ Notes:
 | 951 | (Boss) Roxas                                          | B_EX390                     |
 |     | <ul><ul><li>00 - Normal                               |                             |
 |     | <ul><ul><li>01 - Data                                 |                             |
-| 952 | (Game Object) ???                                     | W_EX010_ROXAS_LIGHT         |
-| 953 | (Game Object) ???                                     | W_EX010_ROXAS_DARK          |
+| 952 | (Game Object) Oathkeeper (Roxas)                      | W_EX010_ROXAS_LIGHT         |
+| 953 | (Game Object) Oblivion (Roxas)                        | W_EX010_ROXAS_DARK          |
 | 954 | (Game Object) Whirlwind                               | F_HB090                     |
 | 955 | (Player) Sora (Christmas Town)                        | P_EX100_XM                  |
 | 956 | (Player) Sora (Valor Form) (Christmas Town)           | P_EX100_XM_BTLF             |

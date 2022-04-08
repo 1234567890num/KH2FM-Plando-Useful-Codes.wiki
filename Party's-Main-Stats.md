@@ -125,5 +125,5 @@ Note: Sora and Mickey's AI shouldn't affect anything. Ally Mickey's AI should be
 
 Notes:
 - Enable Flag = 0 if enabled, 1 if disabled, 7 if Critical only.
-- Starting stuff will be equipped if it's a battle consumable and put into inventory otherwise.
+- Party's starting stuff will be equipped if it's a battle consumable and put into inventory otherwise. However, form's starting stuff will all be treated as abilities.
 - Abilities will be equipped if the value 0x8000 is added (see above note).

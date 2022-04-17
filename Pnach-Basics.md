@@ -44,6 +44,11 @@ patch=1,EE,0TTTTTTT,extended,00000000 |
 patch=1,EE,6AAAAAAA,extended,VVVVVVVV |-> Writes value V into the pointed address of A + O, X
 patch=1,EE,000X0000,extended,OOOOOOOO | determines data depth (0 = 1-Byte, 1 = 2-Byte 2 = 4-Byte)
 
+patch=1,EE,7AAAAAAA,extended,00X0VVVV -> Performs a bitwise operation with the value stored at address
+A and value V, and writes it back to address A.
+
+Operations (X): 0 = 1-Byte OR, 1 = 2-Byte OR, 2 = 1-Byte AND, 3 = 2-Byte AND, 4 = 1-Byte XOR, 5 = 2-Byte XOR
+
 patch=1,EE,DAAAAAAA,extended,00XXVVVV -> Checks the value at address A and compares it to value V. If the
 condition is true, it activates 1 line of code.
 
@@ -82,12 +87,6 @@ If at any point one of those conditions is not true the last 2 lines do nothing.
 These codes are not supported by PCSX2 1.6.0 (as far as people tested)
 
 ```
-patch=1,EE,7AAAAAAA 000XVVVV -> Performs a bitwise operation with the value stored at address
-A and value V, and writes it back to address A.
-
-Operations (X): 0 = 1-Byte OR, 1 = 2-Byte OR, 2 = 1-Byte AND, 3 = 2-Byte AND, 4 = 1-Byte XOR
-5 = 2-Byte XOR
-
 patch=1,EE,8AAAAAAA,extended,OOOOOOOO |-> Copies the value at the pointed address of A + O into
 patch=1,EE,0TTTTTTT,extended,00000000 |  address T
 

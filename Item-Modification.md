@@ -276,9 +276,11 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0117 | Serenity Crystal      |
 | 0118 | Orichalcum            |
 | 0119 | Orichalcum+           |
-| 0129 | *Detection Saber*     |
-| 012A | *Frontier of Ultima*  |
-| 012B | *FAKE*                |
+| 0127 | *Unknown Disk*        |
+| 0128 | *Pureblood*           |
+| 0129 | *Alpha Weapon*        |
+| 012A | *Omega Weapon*        |
+| 012B | *Kingdom Key D*       |
 | 012C | Two Become One        |
 | 012D | Winner's Proof        |
 | 012E | Save the Queen+       |

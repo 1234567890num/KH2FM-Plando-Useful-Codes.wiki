@@ -50,15 +50,15 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F0DB   |   09AA61B  | Save+35AB | Test the King                                         |
 |   032F0DC   |   09AA61C  | Save+35AC | Slayer Earring                                        |
 |   032F0DD   |   09AA61D  | Save+35AD | Cosmic Ring                                           |
-|   032F0DE   |   09AA61E  | Save+35AE | Battlefields of War (Auron's Weapon)                  |
-|   032F0DF   |   09AA61F  | Save+35AF | Sword of the Ancestors (Mulan's Weapon)               |
+|   032F0DE   |   09AA61E  | Save+35AE | Battlefields of War                                   |
+|   032F0DF   |   09AA61F  | Save+35AF | Sword of the Ancestors                                |
 |   032F0E0   |   09AA620  | Save+35B0 | Medal                                                 |
 |   032F0E1   |   09AA621  | Save+35B1 | Cosmic Arts                                           |
 |   032F0E2   |   09AA622  | Save+35B2 | Shadow Archive                                        |
-|   032F0E3   |   09AA623  | Save+35B3 | Beast's Claw (Beast's Weapon)                         |
-|   032F0E4   |   09AA624  | Save+35B4 | Bone Fist (Jack's Weapon)                             |
-|   032F0E5   |   09AA625  | Save+35B5 | Proud Fang (Simba's Weapon)                           |
-|   032F0E6   |   09AA626  | Save+35B6 | Skill and Crossbones (Worse Jack's Weapon)            |
+|   032F0E3   |   09AA623  | Save+35B3 | Beast's Claw                                          |
+|   032F0E4   |   09AA624  | Save+35B4 | Bone Fist                                             |
+|   032F0E5   |   09AA625  | Save+35B5 | Proud Fang                                            |
+|   032F0E6   |   09AA626  | Save+35B6 | Skill and Crossbones                                  |
 |   032F0E7   |   09AA627  | Save+35B7 | Shadow Archive+                                       |
 |   032F0E8   |   09AA628  | Save+35B8 | Lucky Ring                                            |
 |   032F0E9   |   09AA629  | Save+35B9 | Full Bloom                                            |

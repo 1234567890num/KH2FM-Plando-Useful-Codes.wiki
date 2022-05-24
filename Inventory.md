@@ -40,8 +40,8 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F0D1   |   09AA611  | Save+35A1 | Kingdom Key                                           |
 |   032F0D2   |   09AA612  | Save+35A2 | Oathkeeper                                            |
 |   032F0D3   |   09AA613  | Save+35A3 | Oblivion                                              |
-|   032F0D4   |   09AA614  | Save+35A4 | Detection Saber                                       |
-|   032F0D5   |   09AA615  | Save+35A5 | Frontier of Ultima                                    |
+|   032F0D4   |   09AA614  | Save+35A4 | Detection Saber (Alpha Weapon)                        |
+|   032F0D5   |   09AA615  | Save+35A5 | Frontier of Ultima (Omega Weapon)                     |
 |   032F0D6   |   09AA616  | Save+35A6 | Soldier Earring                                       |
 |   032F0D7   |   09AA617  | Save+35A7 | Fencer Earring                                        |
 |   032F0D8   |   09AA618  | Save+35A8 | Mage Earring                                          |
@@ -67,17 +67,17 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F0EC   |   09AA62C  | Save+35BC | Elven Bandanna                                        |
 |   032F0ED   |   09AA62D  | Save+35BD | Divine Bandanna                                       |
 |   032F0EE   |   09AA62E  | Save+35BE | Power Band                                            |
-|   032F0EF   |   09AA62F  | Save+35BF | Antiform Dummy                                        |
-|   032F0F0   |   09AA630  | Save+35C0 | Scimitar (Aladdin's Weapon)                           |
-|   032F0F1   |   09AA631  | Save+35C1 | Way to the Dawn (Riku's Weapon)                       |
-|   032F0F2   |   09AA632  | Save+35C2 | Identity Disk (Tron's Weapon)                         |
+|   032F0EF   |   09AA62F  | Save+35BF | Antiform Dummy (Pureblood)                            |
+|   032F0F0   |   09AA630  | Save+35C0 | Scimitar                                              |
+|   032F0F1   |   09AA631  | Save+35C1 | Way to the Dawn                                       |
+|   032F0F2   |   09AA632  | Save+35C2 | Identity Disk                                         |
 |   032F0F3   |   09AA633  | Save+35C3 | Mage's Staff                                          |
 |   032F0F4   |   09AA634  | Save+35C4 | NULL (used as flag for Ollete's Munny Pouch)          |
 |   032F0F5   |   09AA635  | Save+35C5 | NULL (used as flag for Mickey's Munny Pouch in Lua)   |
 |   032F0F6   |   09AA636  | Save+35C6 | Buster Band                                           |
 |   032F0F7   |   09AA637  | Save+35C7 | Protect Belt                                          |
 |   032F0F8   |   09AA638  | Save+35C8 | >ID Not Found< (Partner Weapon, Not the Keyblade)     |
-|   032F0F9   |   09AA639  | Save+35C9 | >ID Not Found< (Keyblade)                             |
+|   032F0F9   |   09AA639  | Save+35C9 | FAKE (Kingdom Key D)                                  |
 |   032F0FA   |   09AA63A  | Save+35CA | Gaia Belt                                             |
 |   032F0FB   |   09AA63B  | Save+35CB | NULL (used as flag for Mickey's Munny Pouch in Pnach) |
 |   032F0FC   |   09AA63C  | Save+35CC | NULL                                                  |
@@ -227,7 +227,7 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F1BC   |   09AA6FC  | Save+368C | >Dummy 12<                                            |
 |   032F18D   |   09AA6CD  | Save+365D | >Dummy 13<                                            |
 |   032F18E   |   09AA6CE  | Save+365E | >Dummy 14<                                            |
-|   032F18F   |   09AA6CF  | Save+365F | >Dummy 15<                                            |
+|   032F18F   |   09AA6CF  | Save+365F | >Dummy 15< (Unknown Disk)                             |
 |   032F190   |   09AA6D0  | Save+3660 | >Dummy 16< (Gained Item Slot!)                        |
 |   032F191   |   09AA6D1  | Save+3661 | Road to Discovery                                     |
 |   032F192   |   09AA6D2  | Save+3662 | Strength Beyond Strength                              |

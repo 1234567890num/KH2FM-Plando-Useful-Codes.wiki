@@ -256,6 +256,7 @@ Italicized entries are added by GoA and are not in vanilla.
 | 00ED | Decoy Presents        |
 | 00EE | Ice Cream             |
 | 00EF | Picture               |
+| 00F0 | *Unknown Disk*        |
 | 00F1 | Report                |
 | 00F2 | Promise Charm         |
 | 00F3 | Recipe                |
@@ -276,7 +277,6 @@ Italicized entries are added by GoA and are not in vanilla.
 | 0117 | Serenity Crystal      |
 | 0118 | Orichalcum            |
 | 0119 | Orichalcum+           |
-| 0127 | *Unknown Disk*        |
 | 0128 | *Pureblood*           |
 | 0129 | *Alpha Weapon*        |
 | 012A | *Omega Weapon*        |

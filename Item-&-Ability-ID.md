@@ -478,9 +478,9 @@
 |   1CDE80C   |   2A6D2BC  | Sys3+1350C | 0180 | Struggle Sword              | Keyblade                  |
 |   1CDE824   |   2A6D2D4  | Sys3+13524 | 01F5 | Struggle Wand               | Keyblade                  |
 |   1CDE83C   |   2A6D2EC  | Sys3+1353C | 01F6 | Struggle Hammer             | Keyblade                  |
-|   1CDE854   |   2A6D304  | Sys3+13554 | 002C | Detection Saber             | Keyblade                  |
-|   1CDE86C   |   2A6D31C  | Sys3+1356C | 002D | Frontier of Ultima          | Keyblade                  |
-|   1CDE884   |   2A6D334  | Sys3+13584 | 0047 | Antiform Dummy              | Keyblade                  |
+|   1CDE854   |   2A6D304  | Sys3+13554 | 002C | Detection Saber (Alpha Weapon) | Keyblade                  |
+|   1CDE86C   |   2A6D31C  | Sys3+1356C | 002D | Frontier of Ultima (Omega Weapon) | Keyblade                  |
+|   1CDE884   |   2A6D334  | Sys3+13584 | 0047 | Antiform Dummy (Pureblood) | Keyblade                  |
 |   1CDE89C   |   2A6D34C  | Sys3+1359C | 004B | Mage´s Staff                | Staff                     |
 |   1CDE8B4   |   2A6D364  | Sys3+135B4 | 0094 | Hammer Staff                | Staff                     |
 |   1CDE8CC   |   2A6D37C  | Sys3+135CC | 0095 | Victory Bell                | Staff                     |
@@ -529,7 +529,7 @@
 |   1CDECD4   |   2A6D784  | Sys3+139D4 | 0037 | Sword of the Ancestor       | Mulan's Weapon            |
 |   1CDECEC   |   2A6D79C  | Sys3+139EC | 0050 | Unused Weapon               | Mulan's Weapon            |
 |   1CDED04   |   2A6D7B4  | Sys3+13A04 | 004A | Identity Disk               | Tron's Weapon             |
-|   1CDED1C   |   2A6D7CC  | Sys3+13A1C | 0051 | Kingdom Key W (FAKE)        | Keyblade                  |
+|   1CDED1C   |   2A6D7CC  | Sys3+13A1C | 0051 | FAKE (Kingdom Key D)        | Keyblade                  |
 |   1CDED34   |   2A6D7E4  | Sys3+13A34 | 003B | Beast´s Claw                | Beast's Weapon            |
 |   1CDED4C   |   2A6D7FC  | Sys3+13A4C | 003C | Bone Fist                   | Jack Skellington's Weapon |
 |   1CDED64   |   2A6D814  | Sys3+13A64 | 003D | Proud Fang                  | Simba's Weapon            |

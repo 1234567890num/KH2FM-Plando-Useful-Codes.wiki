@@ -2,35 +2,38 @@ These can be used to edit object's stats. All edits made to enemies here are tem
 
 # Format
 
-| Offset | Type  | Content                |
-|-------:|-------|------------------------|
-|      0 | Int   | Current HP             |
-|      4 | Int   | Max HP                 |
-|    180 | Int   | Current MP             |
-|    184 | Int   | Max MP                 |
-|    188 | Short | Strength               |
-|    18A | Short | Magic                  |
-|    18C | Short | Defense                |
-|    18E | Short | AP                     |
-|    1A8 | Byte  | Physical Damage %      |
-|    1A9 | Byte  | Fire Damage %          |
-|    1AA | Byte  | Blizzard Damage %      |
-|    1AB | Byte  | Thunder Damage %       |
-|    1AC | Byte  | Darkness Damage %      |
-|    1AD | Byte  | Light Damage %         |
-|    1AE | Byte  | Universal Damage %     |
-|    1AF | Byte  | Drive Bar Display      |
-|    1B0 | Byte  | Drive Gauge Fill       |
-|    1B1 | Byte  | Current Drive Gauge    |
-|    1B2 | Byte  | Max Drive Gauge        |
-|    1B3 | Byte  | Max Drive Time Display |
-|    1B4 | Float | Current Drive Time     |
-|    1B8 | Float | Max Drive Time         |
-|    1BC | Float | Current MP Charge Time |
-|    1C0 | Float | Max MP Charge Time     |
-|    244 | Int   | Party Stat Pointer     |
-|    248 | Int   | Form Stat Pointer      |
-|    264 | Int   | Enemy Stat Pointer     |
+| PS2 Offset | PC Offset | Type  | Content                      |
+|-----------:|----------:|-------|------------------------------|
+|          0 |         0 | Int   | Current HP                   |
+|          4 |         4 | Int   | Max HP                       |
+|        180 |       180 | Int   | Current MP                   |
+|        184 |       184 | Int   | Max MP                       |
+|        188 |       188 | Short | Strength                     |
+|        18A |       18A | Short | Magic                        |
+|        18C |       18C | Short | Defense                      |
+|        18E |       18E | Short | AP                           |
+|        1A8 |       1A8 | Byte  | Physical Damage %            |
+|        1A9 |       1A9 | Byte  | Fire Damage %                |
+|        1AA |       1AA | Byte  | Blizzard Damage %            |
+|        1AB |       1AB | Byte  | Thunder Damage %             |
+|        1AC |       1AC | Byte  | Darkness Damage %            |
+|        1AD |       1AD | Byte  | Light Damage %               |
+|        1AE |       1AE | Byte  | Universal Damage %           |
+|        1AF |       1AF | Byte  | Drive Bar Display            |
+|        1B0 |       1B0 | Byte  | Drive Gauge Fill             |
+|        1B1 |       1B1 | Byte  | Current Drive Gauge          |
+|        1B2 |       1B2 | Byte  | Max Drive Gauge              |
+|        1B3 |       1B3 | Byte  | Max Drive Time Display       |
+|        1B4 |       1B4 | Float | Current Drive Time           |
+|        1B8 |       1B8 | Float | Max Drive Time               |
+|        1BC |       1BC | Float | Current MP Charge Time       |
+|        1C0 |       1C0 | Float | Max MP Charge Time           |
+|        1F4 |       1F8 | Int   | Slot Pointer* (current slot) |
+|        244 |       250 | Int   | Party Stat Pointer           |
+|        248 |       254 | Int   | Form Stat Pointer            |
+|        264 |       270 | Int   | Enemy Stat Pointer           |
+
+*Type if Long on PC
 
 # Addresses
 

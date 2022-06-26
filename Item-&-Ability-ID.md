@@ -54,14 +54,14 @@
 |   1CDC04C   |   2A6AAFC  | Sys3+10D4C | 217 | Munny Pouch                       | Key Item                  |
 |   1CDC064   |   2A6AB14  | Sys3+10D64 | 16B | Crystal Orb                       | Key Item                  |
 |   1CDC07C   |   2A6AB2C  | Sys3+10D7C | 21A | The Struggle Trophy               | Key Item                  |
-|   1CDC094   |   2A6AB44  | Sys3+10D94 | 16C | Seifer´s Trophy                   | Key Item                  |
+|   1CDC094   |   2A6AB44  | Sys3+10D94 | 16C | Seifer's Trophy                   | Key Item                  |
 |   1CDC0AC   |   2A6AB5C  | Sys3+10DAC | 16D | Tournament Poster                 | Key Item                  |
 |   1CDC0C4   |   2A6AB74  | Sys3+10DC4 | 16E | Poster                            | Key Item                  |
 |   1CDC0DC   |   2A6AB8C  | Sys3+10DDC | 16F | Letter                            | Key Item                  |
-|   1CDC0F4   |   2A6ABA4  | Sys3+10DF4 | 170 | Naminé´s Sketches                 | Key Item                  |
+|   1CDC0F4   |   2A6ABA4  | Sys3+10DF4 | 170 | Naminé's Sketches                 | Key Item                  |
 |   1CDC10C   |   2A6ABBC  | Sys3+10E0C | 171 | Membership Card                   | Key Item                  |
 |   1CDC124   |   2A6ABD4  | Sys3+10E24 | 172 | Olympus Stone                     | Key Item                  |
-|   1CDC13C   |   2A6ABEC  | Sys3+10E3C | 173 | Auron´s Statue                    | Key Item                  |
+|   1CDC13C   |   2A6ABEC  | Sys3+10E3C | 173 | Auron's Statue                    | Key Item                  |
 |   1CDC154   |   2A6AC04  | Sys3+10E54 | 174 | Cursed Medallion                  | Key Item                  |
 |   1CDC16C   |   2A6AC1C  | Sys3+10E6C | 175 | Present                           | Key Item                  |
 |   1CDC184   |   2A6AC34  | Sys3+10E84 | 176 | Decoy Presents                    | Key Item                  |
@@ -282,7 +282,7 @@
 |   1CDD5AC   |   2A6C05C  | Sys3+122AC | 0CE | Applause, Applause                | Ability                   |
 |   1CDD5C4   |   2A6C074  | Sys3+122C4 | 0CF | Dragonblaze                       | Ability                   |
 |   1CDD5DC   |   2A6C08C  | Sys3+122DC | 0D0 | Eternal Session                   | Ability                   |
-|   1CDD5F4   |   2A6C0A4  | Sys3+122F4 | 0D1 | King´s Pride                      | Ability                   |
+|   1CDD5F4   |   2A6C0A4  | Sys3+122F4 | 0D1 | King's Pride                      | Ability                   |
 |   1CDD60C   |   2A6C0BC  | Sys3+1230C | 0D2 | Treasure Isle                     | Ability                   |
 |   1CDD624   |   2A6C0D4  | Sys3+12324 | 0D3 | Complete Compilement              | Ability                   |
 |   1CDD63C   |   2A6C0EC  | Sys3+1233C | 08A | Scan                              | Ability                   |
@@ -364,12 +364,12 @@
 |   1CDDD5C   |   2A6C80C  | Sys3+12A5C | 130 | Ribbon                            | Armor                     |
 |   1CDDD74   |   2A6C824  | Sys3+12A74 | 09D | Grand Ribbon                      | Armor                     |
 |   1CDDD8C   |   2A6C83C  | Sys3+12A8C | 008 | Ability Ring                      | Accessory                 |
-|   1CDDDA4   |   2A6C854  | Sys3+12AA4 | 009 | Engineer´s Ring                   | Accessory                 |
-|   1CDDDBC   |   2A6C86C  | Sys3+12ABC | 00A | Technician´s Ring                 | Accessory                 |
+|   1CDDDA4   |   2A6C854  | Sys3+12AA4 | 009 | Engineer's Ring                   | Accessory                 |
+|   1CDDDBC   |   2A6C86C  | Sys3+12ABC | 00A | Technician's Ring                 | Accessory                 |
 |   1CDDDD4   |   2A6C884  | Sys3+12AD4 | 026 | Skill Ring                        | Accessory                 |
 |   1CDDDEC   |   2A6C89C  | Sys3+12AEC | 027 | Skillful Ring                     | Accessory                 |
-|   1CDDE04   |   2A6C8B4  | Sys3+12B04 | 00B | Expert´s Ring                     | Accessory                 |
-|   1CDDE1C   |   2A6C8CC  | Sys3+12B1C | 022 | Master´s Ring                     | Accessory                 |
+|   1CDDE04   |   2A6C8B4  | Sys3+12B04 | 00B | Expert's Ring                     | Accessory                 |
+|   1CDDE1C   |   2A6C8CC  | Sys3+12B1C | 022 | Master's Ring                     | Accessory                 |
 |   1CDDE34   |   2A6C8E4  | Sys3+12B34 | 034 | Cosmic Ring                       | Accessory                 |
 |   1CDDE4C   |   2A6C8FC  | Sys3+12B4C | 257 | Executive's Ring                  | Accessory                 |
 |   1CDDE64   |   2A6C914  | Sys3+12B64 | 00C | Sardonyx Ring                     | Accessory                 |
@@ -411,7 +411,7 @@
 |   1CDE1C4   |   2A6CC74  | Sys3+12EC4 | 073 | Window of Time Map 2              | Map                       |
 |   1CDE1DC   |   2A6CC8C  | Sys3+12EDC | 074 | Lilliput Map                      | Map                       |
 |   1CDE1F4   |   2A6CCA4  | Sys3+12EF4 | 075 | Building Site Map                 | Map                       |
-|   1CDE20C   |   2A6CCBC  | Sys3+12F0C | 076 | Mickey´s House Map                | Map                       |
+|   1CDE20C   |   2A6CCBC  | Sys3+12F0C | 076 | Mickey's House Map                | Map                       |
 |   1CDE224   |   2A6CCD4  | Sys3+12F24 | 077 | Disney Castle Map                 | Map                       |
 |   1CDE23C   |   2A6CCEC  | Sys3+12F3C | 0FA | Halloween Town Map                | Map                       |
 |   1CDE254   |   2A6CD04  | Sys3+12F54 | 1FD | Christmas Town Map                | Map                       |
@@ -430,9 +430,9 @@
 |   1CDE38C   |   2A6CE3C  | Sys3+1308C | 07B | Undersea Kingdom Map              | Map                       |
 |   1CDE3A4   |   2A6CE54  | Sys3+130A4 | 07C | Starry Hill                       | Map                       |
 |   1CDE3BC   |   2A6CE6C  | Sys3+130BC | 07D | 100 Acre Wood Map                 | Map                       |
-|   1CDE3D4   |   2A6CE84  | Sys3+130D4 | 07E | Rabbit´s Howse Map                | Map                       |
-|   1CDE3EC   |   2A6CE9C  | Sys3+130EC | 07F | Piglet´s Howse Map                | Map                       |
-|   1CDE404   |   2A6CEB4  | Sys3+13104 | 080 | Kanga´s Howse Map                 | Map                       |
+|   1CDE3D4   |   2A6CE84  | Sys3+130D4 | 07E | Rabbit's Howse Map                | Map                       |
+|   1CDE3EC   |   2A6CE9C  | Sys3+130EC | 07F | Piglet's Howse Map                | Map                       |
+|   1CDE404   |   2A6CEB4  | Sys3+13104 | 080 | Kanga's Howse Map                 | Map                       |
 |   1CDE41C   |   2A6CECC  | Sys3+1311C | 081 | Spooky Cave Map                   | Map                       |
 |   1CDE434   |   2A6CEE4  | Sys3+13134 | 0FD | Marketplace Map                   | Map                       |
 |   1CDE44C   |   2A6CEFC  | Sys3+1314C | 201 | Castle Perimeter Map              | Map                       |
@@ -456,7 +456,7 @@
 |   1CDE5FC   |   2A6D0AC  | Sys3+132FC | 02B | Oblivion                          | Keyblade                  |
 |   1CDE614   |   2A6D0C4  | Sys3+13314 | 1E0 | Star Seeker                       | Keyblade                  |
 |   1CDE62C   |   2A6D0DC  | Sys3+1332C | 1E1 | Hidden Dragon                     | Keyblade                  |
-|   1CDE644   |   2A6D0F4  | Sys3+13344 | 1E4 | Hero´s Crest                      | Keyblade                  |
+|   1CDE644   |   2A6D0F4  | Sys3+13344 | 1E4 | Hero's Crest                      | Keyblade                  |
 |   1CDE65C   |   2A6D10C  | Sys3+1335C | 1E5 | Monochrome                        | Keyblade                  |
 |   1CDE674   |   2A6D124  | Sys3+13374 | 1E6 | Follow the Wind                   | Keyblade                  |
 |   1CDE68C   |   2A6D13C  | Sys3+1338C | 1E7 | Circle of Life                    | Keyblade                  |
@@ -481,15 +481,15 @@
 |   1CDE854   |   2A6D304  | Sys3+13554 | 02C | Detection Saber (Alpha Weapon)    | Keyblade                  |
 |   1CDE86C   |   2A6D31C  | Sys3+1356C | 02D | Frontier of Ultima (Omega Weapon) | Keyblade                  |
 |   1CDE884   |   2A6D334  | Sys3+13584 | 047 | Antiform Dummy (Pureblood)        | Keyblade                  |
-|   1CDE89C   |   2A6D34C  | Sys3+1359C | 04B | Mage´s Staff                      | Staff                     |
+|   1CDE89C   |   2A6D34C  | Sys3+1359C | 04B | Mage's Staff                      | Staff                     |
 |   1CDE8B4   |   2A6D364  | Sys3+135B4 | 094 | Hammer Staff                      | Staff                     |
 |   1CDE8CC   |   2A6D37C  | Sys3+135CC | 095 | Victory Bell                      | Staff                     |
 |   1CDE8E4   |   2A6D394  | Sys3+135E4 | 097 | Comet Staff                       | Staff                     |
-|   1CDE8FC   |   2A6D3AC  | Sys3+135FC | 098 | Lord´s Broom                      | Staff                     |
+|   1CDE8FC   |   2A6D3AC  | Sys3+135FC | 098 | Lord's Broom                      | Staff                     |
 |   1CDE914   |   2A6D3C4  | Sys3+13614 | 099 | Wisdom Wand                       | Staff                     |
 |   1CDE92C   |   2A6D3DC  | Sys3+1362C | 096 | Meteor Staff                      | Staff                     |
 |   1CDE944   |   2A6D3F4  | Sys3+13644 | 09A | Rising Dragon                     | Staff                     |
-|   1CDE95C   |   2A6D40C  | Sys3+1365C | 09C | Shaman´s Relic                    | Staff                     |
+|   1CDE95C   |   2A6D40C  | Sys3+1365C | 09C | Shaman's Relic                    | Staff                     |
 |   1CDE974   |   2A6D424  | Sys3+13674 | 258 | Shaman's Relic+                   | Staff                     |
 |   1CDE98C   |   2A6D43C  | Sys3+1368C | 09B | Nobody Lance                      | Staff                     |
 |   1CDE9A4   |   2A6D454  | Sys3+136A4 | 221 | Centurion                         | Staff                     |
@@ -502,7 +502,7 @@
 |   1CDEA4C   |   2A6D4FC  | Sys3+1374C | 226 | Precious Mushroom+                | Staff                     |
 |   1CDEA64   |   2A6D514  | Sys3+13764 | 227 | Premium Mushroom                  | Staff                     |
 |   1CDEA7C   |   2A6D52C  | Sys3+1377C | 0A1 | Staff of Detection                | Staff                     |
-|   1CDEA94   |   2A6D544  | Sys3+13794 | 031 | Knight´s Shield                   | Shield                    |
+|   1CDEA94   |   2A6D544  | Sys3+13794 | 031 | Knight's Shield                   | Shield                    |
 |   1CDEAAC   |   2A6D55C  | Sys3+137AC | 08B | Adamant Shield                    | Shield                    |
 |   1CDEAC4   |   2A6D574  | Sys3+137C4 | 08C | Chain Gear                        | Shield                    |
 |   1CDEADC   |   2A6D58C  | Sys3+137DC | 08E | Falling Star                      | Shield                    |
@@ -530,7 +530,7 @@
 |   1CDECEC   |   2A6D79C  | Sys3+139EC | 050 | Unused Weapon                     | Mulan's Weapon            |
 |   1CDED04   |   2A6D7B4  | Sys3+13A04 | 04A | Identity Disk                     | Tron's Weapon             |
 |   1CDED1C   |   2A6D7CC  | Sys3+13A1C | 051 | FAKE (Kingdom Key D)              | Keyblade                  |
-|   1CDED34   |   2A6D7E4  | Sys3+13A34 | 03B | Beast´s Claw                      | Beast's Weapon            |
+|   1CDED34   |   2A6D7E4  | Sys3+13A34 | 03B | Beast's Claw                      | Beast's Weapon            |
 |   1CDED4C   |   2A6D7FC  | Sys3+13A4C | 03C | Bone Fist                         | Jack Skellington's Weapon |
 |   1CDED64   |   2A6D814  | Sys3+13A64 | 03D | Proud Fang                        | Simba's Weapon            |
 |   1CDED7C   |   2A6D82C  | Sys3+13A7C | 03E | Skill and Crossbones              | Jack Sparrow's Weapon     |

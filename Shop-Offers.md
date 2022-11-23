@@ -1,4 +1,4 @@
-# Shop Offers
+# Shop Offers (SHOP)
 
 Note: Twilight Town and Hollow Bastion shops also sell stuff from other worlds.
 

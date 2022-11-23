@@ -66,7 +66,7 @@ These fights won't spawn any party members, so changing them does nothing.
 - Armor Xemnas II
 - Xemnas II (can only fit 1 party member)
 
-# Extended World Party Modifier
+# Extended World Party Modifier (MEMT)
 
 These codes can be used to modify what the values above refers to by inputting new UCM into the addresses below. Can potentially break things and haven't been extensively tested, so be careful.
 

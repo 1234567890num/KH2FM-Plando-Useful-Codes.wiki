@@ -1,4 +1,4 @@
-# Format (ITEM)
+# Format
 
 | Offset | Type  | Content             |
 |-------:|-------|---------------------|

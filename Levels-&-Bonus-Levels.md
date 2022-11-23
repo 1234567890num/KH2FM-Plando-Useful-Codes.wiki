@@ -1,4 +1,4 @@
-# Normal Level
+# Normal Level (LVUP)
 
 ## Structure
 
@@ -64,7 +64,7 @@ A Python script to edit everyone's EXP requirements (not just Sora's) can be fou
 
 ---
 
-# Bonus Levels
+# Bonus Levels (BONS)
 
 Begins at 1D10750 with 179 entries. Can be edited through GhosttheBoo's plandomizer tool, but here's the details. Note that we can leave some of those entries unused but we can't add any without causing offset issues.
 

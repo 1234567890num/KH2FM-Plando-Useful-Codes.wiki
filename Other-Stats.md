@@ -69,7 +69,7 @@ Values are in frames (60 frames per second).
 
 Note: Game difficulty -> 0=Beginner, 1=Standard, 2=Proud, 3=Critical
 
-# Running Speed
+# Running Speed (PREF)
 
 Values are in float. Default values are notated in parentheses.
 

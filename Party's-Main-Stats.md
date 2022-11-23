@@ -81,7 +81,7 @@ Note: Sora and Mickey's AI shouldn't affect anything. Ally Mickey's AI should be
 
 ---
 
-# Starting Stats
+# Starting Stats (PLRP)
 
 | Offset | Type      | Content                    |
 |:------:|-----------|----------------------------|

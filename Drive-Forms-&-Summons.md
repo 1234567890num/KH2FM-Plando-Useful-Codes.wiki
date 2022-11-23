@@ -14,7 +14,7 @@ patch=1,EE,201C9B5C,extended,0000102D
 patch=1,EE,201D6388,extended,0000102D
 ```
 
-# Drive Gauge Costs
+# Drive Gauge Costs (CMD)
 
 | PS2 Address | PC Address |   Anchor  | Action         |
 |:-----------:|:----------:|:---------:|----------------|
@@ -34,7 +34,7 @@ patch=1,EE,201D6388,extended,0000102D
 |   1CD17A0   |   2A60250  | Sys3+64A0 | Auto Master    |
 |   1CD17D0   |   2A60280  | Sys3+64D0 | Auto Final     |
 
-# Anti Form Codes
+# Anti Form Codes (FMLV)
 
 | PS2 Address | PC Address |   Anchor   | Character                 |
 |:-----------:|:----------:|:----------:|---------------------------|

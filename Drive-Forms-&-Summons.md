@@ -119,7 +119,7 @@ Notes:
 - The abilities are all set to 0 AP, which means they can't be toggled.
 - Don't have more than 80 abilities including all equipped Keyblades' and Base Sora's Passive abilities.
 
-# Default Form Abilities
+# Default Form Abilities (PLRP)
 
 Notes:
 - The unique abilities are mostly just flavor text; they don't actually do anything.

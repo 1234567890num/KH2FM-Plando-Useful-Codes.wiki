@@ -2,7 +2,7 @@ Setting MP Costs without any conditionals crashes some games during bootup. It's
 
 Numbers in brackets are the default MP costs.
 
-# Spells (CMD)
+# Spells
 
 | PS2 Address | PC Address |   Anchor  | Magic    | Vanilla |
 |:-----------:|:----------:|:---------:|----------|:-------:|
@@ -40,7 +40,7 @@ Notes:
 - All bitmask values shown are hexadecimal.
 - Does not work when the magic costs more than your max MP (like Cure).
 
-# Limit Form Abilities (CMD)
+# Limit Form Abilities
 
 | PS2 Address | PC Address |   Anchor  | Limit       | Vanilla |
 |:-----------:|:----------:|:---------:|-------------|:-------:|
@@ -49,7 +49,7 @@ Notes:
 |   1CD2F10   |   2A619C0  | Sys3+7C10 | Ragnarok    |    50   |
 |   1CD30C0   |   2A61B70  | Sys3+7DC0 | Ars Arcanum |    48   |
 
-# Limits (CMD)
+# Limits
 
 | PS2 Address | PC Address |   Anchor  | Limit         | Vanilla |
 |:-----------:|:----------:|:---------:|---------------|:-------:|

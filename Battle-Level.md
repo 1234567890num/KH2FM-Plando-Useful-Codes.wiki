@@ -1,6 +1,6 @@
 There are 3 types of battle levels. They follow the priority of World < Event < Enemy. All of them are independent of one another. Vanilla values can be seen [here](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/blob/main/Vanilla%20Battle%20Level.md).
 
-# World Battle Level
+# World Battle Level (LVPM)
 
 The game originally have static values pointed by the bitmask. The bitmask is the values changed by the game as you progress, and it's the one changed by the GoA mod. The values themselves are static.
 
@@ -93,7 +93,7 @@ Notes:
 - Make sure to use conditionals for the corresponding world and room (spawn ID is optional).
 - The spawn codes here refer to the Battle ID. It is unknown when each are used, so just apply all the codes from each room.
 
-# Enemy Exceptions
+# Enemy Exceptions (ENMP)
 
 Some enemies have fixed battle levels. These are usually unnoticed because they usually appear in events with fixed battle levels.
 

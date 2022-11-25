@@ -3,7 +3,7 @@
     - [Conditionals](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Conditionals)
 - Item Modification
   - [Item & Ability ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-&-Ability-ID)
-  - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Modification)
+  - [Item Text & Icon Modification](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Item-Modification-(ITEM))
     - [Main Game Text ID](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Main-Game-Text-ID)
   - [Inventory](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Inventory)
   - [Chests](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Chests)
@@ -11,9 +11,9 @@
 - Stats
   - [Levels & Bonus Levels](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Levels-&-Bonus-Levels)
   - [Party's Main Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Party's-Main-Stats)
-  - [MP Costs](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/MP-Costs)
+  - [MP Costs](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/MP-Costs-(CMD))
   - [Drive Forms & Summons](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Drive-Forms-&-Summons)
-  - [Enemy Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Enemy-Stats)
+  - [Enemy Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Enemy-Stats-(ENMP))
   - [Unit Stat Slots](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Unit-Stat-Slots)
   - [Other Stats](https://github.com/1234567890num/KH2FM-Plando-Useful-Codes/wiki/Other-Stats)
 - World Codes

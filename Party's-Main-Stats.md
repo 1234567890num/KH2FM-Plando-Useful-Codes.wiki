@@ -3,7 +3,7 @@
 | Offset | Type      | Content           |
 |:------:|-----------|-------------------|
 |    0   | Short     | Equipped Weapon   |
-|    2   | Short     | ???               |
+|    2   | Short     | 2nd Weapon        |
 |    4   | Byte      | Current HP        |
 |    5   | Byte      | Max HP            |
 |    6   | Byte      | Current MP        |

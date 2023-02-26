@@ -256,7 +256,7 @@ Italicized entries are added by GoA and are not in vanilla.
 | 00ED | Decoy Presents        |
 | 00EE | Ice Cream             |
 | 00EF | Picture               |
-| 00F0 | *Unknown Disk*        |
+| 00F0 | *DUMMY 15 (Unknown Disk)* |
 | 00F1 | Report                |
 | 00F2 | Promise Charm         |
 | 00F3 | Recipe                |

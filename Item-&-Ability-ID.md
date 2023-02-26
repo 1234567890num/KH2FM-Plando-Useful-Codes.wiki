@@ -29,19 +29,19 @@
 |   1CDBDF4   |   2A6A8A4  | Sys3+10AF4 | 1CB | Dummy 12                          | Key Item                  |
 |   1CDBE0C   |   2A6A8BC  | Sys3+10B0C | 1CC | Dummy 13                          | Key Item                  |
 |   1CDBE24   |   2A6A8D4  | Sys3+10B24 | 1CD | Dummy 14                          | Key Item                  |
-|   1CDBE3C   |   2A6A8EC  | Sys3+10B3C | 1CE | Dummy 15                          | Key Item                  |
-|   1CDBE54   |   2A6A904  | Sys3+10B54 | 1CF | Dummy 16                          | Key Item                  |
+|   1CDBE3C   |   2A6A8EC  | Sys3+10B3C | 1CE | Dummy 15 *(Unknown Disk)*         | Key Item                  |
+|   1CDBE54   |   2A6A904  | Sys3+10B54 | 1CF | Dummy 16 *(Item Slot Up)*         | Key Item                  |
 |   1CDBE6C   |   2A6A91C  | Sys3+10B6C | 1D2 | Book of Shadows                   | Key Item                  |
 |   1CDBE84   |   2A6A934  | Sys3+10B84 | 1D3 | Cloaked Thunder                   | Key Item                  |
 |   1CDBE9C   |   2A6A94C  | Sys3+10B9C | 1D1 | Strength Beyond Strength          | Key Item                  |
 |   1CDBEB4   |   2A6A964  | Sys3+10BB4 | 1D0 | Road to Discovery                 | Key Item                  |
 |   1CDBECC   |   2A6A97C  | Sys3+10BCC | 1D4 | Eternal Blossom                   | Key Item                  |
 |   1CDBEE4   |   2A6A994  | Sys3+10BE4 | 1D5 | Rare Document                     | Key Item                  |
-|   1CDBEFC   |   2A6A9AC  | Sys3+10BFC | 1D6 | Dummy 23                          | Key Item                  |
-|   1CDBF14   |   2A6A9C4  | Sys3+10C14 | 1D7 | Dummy 24                          | Key Item                  |
-|   1CDBF2C   |   2A6A9DC  | Sys3+10C2C | 1D8 | Dummy 25                          | Key Item                  |
-|   1CDBF44   |   2A6A9F4  | Sys3+10C44 | 1D9 | Dummy 26                          | Key Item                  |
-|   1CDBF5C   |   2A6AA0C  | Sys3+10C5C | 1DA | Dummy 27                          | Key Item                  |
+|   1CDBEFC   |   2A6A9AC  | Sys3+10BFC | 1D6 | Dummy 23 *(HP Up)*                | Key Item                  |
+|   1CDBF14   |   2A6A9C4  | Sys3+10C14 | 1D7 | Dummy 24 *(MP Up)*                | Key Item                  |
+|   1CDBF2C   |   2A6A9DC  | Sys3+10C2C | 1D8 | Dummy 25 *(Drive Gauge Up)*       | Key Item                  |
+|   1CDBF44   |   2A6A9F4  | Sys3+10C44 | 1D9 | Dummy 26 *(Armor Slot Up)*        | Key Item                  |
+|   1CDBF5C   |   2A6AA0C  | Sys3+10C5C | 1DA | Dummy 27 *(Accessory Slot Up)*    | Key Item                  |
 |   1CDBF74   |   2A6AA24  | Sys3+10C74 | 1DB | Style Recipe                      | Key Item                  |
 |   1CDBF8C   |   2A6AA3C  | Sys3+10C8C | 1DC | Moon Recipe                       | Key Item                  |
 |   1CDBFA4   |   2A6AA54  | Sys3+10CA4 | 1DD | Queen Recipe                      | Key Item                  |

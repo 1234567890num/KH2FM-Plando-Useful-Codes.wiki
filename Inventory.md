@@ -218,17 +218,17 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F183   |   09AA6C3  | Save+3653 | Recovery Recipe                                       |
 |   032F184   |   09AA6C4  | Save+3654 | Skill Recipe                                          |
 |   032F185   |   09AA6C5  | Save+3655 | Guard Recipe                                          |
-|   032F186   |   09AA6C6  | Save+3656 | >Dummy 06<                                            |
-|   032F187   |   09AA6C7  | Save+3657 | >Dummy 07<                                            |
-|   032F188   |   09AA6C8  | Save+3658 | >Dummy 08<                                            |
-|   032F189   |   09AA6C9  | Save+3659 | >Dummy 09<                                            |
-|   032F18A   |   09AA6CA  | Save+365A | >Dummy 10<                                            |
-|   032F18B   |   09AA6CB  | Save+365B | >Dummy 11<                                            |
-|   032F1BC   |   09AA6FC  | Save+368C | >Dummy 12<                                            |
-|   032F18D   |   09AA6CD  | Save+365D | >Dummy 13<                                            |
-|   032F18E   |   09AA6CE  | Save+365E | >Dummy 14<                                            |
-|   032F18F   |   09AA6CF  | Save+365F | >Dummy 15< (Unknown Disk)                             |
-|   032F190   |   09AA6D0  | Save+3660 | >Dummy 16< (Gained Item Slot!)                        |
+|   032F186   |   09AA6C6  | Save+3656 | DUMMY 06                                              |
+|   032F187   |   09AA6C7  | Save+3657 | DUMMY 07                                              |
+|   032F188   |   09AA6C8  | Save+3658 | DUMMY 08                                              |
+|   032F189   |   09AA6C9  | Save+3659 | DUMMY 09                                              |
+|   032F18A   |   09AA6CA  | Save+365A | DUMMY 10                                              |
+|   032F18B   |   09AA6CB  | Save+365B | DUMMY 11                                              |
+|   032F1BC   |   09AA6FC  | Save+368C | DUMMY 12                                              |
+|   032F18D   |   09AA6CD  | Save+365D | DUMMY 13                                              |
+|   032F18E   |   09AA6CE  | Save+365E | DUMMY 14                                              |
+|   032F18F   |   09AA6CF  | Save+365F | DUMMY 15 *(Unknown Disk)*                             |
+|   032F190   |   09AA6D0  | Save+3660 | DUMMY 16 *(Item Slot Up)*                             |
 |   032F191   |   09AA6D1  | Save+3661 | Road to Discovery                                     |
 |   032F192   |   09AA6D2  | Save+3662 | Strength Beyond Strength                              |
 |   032F193   |   09AA6D3  | Save+3663 | Book of Shadows                                       |
@@ -245,11 +245,11 @@ Each byte below contains how many of the given item the player has in their inve
 |   032F19E   |   09AA6DE  | Save+366E | Cloaked Thunder                                       |
 |   032F19F   |   09AA6DF  | Save+366F | Eternal Blossom                                       |
 |   032F1A0   |   09AA6E0  | Save+3670 | Rare Document                                         |
-|   032F1A1   |   09AA6E1  | Save+3671 | >Dummy 23< (Maximum HP Increased!)                    |
-|   032F1A2   |   09AA6E2  | Save+3672 | >Dummy 24< (Maximum MP Increased!)                    |
-|   032F1A3   |   09AA6E3  | Save+3673 | >Dummy 25< (Drive Gauge Powered Up!)                  |
-|   032F1A4   |   09AA6E4  | Save+3674 | >Dummy 26< (Gained Armor Slot!)                       |
-|   032F1A5   |   09AA6E5  | Save+3675 | >Dummy 27< (Gained Accessory Slot!)                   |
+|   032F1A1   |   09AA6E1  | Save+3671 | DUMMY 23 *(HP Up)*                                    |
+|   032F1A2   |   09AA6E2  | Save+3672 | DUMMY 24 *(MP Up)*                                    |
+|   032F1A3   |   09AA6E3  | Save+3673 | DUMMY 25 *(Drive Gauge Up)*                           |
+|   032F1A4   |   09AA6E4  | Save+3674 | DUMMY 26 *(Armor Slot Up)*                            |
+|   032F1A5   |   09AA6E5  | Save+3675 | DUMMY 27 *(Accessory Slot Up)*                        |
 |   032F1A6   |   09AA6E6  | Save+3676 | Style Recipe                                          |
 |   032F1A7   |   09AA6E7  | Save+3677 | Moon Recipe                                           |
 |   032F1A8   |   09AA6E8  | Save+3678 | Queen Recipe                                          |
@@ -415,5 +415,5 @@ Bitmasks work by toggling states based on what Bits inside a Byte are 1s and whi
 |   032F1FA   |   09AA73A  | Save+36CA |    80 | Garden of Assemblage Map    |
 
 Notes:
-- Giving Anti Form will allow you to transform to it at the cost of 9 Drive Gauges and both party members.
+- Giving Anti Form will allow you to transform to it at the cost of 9 Drive Gauges and both party members. *In GoA you can transform at the cost of whatever your max Drive is.*
 - Values and addresses not listed are untested. Just like NULLs above, it may or may not be used by the game.

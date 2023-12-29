@@ -33,7 +33,7 @@ These can be used to edit object's stats. All edits made to enemies here are tem
 |        248 |       254 | Int   | Form Stat Pointer            |
 |        264 |       270 | Int   | Enemy Stat Pointer           |
 
-*Type if Long on PC
+*Type is Long on PC
 
 # Addresses
 

@@ -1462,7 +1462,7 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 
 ## 11.06. Simulation Hangar
 
-## 11.07. Solar Sailor Simulation
+## 11.07. Solar Sailer Simulation
 - **0A.** In the Sea of Data
 - **39.** Heartless Waves Battle
 

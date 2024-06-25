@@ -526,7 +526,7 @@ Note that this is NOT a comprehensive list. If there's any wrong or incomplete e
 ## 04.1B. Underground Facility
 - **109.** The Hidden Room
 
-## 04.20. Front Mansion
+## 04.20. The Old Mansion (Vexen)
 - **73.** Vexen Battle (Absent Silhouette)
 - **78.** The Chilly Academic, Vexen
 - **79.** The Absent Silhouette of Vexen Disappears

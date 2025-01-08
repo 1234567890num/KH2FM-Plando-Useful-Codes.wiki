@@ -4,9 +4,9 @@ These values are updated when an event happens and the corresponding [story flag
 
 | Offset | Type  | Content    |
 |:------:|-------|------------|
-| 0      | Int   | MAP Loaded |
-| 2      | Byte  | BTL Loaded |
-| 4      | Byte  | EVT Loaded |
+| 0      | Short | MAP Loaded |
+| 2      | Short | BTL Loaded |
+| 4      | Short | EVT Loaded |
 
 | PS2 Address | PC Address |   Anchor  | World ID | Room ID | Room Name                                                  |
 |:-----------:|:----------:|:---------:|:--------:|:-------:|------------------------------------------------------------|
